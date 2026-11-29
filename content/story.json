@@ -1,0 +1,524 @@
+{
+  "id": "open-window-1914-adapted-v1",
+  "title": "The Open Window",
+  "titleRu": "Открытое окно",
+  "author": "Saki",
+  "year": 1914,
+  "source": "https://www.gutenberg.org/ebooks/269",
+  "adaptation": true,
+  "level": "A2–B1 (estimated)",
+  "revealOnCompletion": true,
+  "completionText": "Вы прочитали The Open Window — «Открытое окно» (1914), Саки. Ждите новых историй <3",
+  "sentences": [
+    {
+      "id": 1,
+      "en": "A fifteen-year-old girl was talking to a visitor.",
+      "ru": "Пятнадцатилетняя девушка разговаривала с гостем."
+    },
+    {
+      "id": 2,
+      "en": "Her aunt would come downstairs soon.",
+      "ru": "Её тётя скоро должна была спуститься."
+    },
+    {
+      "id": 3,
+      "en": "The visitor was a man named Framton Nuttel.",
+      "ru": "Гостя звали Фрэмтон Наттел."
+    },
+    {
+      "id": 4,
+      "en": "He tried to think of something polite to say.",
+      "ru": "Он пытался придумать что-нибудь вежливое."
+    },
+    {
+      "id": 5,
+      "en": "He had come to the countryside to rest his nerves.",
+      "ru": "Он приехал за город, чтобы успокоить нервы."
+    },
+    {
+      "id": 6,
+      "en": "He was not sure that visiting strangers would help him.",
+      "ru": "Он не был уверен, что визиты к незнакомцам помогут ему."
+    },
+    {
+      "id": 7,
+      "en": "Before his journey, his sister had given him some advice.",
+      "ru": "Перед поездкой сестра дала ему несколько советов."
+    },
+    {
+      "id": 8,
+      "en": "She knew that he would spend too much time alone.",
+      "ru": "Она знала, что он будет проводить слишком много времени в одиночестве."
+    },
+    {
+      "id": 9,
+      "en": "She gave him letters to introduce him to people she knew.",
+      "ru": "Она дала ему рекомендательные письма к своим знакомым."
+    },
+    {
+      "id": 10,
+      "en": "Some of those people were quite nice, she remembered.",
+      "ru": "Насколько она помнила, некоторые из этих людей были довольно приятными."
+    },
+    {
+      "id": 11,
+      "en": "Framton wondered if Mrs Sappleton was one of them.",
+      "ru": "Фрэмтон гадал, относилась ли миссис Сэпплтон к их числу."
+    },
+    {
+      "id": 12,
+      "en": "For a while, neither he nor the girl spoke.",
+      "ru": "Некоторое время ни он, ни девушка не разговаривали."
+    },
+    {
+      "id": 13,
+      "en": "The girl finally asked if he knew many people in the area.",
+      "ru": "Наконец девушка спросила, многих ли людей в этой местности он знает."
+    },
+    {
+      "id": 14,
+      "en": "He told her that he knew almost nobody.",
+      "ru": "Он ответил, что почти никого не знает."
+    },
+    {
+      "id": 15,
+      "en": "His sister had stayed there four years earlier.",
+      "ru": "Его сестра гостила там четыре года назад."
+    },
+    {
+      "id": 16,
+      "en": "She had given him letters to several local people.",
+      "ru": "Она дала ему письма к нескольким местным жителям."
+    },
+    {
+      "id": 17,
+      "en": "He did not sound very happy about it.",
+      "ru": "Он говорил об этом без особой радости."
+    },
+    {
+      "id": 18,
+      "en": "The girl asked how much he knew about her aunt.",
+      "ru": "Девушка спросила, много ли он знает о её тёте."
+    },
+    {
+      "id": 19,
+      "en": "He knew only her name and address.",
+      "ru": "Он знал только её имя и адрес."
+    },
+    {
+      "id": 20,
+      "en": "He was not even sure whether she was married.",
+      "ru": "Он даже не был уверен, замужем ли она."
+    },
+    {
+      "id": 21,
+      "en": "Something about the room suggested that a man lived there.",
+      "ru": "Что-то в комнате подсказывало, что здесь живёт мужчина."
+    },
+    {
+      "id": 22,
+      "en": "The girl said that a terrible event had happened three years ago.",
+      "ru": "Девушка сказала, что три года назад произошло ужасное событие."
+    },
+    {
+      "id": 23,
+      "en": "Framton was surprised to hear this.",
+      "ru": "Фрэмтон удивился, услышав это."
+    },
+    {
+      "id": 24,
+      "en": "The countryside seemed so peaceful.",
+      "ru": "Сельская местность казалась такой спокойной."
+    },
+    {
+      "id": 25,
+      "en": "The girl pointed to a large window that opened onto the lawn.",
+      "ru": "Девушка указала на большое окно, выходившее на лужайку."
+    },
+    {
+      "id": 26,
+      "en": "It was wide open, although it was October.",
+      "ru": "Оно было распахнуто настежь, хотя стоял октябрь."
+    },
+    {
+      "id": 27,
+      "en": "Framton said that the weather was quite warm for the season.",
+      "ru": "Фрэмтон сказал, что для этого времени года погода довольно тёплая."
+    },
+    {
+      "id": 28,
+      "en": "He asked if the window had anything to do with the terrible event.",
+      "ru": "Он спросил, связано ли окно с тем ужасным событием."
+    },
+    {
+      "id": 29,
+      "en": "The girl began to explain.",
+      "ru": "Девушка начала объяснять."
+    },
+    {
+      "id": 30,
+      "en": "Exactly three years ago, her aunt's husband and two brothers had left through that window.",
+      "ru": "Ровно три года назад муж её тёти и два её брата вышли через это окно."
+    },
+    {
+      "id": 31,
+      "en": "They were going hunting.",
+      "ru": "Они собирались на охоту."
+    },
+    {
+      "id": 32,
+      "en": "They never returned home.",
+      "ru": "Они так и не вернулись домой."
+    },
+    {
+      "id": 33,
+      "en": "On their way across the open land, they had stepped into a dangerous bog.",
+      "ru": "Пересекая открытую местность, они попали в опасное болото."
+    },
+    {
+      "id": 34,
+      "en": "All three had sunk into it.",
+      "ru": "Все трое утонули в нём."
+    },
+    {
+      "id": 35,
+      "en": "There had been a great deal of rain that summer.",
+      "ru": "Тем летом выпало очень много дождей."
+    },
+    {
+      "id": 36,
+      "en": "Even places that were usually safe had become dangerous.",
+      "ru": "Даже места, обычно безопасные, стали опасными."
+    },
+    {
+      "id": 37,
+      "en": "Their bodies had never been found.",
+      "ru": "Их тела так и не нашли."
+    },
+    {
+      "id": 38,
+      "en": "The girl's voice began to shake.",
+      "ru": "Голос девушки начал дрожать."
+    },
+    {
+      "id": 39,
+      "en": "She said that her poor aunt still believed they would return one day.",
+      "ru": "Она сказала, что её бедная тётя всё ещё верит, что однажды они вернутся."
+    },
+    {
+      "id": 40,
+      "en": "Their little brown dog had disappeared with them.",
+      "ru": "Их маленькая коричневая собака исчезла вместе с ними."
+    },
+    {
+      "id": 41,
+      "en": "Her aunt expected them all to walk through the window again.",
+      "ru": "Её тётя ждала, что все они снова войдут через окно."
+    },
+    {
+      "id": 42,
+      "en": "That was why the window stayed open until evening.",
+      "ru": "Вот почему окно оставалось открытым до вечера."
+    },
+    {
+      "id": 43,
+      "en": "Her aunt often described the day they left.",
+      "ru": "Её тётя часто рассказывала о дне, когда они ушли."
+    },
+    {
+      "id": 44,
+      "en": "Her husband had carried a white raincoat over his arm.",
+      "ru": "Её муж нёс белый плащ на руке."
+    },
+    {
+      "id": 45,
+      "en": "Her youngest brother Ronnie had been singing a silly song.",
+      "ru": "Её младший брат Ронни напевал глупую песенку."
+    },
+    {
+      "id": 46,
+      "en": "He liked to sing it because it annoyed his sister.",
+      "ru": "Он любил петь её, потому что она раздражала сестру."
+    },
+    {
+      "id": 47,
+      "en": "The girl said that quiet evenings sometimes made her feel afraid.",
+      "ru": "Девушка сказала, что тихими вечерами ей иногда становится страшно."
+    },
+    {
+      "id": 48,
+      "en": "She almost expected the three men to walk through the window herself.",
+      "ru": "Она и сама почти ожидала, что трое мужчин войдут через окно."
+    },
+    {
+      "id": 49,
+      "en": "She stopped speaking and shivered.",
+      "ru": "Она замолчала и вздрогнула."
+    },
+    {
+      "id": 50,
+      "en": "Just then, Mrs Sappleton hurried into the room.",
+      "ru": "В этот момент миссис Сэпплтон поспешно вошла в комнату."
+    },
+    {
+      "id": 51,
+      "en": "She apologised for being late.",
+      "ru": "Она извинилась за опоздание."
+    },
+    {
+      "id": 52,
+      "en": "Framton was relieved to see her.",
+      "ru": "Фрэмтон почувствовал облегчение, увидев её."
+    },
+    {
+      "id": 53,
+      "en": "She asked if her niece Vera had kept him entertained.",
+      "ru": "Она спросила, развлекала ли его её племянница Вера."
+    },
+    {
+      "id": 54,
+      "en": "Framton said that Vera had been very interesting.",
+      "ru": "Фрэмтон сказал, что с Верой было очень интересно."
+    },
+    {
+      "id": 55,
+      "en": "Mrs Sappleton hoped he did not mind the open window.",
+      "ru": "Миссис Сэпплтон выразила надежду, что он не возражает против открытого окна."
+    },
+    {
+      "id": 56,
+      "en": "Her husband and brothers would be back from hunting soon, she explained.",
+      "ru": "Она объяснила, что её муж и братья скоро вернутся с охоты."
+    },
+    {
+      "id": 57,
+      "en": "They always entered the house that way.",
+      "ru": "Они всегда входили в дом этим путём."
+    },
+    {
+      "id": 58,
+      "en": "They had been hunting in the wet fields that day.",
+      "ru": "В тот день они охотились на заболоченных полях."
+    },
+    {
+      "id": 59,
+      "en": "She was sure they would get mud all over her carpets.",
+      "ru": "Она была уверена, что они испачкают грязью все её ковры."
+    },
+    {
+      "id": 60,
+      "en": "She cheerfully continued talking about birds and hunting.",
+      "ru": "Она весело продолжала говорить о птицах и охоте."
+    },
+    {
+      "id": 61,
+      "en": "To Framton, the conversation was frightening.",
+      "ru": "Фрэмтона этот разговор пугал."
+    },
+    {
+      "id": 62,
+      "en": "He tried to change the subject.",
+      "ru": "Он попытался сменить тему."
+    },
+    {
+      "id": 63,
+      "en": "However, his hostess kept looking towards the window.",
+      "ru": "Однако хозяйка постоянно поглядывала на окно."
+    },
+    {
+      "id": 64,
+      "en": "He thought it was terrible luck to visit on the anniversary of the tragedy.",
+      "ru": "Он подумал, что ему ужасно не повезло приехать в годовщину трагедии."
+    },
+    {
+      "id": 65,
+      "en": "Framton began to talk about his health.",
+      "ru": "Фрэмтон начал рассказывать о своём здоровье."
+    },
+    {
+      "id": 66,
+      "en": "His doctors had told him to rest completely.",
+      "ru": "Врачи велели ему полностью отдыхать."
+    },
+    {
+      "id": 67,
+      "en": "He was supposed to avoid excitement and hard physical exercise.",
+      "ru": "Ему следовало избегать волнений и тяжёлых физических нагрузок."
+    },
+    {
+      "id": 68,
+      "en": "The doctors could not agree about what he should eat.",
+      "ru": "Врачи не могли договориться о том, что ему следует есть."
+    },
+    {
+      "id": 69,
+      "en": "Mrs Sappleton was almost yawning.",
+      "ru": "Миссис Сэпплтон едва сдерживала зевок."
+    },
+    {
+      "id": 70,
+      "en": "Suddenly, she became very interested in something outside.",
+      "ru": "Внезапно её очень заинтересовало что-то снаружи."
+    },
+    {
+      "id": 71,
+      "en": "She happily announced that the men had finally arrived.",
+      "ru": "Она радостно объявила, что мужчины наконец пришли."
+    },
+    {
+      "id": 72,
+      "en": "They were just in time for tea.",
+      "ru": "Они пришли как раз к чаю."
+    },
+    {
+      "id": 73,
+      "en": "She laughed at how muddy they looked.",
+      "ru": "Она засмеялась над тем, какие они грязные."
+    },
+    {
+      "id": 74,
+      "en": "Framton felt a chill and looked at Vera.",
+      "ru": "Фрэмтон почувствовал холодок и посмотрел на Веру."
+    },
+    {
+      "id": 75,
+      "en": "He wanted to show that he understood how she felt.",
+      "ru": "Он хотел показать, что понимает её чувства."
+    },
+    {
+      "id": 76,
+      "en": "Vera was staring through the window with a look of horror.",
+      "ru": "Вера с ужасом смотрела в окно."
+    },
+    {
+      "id": 77,
+      "en": "Framton turned around in fear.",
+      "ru": "Фрэмтон в страхе обернулся."
+    },
+    {
+      "id": 78,
+      "en": "It was getting dark outside.",
+      "ru": "На улице темнело."
+    },
+    {
+      "id": 79,
+      "en": "Three men were walking across the lawn towards the house.",
+      "ru": "Трое мужчин шли по лужайке к дому."
+    },
+    {
+      "id": 80,
+      "en": "Each of them was carrying a gun.",
+      "ru": "Каждый из них нёс ружьё."
+    },
+    {
+      "id": 81,
+      "en": "One had a white coat over his shoulders.",
+      "ru": "На плечах одного из них был белый плащ."
+    },
+    {
+      "id": 82,
+      "en": "A tired little brown dog followed them closely.",
+      "ru": "Уставшая маленькая коричневая собака шла следом за ними."
+    },
+    {
+      "id": 83,
+      "en": "They came closer without making much noise.",
+      "ru": "Они подошли ближе, почти не издавая звуков."
+    },
+    {
+      "id": 84,
+      "en": "Then a young man's voice began singing the song Vera had described.",
+      "ru": "Затем голос молодого мужчины запел песню, о которой рассказывала Вера."
+    },
+    {
+      "id": 85,
+      "en": "Framton grabbed his hat and walking stick.",
+      "ru": "Фрэмтон схватил шляпу и трость."
+    },
+    {
+      "id": 86,
+      "en": "He rushed out of the house and ran down the drive.",
+      "ru": "Он выбежал из дома и помчался по подъездной дорожке."
+    },
+    {
+      "id": 87,
+      "en": "He barely noticed the front gate as he passed it.",
+      "ru": "Он едва заметил ворота, пробегая мимо."
+    },
+    {
+      "id": 88,
+      "en": "A cyclist on the road had to turn into a hedge to avoid hitting him.",
+      "ru": "Велосипедисту на дороге пришлось свернуть в живую изгородь, чтобы не столкнуться с ним."
+    },
+    {
+      "id": 89,
+      "en": "Meanwhile, the man in the white coat entered through the window.",
+      "ru": "Тем временем мужчина в белом плаще вошёл через окно."
+    },
+    {
+      "id": 90,
+      "en": "He told his wife that most of the mud on him was already dry.",
+      "ru": "Он сказал жене, что большая часть грязи на нём уже высохла."
+    },
+    {
+      "id": 91,
+      "en": "He asked who the man running away was.",
+      "ru": "Он спросил, кто был тот убегающий мужчина."
+    },
+    {
+      "id": 92,
+      "en": "Mrs Sappleton explained that it was a very strange visitor named Mr Nuttel.",
+      "ru": "Миссис Сэпплтон объяснила, что это был очень странный гость по фамилии Наттел."
+    },
+    {
+      "id": 93,
+      "en": "He had talked only about his illnesses.",
+      "ru": "Он говорил только о своих болезнях."
+    },
+    {
+      "id": 94,
+      "en": "Then he had left without saying goodbye.",
+      "ru": "Потом он ушёл, даже не попрощавшись."
+    },
+    {
+      "id": 95,
+      "en": "She said that he had acted as if he had seen a ghost.",
+      "ru": "Она сказала, что он вёл себя так, словно увидел призрака."
+    },
+    {
+      "id": 96,
+      "en": "Vera calmly suggested that the little dog had frightened him.",
+      "ru": "Вера спокойно предположила, что его напугала маленькая собака."
+    },
+    {
+      "id": 97,
+      "en": "She claimed that he had told her about his terrible fear of dogs.",
+      "ru": "Она заявила, что он рассказал ей о своём ужасном страхе перед собаками."
+    },
+    {
+      "id": 98,
+      "en": "Once, a pack of dogs had chased him into a cemetery near the river Ganges, she said.",
+      "ru": "По её словам, однажды стая собак загнала его на кладбище возле реки Ганг."
+    },
+    {
+      "id": 99,
+      "en": "He had spent the night hiding in a freshly dug grave.",
+      "ru": "Он провёл ночь, прячась в свежевыкопанной могиле."
+    },
+    {
+      "id": 100,
+      "en": "The angry dogs had stayed right above him.",
+      "ru": "Злые собаки оставались прямо над ним."
+    },
+    {
+      "id": 101,
+      "en": "Such an experience could frighten anyone, she explained.",
+      "ru": "Она объяснила, что такой случай мог напугать кого угодно."
+    },
+    {
+      "id": 102,
+      "en": "Vera was very good at inventing stories without any preparation.",
+      "ru": "Вера прекрасно умела придумывать истории на ходу."
+    }
+  ]
+}

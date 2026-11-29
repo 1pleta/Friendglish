@@ -1,0 +1,11 @@
+{
+  "Background": "#101810",
+  "Card": "#111C13",
+  "Hero": "#142317",
+  "Text": "#79CE8B",
+  "Accent": "#79CE8B",
+  "Muted": "#9DBBA3",
+  "Radius": 2,
+  "Font": "Consolas",
+  "Greeting": "Welcome, operator."
+}

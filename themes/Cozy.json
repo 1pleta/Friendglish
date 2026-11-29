@@ -1,0 +1,11 @@
+{
+  "Background": "#F8F5FA",
+  "Card": "#FFFFFF",
+  "Hero": "#EDE2F4",
+  "Text": "#685078",
+  "Accent": "#B59ACB",
+  "Muted": "#907B9D",
+  "Radius": 16,
+  "Font": "Segoe UI",
+  "Greeting": "Hello, sunshine!"
+}

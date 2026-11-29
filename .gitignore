@@ -1,0 +1,63 @@
+# .NET build files
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+dist/
+publish/
+TestResults/
+
+# Visual Studio and IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.rsuser
+
+# Secrets and API keys
+.env
+.env.*
+!.env.example
+secrets.json
+*.local.json
+*.key
+*.pfx
+*.p12
+
+# Friendglish user data
+userdata/
+user-data/
+chat_history.json
+progress.json
+drawings/
+settings.local.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.cache
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Build archives
+*.zip
+*.7z
+*.rar
+
+
+# Local development materials
+/release_ready/
+/update_v02/
+/update_v021/
+/design/
+/CODEX.md
+
+# Friendglish local profiles
+profile.json
+profile.bak

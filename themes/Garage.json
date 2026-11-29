@@ -1,0 +1,11 @@
+{
+  "Background": "#141619",
+  "Card": "#25282D",
+  "Hero": "#202328",
+  "Text": "#F1F2F3",
+  "Accent": "#D75A50",
+  "Muted": "#AEB2B8",
+  "Radius": 8,
+  "Font": "Segoe UI",
+  "Greeting": "Ready to drive?"
+}

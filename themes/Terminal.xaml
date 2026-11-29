@@ -1,0 +1,10 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <SolidColorBrush x:Key="BackgroundBrush" Color="#101810"/>
+  <SolidColorBrush x:Key="CardBrush" Color="#111C13"/>
+  <SolidColorBrush x:Key="HeroBrush" Color="#142317"/>
+  <SolidColorBrush x:Key="TextBrush" Color="#79CE8B"/>
+  <SolidColorBrush x:Key="AccentBrush" Color="#79CE8B"/>
+  <SolidColorBrush x:Key="MutedBrush" Color="#9DBBA3"/>
+  <CornerRadius x:Key="CardRadius">2</CornerRadius>
+  <FontFamily x:Key="ThemeFont">Consolas</FontFamily>
+</ResourceDictionary>
