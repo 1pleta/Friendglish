@@ -61,3 +61,24 @@ Desktop.ini
 # Friendglish local profiles
 profile.json
 profile.bak
+
+
+# Friendglish private signing keys
+signing-private/
+release.pem
+*-private.pem
+private-key.pem
+secrets/
+
+# Kotlin / Compose Multiplatform
+.gradle/
+.kotlin/
+build/
+local.properties
+.kotlin-js-store/
+
+# Local release packages
+outputs/
+Friendglish-Releases/
+update-staging/
+update-backup/
