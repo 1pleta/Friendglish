@@ -19,6 +19,8 @@ import java.time.LocalDate
 import java.awt.SystemTray
 
 class Session(val disk:Disk, initial:Profile) {
+    val updates by lazy {Updates()}
+    var quit:()->Unit={}
     var p by mutableStateOf(initial); private set
     var remainingSeconds by mutableIntStateOf(initial.reminderMinutes*60)
     var page by mutableStateOf("Home")
@@ -48,6 +50,12 @@ fun main() {
         var session by remember { mutableStateOf(initial) }
         val s=session.getOrNull()
         var visible by remember { mutableStateOf(true) }
+        if(s!=null){
+            s.quit={exitApplication()}
+            LaunchedEffect(s,s.updates.automatic){
+                if(s.updates.automatic && s.updates.root!=null)while(true){s.updates.check(false);delay(86_400_000L)}
+            }
+        }
         val hasTray=SystemTray.isSupported()
         val tray=rememberTrayState()
         if(s!=null && hasTray) {
@@ -103,6 +111,7 @@ fun main() {
             }
             LaunchedEffect(Unit){s.voices=withContext(Dispatchers.IO){runCatching {Speech.voices()}.getOrDefault(emptyList())}}
             Screen(s)
+            LaunchedEffect(s){confirmUpdatedStartup()}
         }
     }
 }
@@ -139,6 +148,7 @@ fun main() {
                 }
             }
         }
+        UpdateOffer(s)
         if(s.p.level.isEmpty()) AlertDialog(onDismissRequest={},title={Text("С какого уровня начнём?")},text={Column {levels.forEachIndexed { i,l->TextButton(onClick={s.update(s.p.copy(level=l,book=(books.find { it.level==l } ?: originalBook).id))}){Text(l+"  "+levelNames[i])} }}},confirmButton={})
         if(s.notice.isNotEmpty()) AlertDialog(onDismissRequest={s.notice=""},text={Text(s.notice)},confirmButton={Btn("Понятно"){s.notice=""}})
     }
@@ -146,6 +156,7 @@ fun main() {
 @Composable fun Settings(s:Session){
     var startup by remember { mutableStateOf(runCatching {Startup.enabled()}.getOrDefault(false)) }
     Heading(s.label("Настройки"))
+    UpdateSettings(s)
     Tile {Text("Тема");Row(horizontalArrangement=Arrangement.spacedBy(6.dp)){listOf("Cozy","Garage","Terminal").forEach {Btn(it){s.update(s.p.copy(theme=it))}}}
         }
     Tile {Text("Уровень: "+s.p.level);Row {levels.forEach {TextButton(onClick={s.update(s.p.copy(level=it))}){Text(it)}}}
@@ -161,6 +172,7 @@ fun main() {
         Text("Friendglish 0.3.0 · Pleta · MIT");Text("github.com/1pleta/Friendglish")
     }
 }
+
 
 
 
