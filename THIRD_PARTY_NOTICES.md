@@ -9,3 +9,5 @@ Microsoft .NET and WPF are distributed under their applicable licenses. The port
 Segoe UI is supplied by Windows. No font files are redistributed.
 
 The six files in `design/` are owner-supplied visual references. They are excluded from the executable package. The project MIT license does not grant rights to third-party artwork visible inside those references.
+
+Compose Edition uses Kotlin, Compose Multiplatform, Gradle and Gson under Apache-2.0. Bundled runtime licensing follows the JDK distribution. New short lessons and Russian translations in books.json are original project material under MIT. The Open Window retains its existing source metadata.

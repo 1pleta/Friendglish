@@ -1,0 +1,127 @@
+[
+  {
+    "id": "the-key",
+    "title": "The Key",
+    "author": "Friendglish",
+    "level": "A1",
+    "sentences": [
+      {
+        "id": 1,
+        "en": "I have a red box.",
+        "ru": "У меня есть красная коробка."
+      },
+      {
+        "id": 2,
+        "en": "The key is in my bag.",
+        "ru": "Ключ у меня в сумке."
+      },
+      {
+        "id": 3,
+        "en": "I open the box.",
+        "ru": "Я открываю коробку."
+      },
+      {
+        "id": 4,
+        "en": "My old toy is inside.",
+        "ru": "Внутри моя старая игрушка."
+      }
+    ]
+  },
+  {
+    "id": "a-letter-in-may",
+    "title": "A Letter in May",
+    "author": "Friendglish",
+    "level": "A2",
+    "sentences": [
+      {
+        "id": 1,
+        "en": "On Monday a letter arrived for Nina.",
+        "ru": "В понедельник Нине пришло письмо."
+      },
+      {
+        "id": 2,
+        "en": "Her brother asked her to meet him at the station.",
+        "ru": "Брат попросил её встретить его на вокзале."
+      },
+      {
+        "id": 3,
+        "en": "She waited under the clock with two cups of tea.",
+        "ru": "Она ждала под часами с двумя чашками чая."
+      },
+      {
+        "id": 4,
+        "en": "When the train came, both cups were still warm.",
+        "ru": "Когда прибыл поезд, обе чашки ещё были тёплыми."
+      }
+    ]
+  },
+  {
+    "id": "the-spare-ticket",
+    "title": "The Spare Ticket",
+    "author": "Friendglish",
+    "level": "B2",
+    "sentences": [
+      {
+        "id": 1,
+        "en": "By the time the concert began, Mara had almost given up waiting.",
+        "ru": "К началу концерта Мара почти перестала ждать."
+      },
+      {
+        "id": 2,
+        "en": "She offered the spare ticket to a stranger who was listening outside.",
+        "ru": "Она предложила лишний билет незнакомцу, который слушал с улицы."
+      },
+      {
+        "id": 3,
+        "en": "Halfway through the last song, he whispered that his daughter had written it.",
+        "ru": "Посреди последней песни он прошептал, что её написала его дочь."
+      }
+    ]
+  },
+  {
+    "id": "the-margin",
+    "title": "The Margin",
+    "author": "Friendglish",
+    "level": "C1",
+    "sentences": [
+      {
+        "id": 1,
+        "en": "What puzzled the archivist was the space the writer had deliberately left blank.",
+        "ru": "Архивистку озадачило место, которое автор намеренно оставил пустым."
+      },
+      {
+        "id": 2,
+        "en": "Under a slanting light she discerned the faint impression of a name.",
+        "ru": "В косом свете она различила слабый оттиск имени."
+      },
+      {
+        "id": 3,
+        "en": "She catalogued the impression, resisting the urge to supply what the paper withheld.",
+        "ru": "Она внесла оттиск в каталог, удержавшись от желания домыслить то, о чём бумага умолчала."
+      }
+    ]
+  },
+  {
+    "id": "a-tide-table",
+    "title": "A Tide Table",
+    "author": "Friendglish",
+    "level": "C2",
+    "sentences": [
+      {
+        "id": 1,
+        "en": "For years the ferryman had mistaken punctuality for a covenant with the sea.",
+        "ru": "Годами паромщик принимал точность расписания за договор с морем."
+      },
+      {
+        "id": 2,
+        "en": "That morning the harbour lay bone-dry beneath a notice promising an imminent departure.",
+        "ru": "Тем утром под объявлением о скором отправлении гавань была совершенно суха."
+      },
+      {
+        "id": 3,
+        "en": "He amended the notice by a single word, replacing certainty with courtesy: perhaps.",
+        "ru": "Он поправил объявление одним словом, сменив уверенность на учтивое «возможно»."
+      }
+    ]
+  }
+]

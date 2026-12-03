@@ -61,3 +61,14 @@ Desktop.ini
 # Friendglish local profiles
 profile.json
 profile.bak
+# Compose local state and private files
+.gradle/
+.kotlin/
+build/
+local.properties
+*.pem
+*.jks
+*.keystore
+profile*.json
+wpf-backup-*.json
+session.lock

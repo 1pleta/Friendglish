@@ -46,3 +46,6 @@ pwsh -NoProfile -File .\build.ps1
 The executable and its runtime are in `dist/Friendglish-v0.2.2-win-x64/`. The script also creates the portable ZIP alongside that folder.
 
 [Release notes](RELEASE_NOTES.md) · [Changelog](CHANGELOG.md) · [MIT license for the application code](LICENSE) · [Content and runtime credits](THIRD_PARTY_NOTICES.md)
+
+## Compose Edition development
+Windows x64 sources are in compose/. Build with JDK 17 and build-compose.ps1. The first build downloads Gradle dependencies. See ROADMAP.md for pending verification.

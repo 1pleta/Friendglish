@@ -46,3 +46,6 @@ pwsh -NoProfile -File .\build.ps1
 Приложение со средой выполнения появится в `dist/Friendglish-v0.2.2-win-x64/`, portable ZIP — рядом с этой папкой.
 
 [Описание релиза](RELEASE_NOTES.md) · [История изменений](CHANGELOG.md) · [Лицензия MIT для кода](LICENSE) · [Источники материалов](THIRD_PARTY_NOTICES.md)
+
+## Разработка Compose Edition
+Исходники находятся в compose/. Для Windows x64 запустите build-compose.ps1 с JDK 17. Первой сборке нужен доступ к репозиториям Gradle и Maven. Проверки перед выпуском перечислены в ROADMAP.md.

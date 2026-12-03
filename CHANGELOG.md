@@ -33,3 +33,5 @@
 - Story-based English learning.
 - Drawing and translation notebook.
 - Background lesson reminders.
+## 0.3.0 — in development
+Compose Desktop sources, word drawings, local speech, review cards and versioned WPF import.
