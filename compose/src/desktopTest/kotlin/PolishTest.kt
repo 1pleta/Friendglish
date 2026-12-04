@@ -19,7 +19,7 @@ class PolishTest {
                         val scene=ImageComposeScene(width,760){Screen(s)}
                         try {
                             scene.render().use { img ->
-                                if((page=="Home" || page=="Settings") && width==1060){
+                                if((page=="Home" || page=="Settings" || page=="Notebook") && width==1060){
                                     val out=Paths.get("build","fg005")
                                     Files.createDirectories(out)
                                     Files.write(out.resolve(theme+"-"+page+".png"),img.encodeToData()!!.bytes)

@@ -1,7 +1,13 @@
-
-data class Line(val id: Int, val en: String, val ru: String)
-data class Book(val id: String, val title: String, val author: String, val level: String, val sentences: List<Line>) {
-    val chapters get() = sentences.chunked(8)
+val englishWord = Regex("[\\p{L}]+(?:['’-][\\p{L}]+)*")
+data class Line(val id: Int, val en: String, val ru: String, val hints: Map<String,String>)
+data class Book(
+    val id: String, val title: String, val author: String, val level: String,
+    val year: Int, val genre: String, val description: String, val source: String,
+    val rights: String, val wordCount: Int, val chapterStarts: List<Int>, val sentences: List<Line>
+) {
+    fun chapterEnd(index: Int) = chapterStarts.getOrNull(index + 1) ?: sentences.size
+    fun chapterAt(position: Int) = chapterStarts.indexOfLast { it <= position }
+    val chapters get() = chapterStarts.mapIndexed { i, start -> sentences.subList(start, chapterEnd(i)) }
 }
 data class Mark(val x: Float, val y: Float)
 data class Stroke(val color: Int, val width: Float, val points: List<Mark>)

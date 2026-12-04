@@ -1,0 +1,886 @@
+{
+  "id": "quest-of-iranon-1935-original-v1",
+  "title": "The Quest of Iranon",
+  "author": "H. P. Lovecraft",
+  "level": "C2",
+  "year": 1935,
+  "genre": "Фантастическая проза",
+  "description": "Юный певец идёт из города в город в поисках родины, о которой помнит лишь обрывки песен и снов.",
+  "source": "https://www.gutenberg.org/files/73182/73182-h/73182-h.htm",
+  "rights": "Общественное достояние в США (текст указанного издания).",
+  "wordCount": 2739,
+  "chapterStarts": [
+    0,
+    6,
+    13,
+    20,
+    32,
+    40,
+    47,
+    53,
+    60,
+    66,
+    72,
+    76,
+    81,
+    86,
+    92
+  ],
+  "sentences": [
+    {
+      "id": 1,
+      "en": "Into the granite city of Teloth wandered the youth, vine-crowned, his yellow hair glistening with myrrh and his purple robe torn with briers of the mountain Sidrak that lies across the antique bridge of stone.",
+      "ru": "В гранитный город Телот забрёл юноша в венке из лозы; золотые волосы его блестели от мирры, а пурпурное одеяние изодрали шипы горы Сидрак, что за древним каменным мостом.",
+      "hints": {
+        "briers": "колючки",
+        "myrrh": "мирра"
+      }
+    },
+    {
+      "id": 2,
+      "en": "The men of Teloth are dark and stern, and dwell in square houses, and with frowns they asked the stranger whence he had come and what were his name and fortune.",
+      "ru": "Люди Телота смуглы и суровы, живут в квадратных домах, и они хмуро спросили чужака, откуда он пришёл, каково его имя и чем он владеет.",
+      "hints": {
+        "whence": "откуда",
+        "fortune": "состояние"
+      }
+    },
+    {
+      "id": 3,
+      "en": "So the youth answered: \"I am Iranon, and come from Aira, a far city that I recall only dimly but seek to find again.",
+      "ru": "И юноша ответил: «Я Иранон, и пришёл я из Аиры, далёкого города, который смутно помню и ищу, чтобы вновь обрести.",
+      "hints": {
+        "dimly": "смутно",
+        "seek": "искать"
+      }
+    },
+    {
+      "id": 4,
+      "en": "I am a singer of songs that I learned in the far city, and my calling is to make beauty with the things remembered of childhood.",
+      "ru": "Я певец; свои песни я узнал в далёком городе, а призвание моё — творить красоту из воспоминаний детства.",
+      "hints": {
+        "calling": "призвание",
+        "childhood": "детство"
+      }
+    },
+    {
+      "id": 5,
+      "en": "My wealth is in little memories and dreams, and in hopes that I sing in gardens when the moon is tender and the west wind stirs the lotus-buds.\"",
+      "ru": "Моё богатство — малые воспоминания и сны и надежды, о которых я пою в садах, когда луна нежна, а западный ветер колышет бутоны лотоса».",
+      "hints": {
+        "wealth": "богатство",
+        "stirs": "колышет"
+      }
+    },
+    {
+      "id": 6,
+      "en": "When the men of Teloth heard these things they whispered to one another; for though in the granite city there is no laughter or song, the stern men sometimes look to the Karthian hills in the spring and think of the lutes of distant Oonai whereof travelers have told.",
+      "ru": "Услышали это люди Телота и зашептались: в гранитном городе нет ни смеха, ни песен, но весною даже суровые люди смотрят порой на Картийские холмы и думают о лютнях далёкого Уная, про которые слыхали от странников.",
+      "hints": {
+        "whispered": "зашептались",
+        "lutes": "лютни"
+      }
+    },
+    {
+      "id": 7,
+      "en": "And thinking thus, they bade the stranger stay and sing in the square before the Tower of Mlin, though they liked not the color of his tattered robe, nor the myrrh in his hair, nor his chaplet of vine-leaves, nor the youth in his golden voice.",
+      "ru": "С этими мыслями они велели чужаку остаться и спеть на площади перед башней Млина, хоть и не по нраву им были ни цвет его рваного одеяния, ни мирра в волосах, ни венок из виноградных листьев, ни молодость золотого голоса.",
+      "hints": {
+        "bade": "велели",
+        "chaplet": "венок"
+      }
+    },
+    {
+      "id": 8,
+      "en": "At evening Iranon sang, and while he sang an old man prayed and a blind man said he saw a nimbus over the singer's head.",
+      "ru": "Вечером Иранон запел, и, пока он пел, один старик молился, а слепец сказал, что видит сияние над головой певца.",
+      "hints": {
+        "blind": "слепой",
+        "nimbus": "ореол"
+      }
+    },
+    {
+      "id": 9,
+      "en": "But most of the men of Teloth yawned, and some laughed and some went away to sleep; for Iranon told nothing useful, singing only his memories, his dreams, and his hopes.",
+      "ru": "Но большинство жителей зевало, одни смеялись, другие ушли спать: ничего полезного Иранон не рассказывал, пел лишь о памяти, снах и надеждах.",
+      "hints": {
+        "yawned": "зевали",
+        "useful": "полезное"
+      }
+    },
+    {
+      "id": 10,
+      "en": "\"I remember the twilight, the moon, and soft songs, and the window where I was rocked to sleep.",
+      "ru": "«Я помню сумерки, луну, тихие песни и окно, возле которого меня укачивали.",
+      "hints": {
+        "twilight": "сумерки",
+        "rocked": "укачивали"
+      }
+    },
+    {
+      "id": 11,
+      "en": "And through the window was the street where the golden lights came, and where the shadows danced on houses of marble.",
+      "ru": "А за окном была улица, где зажигались золотые огни и по домам из мрамора плясали тени.",
+      "hints": {
+        "shadows": "тени",
+        "marble": "мрамор"
+      }
+    },
+    {
+      "id": 12,
+      "en": "I remember the square of moonlight on the floor, that was not like any other light, and the visions that danced in the moonbeams when my mother sang to me.",
+      "ru": "Я помню лунный квадрат на полу, не похожий ни на какой другой свет, и видения, танцевавшие в лунных лучах, когда мать пела мне.",
+      "hints": {
+        "visions": "видения",
+        "moonbeams": "лунные лучи"
+      }
+    },
+    {
+      "id": 13,
+      "en": "And too, I remember the sun of morning bright above the many-colored hills in summer, and the sweetness of flowers borne on the south wind that made the trees sing.",
+      "ru": "И ещё я помню утреннее солнце над пёстрыми летними холмами и сладкий аромат цветов, принесённый южным ветром, от которого пели деревья.",
+      "hints": {
+        "borne": "принесённый",
+        "sweetness": "сладость"
+      }
+    },
+    {
+      "id": 14,
+      "en": "\"O Aira, city of marble and beryl, how many are thy beauties!",
+      "ru": "О Аира, город мрамора и берилла, сколь много в тебе красот!",
+      "hints": {
+        "beryl": "берилл",
+        "thy": "твои"
+      }
+    },
+    {
+      "id": 15,
+      "en": "How loved I the warm and fragrant groves across the hyaline Nithra, and the falls of the tiny Kra that flowed through the verdant valley!",
+      "ru": "Как любил я тёплые душистые рощи за прозрачной Нитрой и водопады крошечной Кры, что текла зелёной долиной!",
+      "hints": {
+        "hyaline": "прозрачная как стекло",
+        "groves": "рощи"
+      }
+    },
+    {
+      "id": 16,
+      "en": "In those groves and in that vale the children wove wreaths for one another, and at dusk I dreamed strange dreams under the yath-trees on the mountain as I saw below me the lights of the city, and the curving Nithra reflecting a ribbon of stars.",
+      "ru": "В тех рощах и той долине дети плели друг другу венки, а в сумерки под деревьями ят на горе я грезил странными снами и видел внизу городские огни и извилистую Нитру, в которой отражалась лента звёзд.",
+      "hints": {
+        "wove": "плели",
+        "wreaths": "венки"
+      }
+    },
+    {
+      "id": 17,
+      "en": "\"And in the city were palaces of veined and tinted marble, with golden domes and painted walls, and green gardens with cerulean pools and crystal fountains.",
+      "ru": "В городе стояли дворцы из цветного мрамора с прожилками, с золотыми куполами и расписными стенами, и зеленели сады с лазурными прудами и хрустальными фонтанами.",
+      "hints": {
+        "veined": "с прожилками",
+        "cerulean": "лазурные"
+      }
+    },
+    {
+      "id": 18,
+      "en": "Often I played in the gardens and waded in the pools, and lay and dreamed among the pale flowers under the trees.",
+      "ru": "Часто я играл в садах, бродил по мелководью прудов и, лёжа среди бледных цветов под деревьями, предавался мечтам.",
+      "hints": {
+        "waded": "бродил по воде",
+        "pale": "бледные"
+      }
+    },
+    {
+      "id": 19,
+      "en": "And sometimes at sunset I would climb the long hilly street to the citadel and the open place, and look down upon Aira, the magic city of marble and beryl, splendid in a robe of golden flame.",
+      "ru": "А порой на закате поднимался я длинной улицей в гору к цитадели и открытой площади и смотрел вниз на Аиру, волшебный город мрамора и берилла, великолепный в одеянии из золотого пламени.",
+      "hints": {
+        "citadel": "цитадель",
+        "splendid": "великолепный"
+      }
+    },
+    {
+      "id": 20,
+      "en": "\"Long have I missed thee, Aira, for I was but young when we went into exile; but my father was thy King and I shall come again to thee, for it is so decreed of Fate.",
+      "ru": "Долго я томился вдали от тебя, Аира: я был ещё мал, когда мы ушли в изгнание; но отец мой был твоим царём, и я вернусь, ибо так повелела Судьба.",
+      "hints": {
+        "exile": "изгнание",
+        "decreed": "предопределено"
+      }
+    },
+    {
+      "id": 21,
+      "en": "All through seven lands have I sought thee, and some day shall I reign over thy groves and gardens, thy streets and palaces, and sing to men who shall know whereof I sing, and laugh not.",
+      "ru": "В семи землях искал я тебя, и однажды буду царить над твоими рощами и садами, улицами и дворцами и петь людям, которые поймут, о чём я пою, и не засмеются.",
+      "hints": {
+        "reign": "царствовать",
+        "whereof": "о чём"
+      }
+    },
+    {
+      "id": 22,
+      "en": "For I am Iranon, who was a Prince in Aira.\"",
+      "ru": "Ибо я Иранон, некогда бывший принцем Аиры».",
+      "hints": {
+        "for": "ибо",
+        "prince": "принц"
+      }
+    },
+    {
+      "id": 23,
+      "en": "That night the men of Teloth lodged the stranger in a stable, and in the morning an archon came to him and told him to go to the shop of Athok the cobbler, and be apprenticed to him.",
+      "ru": "На ночь люди Телота поместили чужака в конюшне, а утром к нему пришёл архонт и велел пойти в мастерскую сапожника Атока и поступить к нему в ученики.",
+      "hints": {
+        "stable": "конюшня",
+        "apprenticed": "отдан в ученики"
+      }
+    },
+    {
+      "id": 24,
+      "en": "\"But I am Iranon, a singer of songs,\" he said, \"and have no heart for the cobbler's trade.\"",
+      "ru": "«Но я Иранон, певец песен, — сказал он, — и душа моя не лежит к сапожному ремеслу».",
+      "hints": {
+        "trade": "ремесло",
+        "heart": "охота"
+      }
+    },
+    {
+      "id": 25,
+      "en": "\"All in Teloth must toil,\" replied the archon, \"for that is the law.\"",
+      "ru": "«В Телоте все должны трудиться, — ответил архонт, — таков закон».",
+      "hints": {
+        "toil": "трудиться",
+        "law": "закон"
+      }
+    },
+    {
+      "id": 26,
+      "en": "Then said Iranon: \"Wherefore do ye toil; is it not that ye may live and be happy?",
+      "ru": "И молвил Иранон: «Для чего вы трудитесь? Разве не затем, чтоб жить и радоваться?",
+      "hints": {
+        "wherefore": "для чего",
+        "ye": "вы"
+      }
+    },
+    {
+      "id": 27,
+      "en": "And if ye toil only that ye may toil more, when shall happiness find you?",
+      "ru": "А если вы трудитесь только затем, чтобы трудиться ещё больше, когда же вас отыщет счастье?",
+      "hints": {
+        "happiness": "счастье",
+        "find": "отыскать"
+      }
+    },
+    {
+      "id": 28,
+      "en": "Ye toil to live, but is not life made of beauty and song?",
+      "ru": "Вы трудитесь, чтобы жить, но разве жизнь не соткана из красоты и песни?",
+      "hints": {
+        "beauty": "красота",
+        "life": "жизнь"
+      }
+    },
+    {
+      "id": 29,
+      "en": "And if ye suffer no singers among you, where shall be the fruits of your toil?",
+      "ru": "И если не терпите меж собой певцов, где же плоды ваших трудов?",
+      "hints": {
+        "suffer": "терпите",
+        "fruits": "плоды"
+      }
+    },
+    {
+      "id": 30,
+      "en": "Toil without song is like a weary journey without an end.",
+      "ru": "Труд без песни подобен утомительной дороге без конца.",
+      "hints": {
+        "weary": "утомительный",
+        "journey": "дорога"
+      }
+    },
+    {
+      "id": 31,
+      "en": "Were not death more pleasing?\"",
+      "ru": "Разве смерть не была бы отраднее?»",
+      "hints": {
+        "death": "смерть",
+        "pleasing": "отрадная"
+      }
+    },
+    {
+      "id": 32,
+      "en": "But the archon was sullen and did not understand, and rebuked the stranger.",
+      "ru": "Но архонт нахмурился, не понял и стал отчитывать чужака.",
+      "hints": {
+        "sullen": "угрюмый",
+        "rebuked": "отчитал"
+      }
+    },
+    {
+      "id": 33,
+      "en": "\"Thou art a strange youth, and I like not thy face or thy voice.",
+      "ru": "«Странный ты юноша, и не по нраву мне ни лицо твоё, ни голос.",
+      "hints": {
+        "thou": "ты",
+        "thy": "твой"
+      }
+    },
+    {
+      "id": 34,
+      "en": "The words thou speakest are blasphemy, for the gods of Teloth have said that toil is good.",
+      "ru": "Речи твои — кощунство, ибо боги Телота сказали, что труд есть благо.",
+      "hints": {
+        "blasphemy": "кощунство",
+        "toil": "труд"
+      }
+    },
+    {
+      "id": 35,
+      "en": "Our gods have promised us a haven of life beyond death, where there shall be rest without end, and crystal coldness amidst which none shall vex his mind with thought or his eyes with beauty.",
+      "ru": "Боги наши обещали нам за смертным порогом тихую гавань жизни, где будет отдых без конца и хрустальный холод, среди которого никто не станет тревожить ум мыслью, а взор красотою.",
+      "hints": {
+        "haven": "тихая гавань",
+        "vex": "тревожить"
+      }
+    },
+    {
+      "id": 36,
+      "en": "Go thou then to Athok the cobbler or be gone out of the city by sunset.",
+      "ru": "Ступай же к сапожнику Атоку или покинь город до заката.",
+      "hints": {
+        "cobbler": "сапожник",
+        "sunset": "закат"
+      }
+    },
+    {
+      "id": 37,
+      "en": "All here must serve, and song is folly.\"",
+      "ru": "Здесь всякий должен служить, а песни — вздор».",
+      "hints": {
+        "serve": "служить",
+        "folly": "вздор"
+      }
+    },
+    {
+      "id": 38,
+      "en": "So Iranon went out of the stable and walked over the narrow stone streets between the gloomy square houses of granite, seeking something green, for all was of stone.",
+      "ru": "И вышел Иранон из конюшни и пошёл по узким каменным улицам меж угрюмых квадратных домов из гранита, высматривая хоть что-нибудь зелёное, ибо всё было камнем.",
+      "hints": {
+        "narrow": "узкие",
+        "gloomy": "угрюмые"
+      }
+    },
+    {
+      "id": 39,
+      "en": "On the faces of men were frowns, but by the stone embankment along the sluggish river Zuro sate a young boy with sad eyes gazing into the waters to spy green budding branches washed down from the hills by the freshets.",
+      "ru": "Люди хмурились, но на каменной набережной вдоль медлительной Зуро сидел печальноглазый мальчик, вглядываясь в воду в надежде заметить зелёные ветки с почками, принесённые с холмов паводком.",
+      "hints": {
+        "embankment": "набережная",
+        "freshets": "паводки"
+      }
+    },
+    {
+      "id": 40,
+      "en": "And the boy said to him: \"Art thou not indeed he of whom the archons tell, who seekest a far city in a fair land?",
+      "ru": "И мальчик спросил: «Не ты ли тот, про кого толкуют архонты, кто ищет далёкий город в прекрасной земле?",
+      "hints": {
+        "indeed": "в самом деле",
+        "fair": "прекрасный"
+      }
+    },
+    {
+      "id": 41,
+      "en": "I am Romnod, and born in the blood of Teloth, but am not old in the ways of the granite city, and yearn daily for the warm groves and the distant lands of beauty and song.",
+      "ru": "Я Ромнод, и во мне течёт кровь Телота, но я ещё не закоснел в нравах гранитного города и всякий день тоскую по тёплым рощам и далёким странам красоты и песен.",
+      "hints": {
+        "yearn": "тосковать",
+        "ways": "нравы"
+      }
+    },
+    {
+      "id": 42,
+      "en": "Beyond the Karthian hills lieth Oonai, the city of lutes and dancing, which men whisper of and say is both lovely and terrible.",
+      "ru": "За Картийскими холмами лежит Унай, город лютней и танцев; люди шепчутся, что он прекрасен и страшен.",
+      "hints": {
+        "lieth": "лежит",
+        "terrible": "страшный"
+      }
+    },
+    {
+      "id": 43,
+      "en": "Thither would I go were I old enough to find the way, and thither shouldst thou go and thou wouldst sing and have men listen to thee.",
+      "ru": "Я отправился бы туда, будь я достаточно взрослым, чтоб найти дорогу; туда и тебе идти: там ты пел бы, и люди слушали бы тебя.",
+      "hints": {
+        "thither": "туда",
+        "listen": "слушать"
+      }
+    },
+    {
+      "id": 44,
+      "en": "Let us leave the city Teloth and fare together among the hills of spring.",
+      "ru": "Покинем же город Телот, пойдём вдвоём между весенних холмов.",
+      "hints": {
+        "fare": "путешествовать",
+        "leave": "покинуть"
+      }
+    },
+    {
+      "id": 45,
+      "en": "Thou shalt show me the ways of travel and I will attend thy songs at evening when the stars one by one bring dreams to the minds of dreamers.",
+      "ru": "Ты научишь меня странствовать, а я буду внимать по вечерам твоим песням, когда звёзды одна за другою навевают грёзы мечтателям.",
+      "hints": {
+        "attend": "внимать",
+        "dreamers": "мечтатели"
+      }
+    },
+    {
+      "id": 46,
+      "en": "And peradventure it may be that Oonai the city of lutes and dancing is even the fair Aira thou seekest, for it is told that thou hast not known Aira since old days, and a name often changeth.",
+      "ru": "И, быть может, Унай, город лютней и танцев, и есть прекрасная Аира, которую ты ищешь, ведь говорят, Аиры ты не видел с давних пор, а имена нередко меняются.",
+      "hints": {
+        "peradventure": "быть может",
+        "changeth": "меняется"
+      }
+    },
+    {
+      "id": 47,
+      "en": "Let us go to Oonai, O Iranon of the golden head, where men shall know our longings and welcome us as brothers, nor ever laugh or frown at what we say.\"",
+      "ru": "Пойдём в Унай, о златокудрый Иранон: там поймут наши стремления, примут нас как братьев и не станут ни смеяться, ни хмуриться, услышав наши речи».",
+      "hints": {
+        "longings": "стремления",
+        "welcome": "приветствовать"
+      }
+    },
+    {
+      "id": 48,
+      "en": "And Iranon answered: \"Be it so, small one; if any in this stone place yearn for beauty he must seek the mountains and beyond, and I would not leave thee to pine by the sluggish Zuro.",
+      "ru": "Иранон ответил: «Да будет так, малыш. Всякому, кто в этом каменном месте жаждет красоты, надо искать её в горах и дальше, и я не хотел бы оставить тебя томиться у медленной Зуро.",
+      "hints": {
+        "pine": "томиться",
+        "sluggish": "медлительная"
+      }
+    },
+    {
+      "id": 49,
+      "en": "But think not that delight and understanding dwell just across the Karthian hills, or in any spot thou canst find in a day's, or a year's, or a lustrum's journey.",
+      "ru": "Но не думай, что радость и понимание живут сразу за Картийскими холмами или где-нибудь на расстоянии дня, года, а то и пятилетия пути.",
+      "hints": {
+        "delight": "радость",
+        "lustrum's": "пятилетнего"
+      }
+    },
+    {
+      "id": 50,
+      "en": "Behold, when I was small like thee I dwelt in the valley of Narthos by the frigid Xari, where none would listen to my dreams; and I told myself that when older I would go to Sinara on the southern slope, and sing to smiling dromedarymen in the market place.",
+      "ru": "Послушай: когда я был мал, как ты, я жил в долине Нартос у холодной Ксари. Никто не хотел слушать о моих снах, и я говорил себе: вырасту, пойду в Синару на южном склоне и на рыночной площади спою улыбчивым погонщикам верблюдов.",
+      "hints": {
+        "frigid": "ледяная",
+        "slope": "склон"
+      }
+    },
+    {
+      "id": 51,
+      "en": "But when I went to Sinara I found the dromedarymen all drunken and ribald, and saw that their songs were not as mine; so I travelled in a barge down the Xari to onyx-walled Jaren.",
+      "ru": "Но в Синаре погонщики оказались пьяницами и сквернословами, и песни их были не чета моим. Тогда на барке спустился я по Ксари в обнесённый ониксом Ярен.",
+      "hints": {
+        "ribald": "непристойные",
+        "barge": "барка"
+      }
+    },
+    {
+      "id": 52,
+      "en": "And the soldiers at Jaren laughed at me and drave me out, so that I wandered to other cities.",
+      "ru": "Солдаты Ярена осмеяли и прогнали меня, и я заскитался по другим городам.",
+      "hints": {
+        "drave": "прогнали",
+        "wandered": "странствовал"
+      }
+    },
+    {
+      "id": 53,
+      "en": "\"I have seen Stethelos that is below the great cataract, and have gazed on the marsh where Sarnath once stood.",
+      "ru": "Я видел Стетелос ниже великого водопада, созерцал болото, где некогда стоял Сарнат.",
+      "hints": {
+        "cataract": "водопад",
+        "marsh": "болото"
+      }
+    },
+    {
+      "id": 54,
+      "en": "I have been to Thraa, Ilarnek, and Kadatheron on the winding river Ai, and have dwelt long in Olathoë in the land of Lomar.",
+      "ru": "Я бывал в Траа, Иларнеке и Кадатероне на извилистой реке Ай, долго жил в Олатоэ в земле Ломар.",
+      "hints": {
+        "winding": "извилистая",
+        "dwelt": "жил"
+      }
+    },
+    {
+      "id": 55,
+      "en": "But though I have had listeners sometimes, they have ever been few, and I know that welcome shall wait me only in Aira, the city of marble and beryl where my father once ruled as King.",
+      "ru": "Но если и находил я слушателей, их было мало; я знаю, лишь в Аире меня ждёт радушный приём, в городе мрамора и берилла, где некогда царствовал мой отец.",
+      "hints": {
+        "listeners": "слушатели",
+        "ruled": "царствовал"
+      }
+    },
+    {
+      "id": 56,
+      "en": "So for Aira shall we seek, though it were well to visit distant and lute-blessed Oonai across the Karthian hills, which may indeed be Aira, though I think not.",
+      "ru": "Так будем искать Аиру, хотя стоит побывать и в далёком Унае за Картийскими холмами, благословенном звоном лютней; может, это и правда Аира, но я так не думаю.",
+      "hints": {
+        "distant": "далёкий",
+        "visit": "посетить"
+      }
+    },
+    {
+      "id": 57,
+      "en": "Aira's beauty is past imagining, and none can tell of it without rapture, whilst of Oonai the camel-drivers whisper leeringly.\"",
+      "ru": "Красота Аиры превосходит воображение, о ней не скажешь без восторга, а об Унае погонщики верблюдов шепчут с плотоядной ухмылкой».",
+      "hints": {
+        "rapture": "восторг",
+        "leeringly": "с похотливой ухмылкой"
+      }
+    },
+    {
+      "id": 58,
+      "en": "At the sunset Iranon and small Romnod went forth from Teloth, and for long wandered amidst the green hills and cool forests.",
+      "ru": "На закате Иранон и маленький Ромнод покинули Телот и долго странствовали среди зелёных холмов и прохладных лесов.",
+      "hints": {
+        "forth": "прочь",
+        "forests": "леса"
+      }
+    },
+    {
+      "id": 59,
+      "en": "The way was rough and obscure, and never did they seem nearer to Oonai the city of lutes and dancing; but in the dusk as the stars came out Iranon would sing of Aira and its beauties and Romnod would listen, so that they were both happy after a fashion.",
+      "ru": "Путь был труден и неясен; казалось, они ничуть не приближаются к Унаю, городу лютней и танцев. Но в сумерках, когда загорались звёзды, Иранон пел о красотах Аиры, а Ромнод слушал, и оба были по-своему счастливы.",
+      "hints": {
+        "obscure": "неясный",
+        "dusk": "сумерки"
+      }
+    },
+    {
+      "id": 60,
+      "en": "They ate plentifully of fruit and red berries, and marked not the passing of time, but many years must have slipped away.",
+      "ru": "Они досыта ели плоды и красные ягоды и не замечали хода времени; между тем, должно быть, миновало много лет.",
+      "hints": {
+        "plentifully": "вволю",
+        "berries": "ягоды"
+      }
+    },
+    {
+      "id": 61,
+      "en": "Small Romnod was now not so small, and spoke deeply instead of shrilly, though Iranon was always the same, and decked his golden hair with vines and fragrant resins found in the woods.",
+      "ru": "Маленький Ромнод был уже не так мал, и голос его из звонкого стал низким; Иранон же оставался прежним и украшал золотые волосы лозой и душистыми смолами, найденными в лесу.",
+      "hints": {
+        "shrilly": "пронзительно",
+        "resins": "смолы"
+      }
+    },
+    {
+      "id": 62,
+      "en": "So it came to pass one day that Romnod seemed older than Iranon, though he had been very small when Iranon had found him watching for green budding branches in Teloth beside the sluggish stone-banked Zura.",
+      "ru": "И однажды вышло так, что Ромнод казался старше Иранона, хотя был совсем ребёнком, когда Иранон встретил его в Телоте у медлительной Зуры в каменных берегах, где тот высматривал зелёные ветки с почками.",
+      "hints": {
+        "budding": "распускающиеся",
+        "branches": "ветки"
+      }
+    },
+    {
+      "id": 63,
+      "en": "Then one night when the moon was full the travellers came to a mountain crest and looked down upon the myriad lights of Oonai.",
+      "ru": "Однажды в полнолуние странники взошли на горный гребень и увидели внизу несметные огни Уная.",
+      "hints": {
+        "crest": "гребень",
+        "myriad": "несметные"
+      }
+    },
+    {
+      "id": 64,
+      "en": "Peasants had told them they were near, and Iranon knew that this was not his native city of Aira.",
+      "ru": "Крестьяне сказали им, что город близко, и Иранон знал: это не его родная Аира.",
+      "hints": {
+        "peasants": "крестьяне",
+        "native": "родной"
+      }
+    },
+    {
+      "id": 65,
+      "en": "The lights of Oonai were not like those of Aira; for they were harsh and glaring, whilst the lights of Aira shine as softly and magically as shone the moonlight on the floor by the window where Iranon's mother once rocked him to sleep with song.",
+      "ru": "Огни Уная были не как в Аире: резкие и слепящие, тогда как огни Аиры светят так же мягко и волшебно, как лунный свет на полу у окна, где мать некогда песней убаюкивала Иранона.",
+      "hints": {
+        "harsh": "резкие",
+        "glaring": "слепящие"
+      }
+    },
+    {
+      "id": 66,
+      "en": "But Oonai was a city of lutes and dancing; so Iranon and Romnod went down the steep slope that they might find men to whom songs and dreams would bring pleasure.",
+      "ru": "Но Унай был городом лютней и танцев, и Иранон с Ромнодом спустились по крутому склону в надежде найти людей, которым песни и сны доставят радость.",
+      "hints": {
+        "steep": "крутой",
+        "pleasure": "радость"
+      }
+    },
+    {
+      "id": 67,
+      "en": "And when they were come into the town they found rose-wreathed revellers bound from house to house and leaning from windows and balconies, who listened to the songs of Iranon and tossed him flowers and applauded when he was done.",
+      "ru": "В городе они встретили гуляк в венках из роз: те перебегали из дома в дом, свешивались из окон и с балконов, слушали песни Иранона, бросали ему цветы и рукоплескали, когда он смолкал.",
+      "hints": {
+        "revellers": "гуляки",
+        "applauded": "рукоплескали"
+      }
+    },
+    {
+      "id": 68,
+      "en": "Then for a moment did Iranon believe he had found those who thought and felt even as he, though the town was not an hundredth so fair as Aira.",
+      "ru": "На миг Иранон поверил, что нашёл людей, которые чувствуют и думают так же, как он, хотя город не стоил и сотой доли красоты Аиры.",
+      "hints": {
+        "moment": "мгновение",
+        "hundredth": "сотая часть"
+      }
+    },
+    {
+      "id": 69,
+      "en": "When dawn came Iranon looked about with dismay, for the domes of Oonai were not golden in the sun, but gray and dismal.",
+      "ru": "На рассвете Иранон с унынием огляделся: в солнечном свете купола Уная казались серыми и угрюмыми вместо золотых.",
+      "hints": {
+        "dismay": "уныние",
+        "domes": "купола"
+      }
+    },
+    {
+      "id": 70,
+      "en": "And the men of Oonai were pale with revelling, and dull with wine, and unlike the radiant men of Aira.",
+      "ru": "А люди Уная были бледны от разгула, одурманены вином и непохожи на сияющих людей Аиры.",
+      "hints": {
+        "revelling": "разгул",
+        "radiant": "сияющие"
+      }
+    },
+    {
+      "id": 71,
+      "en": "But because the people had thrown him blossoms and acclaimed his songs Iranon stayed on, and with him Romnod, who liked the revelry of the town and wore in his dark hair roses and myrtle.",
+      "ru": "Но люди осыпали его цветами и славили песни, и потому Иранон остался; с ним остался и Ромнод, которому полюбились городские пиры и который вплетал в тёмные волосы розы и мирт.",
+      "hints": {
+        "acclaimed": "восхваляли",
+        "myrtle": "мирт"
+      }
+    },
+    {
+      "id": 72,
+      "en": "Often at night Iranon sang to the revellers, but he was always as before, crowned only with the vine of the mountains and remembering the marble streets of Aira and the hyaline Nithra.",
+      "ru": "Часто ночами Иранон пел для пирующих, но сам оставался прежним, увенчанным лишь горной лозой, помнящим мраморные улицы Аиры и прозрачную Нитру.",
+      "hints": {
+        "crowned": "увенчанный",
+        "remembering": "помнящий"
+      }
+    },
+    {
+      "id": 73,
+      "en": "In the frescoed halls of the monarch did he sing, upon a crystal dais raised over a floor that was a mirror, and as he sang, he brought pictures to his hearers till the floor seemed to reflect old, beautiful and half-remembered things instead of the wine-reddened feasters who pelted him with roses.",
+      "ru": "Он пел в расписанных фресками чертогах владыки, на хрустальном помосте над зеркальным полом; его песни рождали в слушателях образы, и казалось, что в полу отражаются давние, прекрасные, полузабытые вещи вместо раскрасневшихся от вина гуляк, осыпавших певца розами.",
+      "hints": {
+        "dais": "помост",
+        "feasters": "пирующие"
+      }
+    },
+    {
+      "id": 74,
+      "en": "And the King bade him put away his tattered purple, and clothed him in satin and cloth-of-gold, with rings of green jade and bracelets of tinted ivory, and lodged him in a gilded and tapestried chamber on a bed of sweet carven wood with canopies and coverlets of flower-embroidered silk.",
+      "ru": "Царь велел ему сбросить изорванный пурпур, одел в атлас и золотую парчу, дал перстни из зелёного нефрита и браслеты из крашеной слоновой кости и поселил в позолоченном покое с гобеленами, на ложе из душистого резного дерева под балдахином и покрывалами из шёлка, расшитого цветами.",
+      "hints": {
+        "jade": "нефрит",
+        "canopies": "балдахины"
+      }
+    },
+    {
+      "id": 75,
+      "en": "Thus dwelt Iranon in Oonai, the city of lutes and dancing.",
+      "ru": "Так жил Иранон в Унае, городе лютней и танцев.",
+      "hints": {
+        "thus": "так",
+        "dwelt": "жил"
+      }
+    },
+    {
+      "id": 76,
+      "en": "It is not known how long Iranon tarried in Oonai, but one day the King brought to the palace some wild whirling dancers from the Liranian desert, and dusky flute-players from Drinen in the East, and after that the revellers threw their roses not so much at Iranon as at the dancers and the flute-players.",
+      "ru": "Неведомо, сколько Иранон пробыл в Унае, но однажды царь привёл во дворец неистово кружащихся танцоров из Лиранийской пустыни и смуглых флейтистов из восточного Дринена, и с тех пор гуляки бросали розы больше танцорам и флейтистам, чем Иранону.",
+      "hints": {
+        "tarried": "задержался",
+        "whirling": "кружащиеся"
+      }
+    },
+    {
+      "id": 77,
+      "en": "And day by day that Romnod who had been a small boy in granite Teloth grew coarser and redder with wine, till he dreamed less and less, and listened with less delight to the songs of Iranon.",
+      "ru": "А Ромнод, когда-то маленький мальчик в гранитном Телоте, день ото дня всё больше грубел и краснел от вина, реже предавался грёзам и с меньшей радостью слушал песни Иранона.",
+      "hints": {
+        "coarser": "грубее",
+        "delight": "наслаждение"
+      }
+    },
+    {
+      "id": 78,
+      "en": "But though Iranon was sad he ceased not to sing, and at evening told again his dreams of Aira, the city of marble and beryl.",
+      "ru": "Но как ни печален был Иранон, он не переставал петь и вечерами снова рассказывал сны об Аире, городе мрамора и берилла.",
+      "hints": {
+        "ceased": "перестал",
+        "dreams": "сны"
+      }
+    },
+    {
+      "id": 79,
+      "en": "Then one night the reddened and fattened Romnod snored heavily amidst the poppied silks of his banquet-couch and died writhing, whilst Iranon, pale and slender, sang to himself in a far corner.",
+      "ru": "Однажды ночью растолстевший, багроволицый Ромнод тяжело захрапел среди шёлковых подушек с маками на пиршественном ложе и умер в судорогах, а бледный стройный Иранон в дальнем углу тихо пел самому себе.",
+      "hints": {
+        "snored": "храпел",
+        "writhing": "корчась"
+      }
+    },
+    {
+      "id": 80,
+      "en": "And when Iranon had wept over the grave of Romnod and strewn it with green budding branches, such as Romnod used to love, he put aside his silks and gauds and went forgotten out of Oonai the city of lutes and dancing clad only in the ragged purple in which he had come, and garlanded with fresh vines from the mountains.",
+      "ru": "Оплакав Ромнода и устлав могилу зелёными ветками с почками, какие тот любил, Иранон отложил шелка и побрякушки и, всеми позабытый, покинул Унай, город лютней и танцев, в том рваном пурпуре, в котором пришёл, с венком из свежих горных лоз на голове.",
+      "hints": {
+        "strewn": "усыпал",
+        "gauds": "побрякушки"
+      }
+    },
+    {
+      "id": 81,
+      "en": "Into the sunset wandered Iranon, seeking still for his native land and for men who would understand and cherish his songs and dreams.",
+      "ru": "Навстречу закату брёл Иранон, всё ещё ища родную землю и людей, которые поймут и полюбят его песни и сны.",
+      "hints": {
+        "seeking": "ища",
+        "cherish": "дорожить"
+      }
+    },
+    {
+      "id": 82,
+      "en": "In all the cities of Cydathria and in the lands beyond the Bnazic desert gay-faced children laughed at his olden songs and tattered robe of purple; but Iranon stayed ever young, and wore wreaths upon his golden head whilst he sang of Aira.",
+      "ru": "Во всех городах Кидатрии и в землях за Бназской пустыней веселолицые дети смеялись над старинными песнями и рваным пурпуром, но Иранон оставался вечно юным и, воспевая Аиру, носил венки на золотых волосах.",
+      "hints": {
+        "olden": "старинные",
+        "wreaths": "венки"
+      }
+    },
+    {
+      "id": 83,
+      "en": "So came he one night to the squalid cot of an antique shepherd, bent and dirty, who kept flocks on a stony slope above a quicksand marsh.",
+      "ru": "Так однажды вечером он подошёл к убогой хижине древнего пастуха, сгорбленного и грязного, который пас стада на каменистом склоне над топью зыбучих песков.",
+      "hints": {
+        "squalid": "убогая",
+        "flocks": "стада"
+      }
+    },
+    {
+      "id": 84,
+      "en": "To this man Iranon spoke, as to so many others: \"Canst thou tell me where I may find Aira, the city of marble and beryl, where flows the hyaline Nithra and where the falls of the tiny Kra sing to verdant valleys and hills forested with yath-trees?\"",
+      "ru": "Его, как и многих прежде, Иранон спросил: «Не скажешь ли, где найти Аиру, город мрамора и берилла, где течёт прозрачная Нитра и где водопады крошечной Кры поют зелёным долинам и холмам, поросшим деревьями ят?»",
+      "hints": {
+        "verdant": "зеленеющие",
+        "falls": "водопады"
+      }
+    },
+    {
+      "id": 85,
+      "en": "And the shepherd, hearing, looked long and strangely at Iranon, as if recalling something very far away in time, and noted each line of the stranger's face, and his golden hair, and his crown of vine-leaves.",
+      "ru": "Услышав это, пастух долго и странно глядел на Иранона, словно вспоминал что-то в далёком прошлом, и разглядывал каждую черту лица чужака, его золотые волосы и венок из виноградных листьев.",
+      "hints": {
+        "recalling": "вспоминая",
+        "crown": "венок"
+      }
+    },
+    {
+      "id": 86,
+      "en": "But he was old, and replied: \"O stranger, I have indeed heard the name of Aira, and the other names thou hast spoken, but they come to me from afar down the waste of long years.",
+      "ru": "Но он был стар и ответил: «О чужеземец, я и правда слыхал имя Аиры и другие имена, которые ты назвал, но доносятся они издалека, через пустыню долгих лет.",
+      "hints": {
+        "afar": "издалека",
+        "waste": "пустошь"
+      }
+    },
+    {
+      "id": 87,
+      "en": "I heard them in my youth from the lips of a playmate, a beggar's boy given to strange dreams, who would weave long tales about the moon and the flowers and the west wind.",
+      "ru": "В юности я слышал их от товарища по играм, сына нищего, склонного к странным грёзам: он сплетал длинные сказки о луне, цветах и западном ветре.",
+      "hints": {
+        "playmate": "товарищ по играм",
+        "weave": "сплетать"
+      }
+    },
+    {
+      "id": 88,
+      "en": "We used to laugh at him, for we knew him from his birth though he thought himself a King's son.",
+      "ru": "Мы смеялись над ним: ведь мы знали его с рождения, а он считал себя царским сыном.",
+      "hints": {
+        "birth": "рождение",
+        "son": "сын"
+      }
+    },
+    {
+      "id": 89,
+      "en": "He was comely, even as thou, but full of folly and strangeness; and he ran away when small to find those who would listen gladly to his songs and dreams.",
+      "ru": "Он был пригож, как ты, но полон безрассудства и причуд; ещё ребёнком убежал искать тех, кто охотно слушал бы его песни и сны.",
+      "hints": {
+        "comely": "пригожий",
+        "folly": "безрассудство"
+      }
+    },
+    {
+      "id": 90,
+      "en": "How often hath he sung to me of lands that never were, and things that never can be!",
+      "ru": "Сколько раз он пел мне о странах, которых никогда не было, и вещах, которым никогда не бывать!",
+      "hints": {
+        "lands": "страны",
+        "never": "никогда"
+      }
+    },
+    {
+      "id": 91,
+      "en": "Of Aira did he speak much; of Aira and the river Nithra, and the falls of the tiny Kra.",
+      "ru": "Много говорил он об Аире, об Аире и реке Нитре и о водопадах крошечной Кры.",
+      "hints": {
+        "river": "река",
+        "tiny": "крошечная"
+      }
+    },
+    {
+      "id": 92,
+      "en": "There would he ever say he once dwelt as a Prince, though here we knew him from his birth.",
+      "ru": "Всё твердил, что жил там принцем, хотя мы знали его здесь с самого рождения.",
+      "hints": {
+        "prince": "принц",
+        "birth": "рождение"
+      }
+    },
+    {
+      "id": 93,
+      "en": "Nor was there ever a marble city of Aira, or those who could delight in strange songs, save in the dreams of mine old playmate Iranon who is gone.\"",
+      "ru": "И не было мраморного города Аиры, не было и тех, кого радуют странные песни, разве что в мечтах моего давнего товарища Иранона, которого больше нет».",
+      "hints": {
+        "save": "кроме как",
+        "gone": "ушедший"
+      }
+    },
+    {
+      "id": 94,
+      "en": "And in the twilight, as the stars came out one by one and the moon cast on the marsh a radiance like that which a child sees quivering on the floor as he is rocked to sleep at evening, there walked into the lethal quicksands a very old man in tattered purple, crowned with withered vine leaves and gazing ahead as if upon the golden domes of a fair city where dreams are understood.",
+      "ru": "И в сумерках, когда одна за другой вышли звёзды и луна разлила над болотом свет, подобный тому, что дрожит на полу перед глазами ребёнка, которого вечером укачивают, в гибельные зыбучие пески вошёл глубокий старик в рваном пурпуре, с венком из увядших листьев лозы, глядя вперёд, словно на золотые купола прекрасного города, где понимают сны.",
+      "hints": {
+        "lethal": "гибельные",
+        "withered": "увядшие"
+      }
+    },
+    {
+      "id": 95,
+      "en": "That night something of youth and beauty died in the elder world.",
+      "ru": "В ту ночь что-то от юности и красоты умерло в древнем мире.",
+      "hints": {
+        "youth": "юность",
+        "elder": "древний"
+      }
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "id": "prophets-paradise-1895-original-v1",
+  "title": "The Prophets’ Paradise",
+  "author": "Robert W. Chambers",
+  "level": "C2",
+  "year": 1895,
+  "genre": "Стихотворения в прозе",
+  "description": "В мастерской, у ворот и за кулисами герои встречают олицетворённые любовь, судьбу и истину.",
+  "source": "https://en.wikisource.org/wiki/The_King_in_Yellow/The_Prophets%27_Paradise",
+  "rights": "Общественное достояние в США (текст указанного издания).",
+  "wordCount": 1043,
+  "chapterStarts": [
+    0,
+    12,
+    22,
+    36,
+    53,
+    69
+  ],
+  "sentences": [
+    {
+      "id": 1,
+      "en": "“If but the Vine and Love Abjuring Band Are in the Prophets’ Paradise to stand, Alack, I doubt the Prophets’ Paradise, Were empty as the hollow of one’s hand.”",
+      "ru": "«Коль в пророков рай войдут лишь те, кто от любви и винной лозы отрёкся, увы, боюсь, что этот рай пророков пустынен, как впадина ладони».",
+      "hints": {
+        "vine": "виноградная лоза",
+        "abjuring": "отрекающийся"
+      }
+    },
+    {
+      "id": 2,
+      "en": "The Studio.",
+      "ru": "Мастерская.",
+      "hints": {
+        "the": "определённый артикль",
+        "studio": "мастерская художника"
+      }
+    },
+    {
+      "id": 3,
+      "en": "He smiled, saying: “Seek her throughout the world.",
+      "ru": "Он улыбнулся и сказал: «Ищи её по всему свету».",
+      "hints": {
+        "seek": "ищи",
+        "throughout": "повсюду"
+      }
+    },
+    {
+      "id": 4,
+      "en": "I said, “Why tell me of the world?",
+      "ru": "Я сказал: «Зачем ты говоришь мне о свете?",
+      "hints": {
+        "why": "зачем",
+        "world": "свет"
+      }
+    },
+    {
+      "id": 5,
+      "en": "My world is here, between these walls and the sheet of glass above; here among gilded flagons and dull jewelled arms, tarnished frames and canvasses, black chests and high backed chairs, quaintly carved and stained in blue and gold.",
+      "ru": "Мой мир здесь, между этими стенами и стеклянной кровлей; здесь, среди золочёных кувшинов и тусклого оружия в самоцветах, потемневших рам и холстов, чёрных сундуков и стульев с высокими спинками, причудливо вырезанными и расписанными синим и золотом.",
+      "hints": {
+        "flagons": "кувшины",
+        "arms": "оружие"
+      }
+    },
+    {
+      "id": 6,
+      "en": "“For whom do you wait?” he said, and I answered, “When she comes I shall know her.”",
+      "ru": "— Кого ты ждёшь? — спросил он, и я ответил: — Когда она придёт, я узнаю её.",
+      "hints": {
+        "whom": "кого",
+        "wait": "ждать"
+      }
+    },
+    {
+      "id": 7,
+      "en": "On my hearth a tongue of flame whispered secrets to the whitening ashes.",
+      "ru": "В моём очаге язычок пламени нашёптывал тайны белеющей золе.",
+      "hints": {
+        "hearth": "очаг",
+        "ashes": "зола"
+      }
+    },
+    {
+      "id": 8,
+      "en": "In the street below I heard footsteps, a voice, and a song.",
+      "ru": "С улицы внизу я услышал шаги, голос и песню.",
+      "hints": {
+        "footsteps": "шаги",
+        "below": "внизу"
+      }
+    },
+    {
+      "id": 9,
+      "en": "“For whom then do you wait?” he said, and I answered, “I shall know her.”",
+      "ru": "— Так кого же ты ждёшь? — спросил он, и я ответил: — Я узнаю её.",
+      "hints": {
+        "then": "же",
+        "answered": "ответил"
+      }
+    },
+    {
+      "id": 10,
+      "en": "Footsteps, a voice, and a song in the street below, and I knew the song but neither the steps nor the voice.",
+      "ru": "Шаги, голос и песня на улице внизу; песню я узнал, но ни шагов, ни голоса.",
+      "hints": {
+        "neither": "ни",
+        "voice": "голос"
+      }
+    },
+    {
+      "id": 11,
+      "en": "“Fool!” he cried, “the song is the same, the voice and steps have but changed with years!”",
+      "ru": "— Глупец! — воскликнул он. — Песня всё та же, это голос и шаги переменились с годами!",
+      "hints": {
+        "fool": "глупец",
+        "changed": "изменились"
+      }
+    },
+    {
+      "id": 12,
+      "en": "On the hearth a tongue of flame whispered above the whitening ashes: “Wait no more; they have passed, the steps and the voice in the street below.”",
+      "ru": "В очаге над белеющей золой шепнул язычок пламени: «Больше не жди: миновали и шаги, и голос на улице внизу».",
+      "hints": {
+        "flame": "пламя",
+        "passed": "миновали"
+      }
+    },
+    {
+      "id": 13,
+      "en": "Then he smiled, saying: “For whom do you wait?",
+      "ru": "Тогда он улыбнулся и сказал: «Кого ты ждёшь?",
+      "hints": {
+        "smiled": "улыбнулся",
+        "wait": "ждать"
+      }
+    },
+    {
+      "id": 14,
+      "en": "Seek her throughout the world!”",
+      "ru": "Ищи её по всему свету!»",
+      "hints": {
+        "seek": "ищи",
+        "world": "свет"
+      }
+    },
+    {
+      "id": 15,
+      "en": "I answered, “My world is here between these walls and the sheet of glass above; here among gilded flagons and dull jewelled arms, tarnished frames and canvasses, black chests and high-backed chairs, quaintly carved and stained in blue and gold.”",
+      "ru": "Я ответил: «Мой мир здесь, между этими стенами и стеклянной кровлей; здесь, среди золочёных кувшинов и тусклого оружия в самоцветах, потемневших рам и холстов, чёрных сундуков и стульев с высокими спинками, причудливо вырезанными и расписанными синим и золотом».",
+      "hints": {
+        "tarnished": "потемневшие",
+        "carved": "резные"
+      }
+    },
+    {
+      "id": 16,
+      "en": "The Phantom.",
+      "ru": "Призрак.",
+      "hints": {
+        "phantom": "призрак",
+        "the": "определённый артикль"
+      }
+    },
+    {
+      "id": 17,
+      "en": "The Phantom of the Past would go no further.",
+      "ru": "Призрак Прошлого не хотел идти дальше.",
+      "hints": {
+        "past": "прошлое",
+        "further": "дальше"
+      }
+    },
+    {
+      "id": 18,
+      "en": "“If it is true,” she sighed, “that you find in me a friend, let us turn back together, You will forget, here, under the summer sky.”",
+      "ru": "«Если ты и правда видишь во мне друга, — вздохнула она, — давай вместе повернём назад. Здесь, под летним небом, ты забудешь».",
+      "hints": {
+        "sighed": "вздохнула",
+        "forget": "забудешь"
+      }
+    },
+    {
+      "id": 19,
+      "en": "I held her close, pleading, caressing; I seized her, white with anger, but she resisted.",
+      "ru": "Я прижимал её к себе, умолял, ласкал; побелев от гнева, схватил её, но она противилась.",
+      "hints": {
+        "pleading": "умоляя",
+        "resisted": "сопротивлялась"
+      }
+    },
+    {
+      "id": 20,
+      "en": "“If it is true,” she sighed, “that you find in me a friend, let us turn back together.”",
+      "ru": "«Если ты и правда видишь во мне друга, — вздохнула она, — давай вместе повернём назад».",
+      "hints": {
+        "together": "вместе",
+        "friend": "друг"
+      }
+    },
+    {
+      "id": 21,
+      "en": "The Phantom of the Past would go no further.",
+      "ru": "Призрак Прошлого не хотел идти дальше.",
+      "hints": {
+        "phantom": "призрак",
+        "further": "дальше"
+      }
+    },
+    {
+      "id": 22,
+      "en": "The Sacrifice.",
+      "ru": "Жертва.",
+      "hints": {
+        "the": "определённый артикль",
+        "sacrifice": "жертва"
+      }
+    },
+    {
+      "id": 23,
+      "en": "I went into a field of flowers, whose petals are whiter than snow and whose hearts are pure gold.",
+      "ru": "Я вошёл в поле, полное цветов, чьи лепестки белее снега, а сердцевины — чистое золото.",
+      "hints": {
+        "petals": "лепестки",
+        "hearts": "сердцевины"
+      }
+    },
+    {
+      "id": 24,
+      "en": "Far afield a woman cried, “I have killed him I loved!” and from a jar she poured blood upon the flowers whose petals are whiter than snow and whose hearts are pure gold.",
+      "ru": "Вдали среди поля женщина кричала: «Я убила того, кого любила!» — и лила кровь из кувшина на цветы, чьи лепестки белее снега, а сердцевины — чистое золото.",
+      "hints": {
+        "jar": "кувшин",
+        "poured": "лила"
+      }
+    },
+    {
+      "id": 25,
+      "en": "Far afield I followed, and on the jar I read a thousand names, while from within the fresh blood bubbled to the brim.",
+      "ru": "Я шёл за ней далеко в поле и прочёл на кувшине тысячу имён, а внутри до самого края бурлила свежая кровь.",
+      "hints": {
+        "bubbled": "бурлила",
+        "brim": "край"
+      }
+    },
+    {
+      "id": 26,
+      "en": "“I have killed him I loved!” she cried.",
+      "ru": "«Я убила того, кого любила!» — кричала она.",
+      "hints": {
+        "killed": "убила",
+        "loved": "любила"
+      }
+    },
+    {
+      "id": 27,
+      "en": "“The world’s athirst; now let it drink!”",
+      "ru": "«Мир томится жаждой — пусть же пьёт!»",
+      "hints": {
+        "athirst": "томится жаждой",
+        "drink": "пить"
+      }
+    },
+    {
+      "id": 28,
+      "en": "She passed, and far afield I watched her pouring blood upon the flowers whose petals are whiter than snow and whose hearts are pure gold.",
+      "ru": "Она прошла мимо, и далеко в поле я видел, как она льёт кровь на цветы, чьи лепестки белее снега, а сердцевины — чистое золото.",
+      "hints": {
+        "watched": "наблюдал",
+        "pouring": "льющая"
+      }
+    },
+    {
+      "id": 29,
+      "en": "Destiny. I came to the bridge which few may pass.",
+      "ru": "Судьба. Я подошёл к мосту, перейти который дано немногим.",
+      "hints": {
+        "destiny": "судьба",
+        "bridge": "мост"
+      }
+    },
+    {
+      "id": 30,
+      "en": "“Pass!” cried the keeper, but I laughed, saying, “There is time;” and he smiled and shut the gates.",
+      "ru": "«Проходи!» — крикнул страж, но я рассмеялся: «Время ещё есть», — и он улыбнулся и затворил ворота.",
+      "hints": {
+        "keeper": "страж",
+        "gates": "ворота"
+      }
+    },
+    {
+      "id": 31,
+      "en": "To the bridge which few may pass came young an old.",
+      "ru": "К мосту, перейти который дано немногим, приходили и стар и млад.",
+      "hints": {
+        "young": "молодые",
+        "old": "старые"
+      }
+    },
+    {
+      "id": 32,
+      "en": "All were refused.",
+      "ru": "Всем отказывали.",
+      "hints": {
+        "all": "всем",
+        "refused": "отказано"
+      }
+    },
+    {
+      "id": 33,
+      "en": "Idly I stood and counted them, until, wearied of their noise and lamentations, I came again to the bridge which few may pass.",
+      "ru": "Я праздно стоял и считал их, пока, утомлённый шумом и стенаниями, не подошёл снова к мосту, перейти который дано немногим.",
+      "hints": {
+        "idly": "праздно",
+        "lamentations": "стенания"
+      }
+    },
+    {
+      "id": 34,
+      "en": "Those in the throng about the gates shrieked out, “He comes too late!”",
+      "ru": "Люди, толпившиеся у ворот, закричали: «Он опоздал!»",
+      "hints": {
+        "throng": "толпа",
+        "shrieked": "пронзительно закричали"
+      }
+    },
+    {
+      "id": 35,
+      "en": "But I laughed saying, “There is time.”",
+      "ru": "Но я рассмеялся: «Время ещё есть».",
+      "hints": {
+        "laughed": "рассмеялся",
+        "time": "время"
+      }
+    },
+    {
+      "id": 36,
+      "en": "“Pass!” cried the keeper as I entered; then smiled and shut the gates.",
+      "ru": "«Проходи!» — крикнул страж, когда я входил, и с улыбкой затворил ворота.",
+      "hints": {
+        "entered": "входил",
+        "shut": "затворил"
+      }
+    },
+    {
+      "id": 37,
+      "en": "The Throng.",
+      "ru": "Толпа.",
+      "hints": {
+        "the": "определённый артикль",
+        "throng": "толпа"
+      }
+    },
+    {
+      "id": 38,
+      "en": "There, where the throng was thickest in the street, I stood with Pierrot.",
+      "ru": "Там, в самой гуще уличной толпы, я стоял с Пьеро.",
+      "hints": {
+        "thickest": "самая густая",
+        "street": "улица"
+      }
+    },
+    {
+      "id": 39,
+      "en": "All eyes were turned on me.",
+      "ru": "Все взгляды были обращены на меня.",
+      "hints": {
+        "eyes": "глаза",
+        "turned": "обращены"
+      }
+    },
+    {
+      "id": 40,
+      "en": "“What are they laughing at?”",
+      "ru": "«Над чем они смеются?» —",
+      "hints": {
+        "what": "что",
+        "laughing": "смеются"
+      }
+    },
+    {
+      "id": 41,
+      "en": "I asked, but he grinned, dusting the chalk from my black cloak.",
+      "ru": "спросил я, но он лишь ухмыльнулся, стряхивая мел с моего чёрного плаща.",
+      "hints": {
+        "chalk": "мел",
+        "cloak": "плащ"
+      }
+    },
+    {
+      "id": 42,
+      "en": "“I cannot see; it must be something droll, perhaps an honest thief!”",
+      "ru": "«Я не вижу; должно быть, что-то забавное — быть может, честный вор!»",
+      "hints": {
+        "droll": "забавное",
+        "thief": "вор"
+      }
+    },
+    {
+      "id": 43,
+      "en": "All eyes were turned on me.",
+      "ru": "Все взгляды были обращены на меня.",
+      "hints": {
+        "eyes": "взгляды",
+        "turned": "обращены"
+      }
+    },
+    {
+      "id": 44,
+      "en": "“He has robbed you of your purse!” they laughed.",
+      "ru": "«Он украл у тебя кошель!» — смеялись они.",
+      "hints": {
+        "robbed": "обокрал",
+        "purse": "кошель"
+      }
+    },
+    {
+      "id": 45,
+      "en": "“My purse!”",
+      "ru": "«Мой кошель!» —",
+      "hints": {
+        "my": "мой",
+        "purse": "кошель"
+      }
+    },
+    {
+      "id": 46,
+      "en": "I cried; “Pierrot—help! it is a thief!”",
+      "ru": "закричал я. — Пьеро, помоги, вор!»",
+      "hints": {
+        "help": "помоги",
+        "thief": "вор"
+      }
+    },
+    {
+      "id": 47,
+      "en": "They laughed: “He has robbed you of your purse!”",
+      "ru": "Они смеялись: «Он украл у тебя кошель!»",
+      "hints": {
+        "laughed": "смеялись",
+        "purse": "кошель"
+      }
+    },
+    {
+      "id": 48,
+      "en": "Then Truth stepped out holding a mirror.",
+      "ru": "Тогда вперёд выступила Истина с зеркалом в руках.",
+      "hints": {
+        "truth": "истина",
+        "mirror": "зеркало"
+      }
+    },
+    {
+      "id": 49,
+      "en": "“If he is an honest thief,” cried Truth, “Pierrot shall find him with this mirror!” but he only grinned dusting the chalk from my black cloak.",
+      "ru": "«Если он честный вор, — воскликнула Истина, — Пьеро найдёт его с помощью этого зеркала!» Но он только ухмыльнулся, стряхивая мел с моего чёрного плаща.",
+      "hints": {
+        "honest": "честный",
+        "grinned": "ухмыльнулся"
+      }
+    },
+    {
+      "id": 50,
+      "en": "“You see,” he said, “Truth is an honest thief, she brings you back your mirror.”",
+      "ru": "«Видишь, — сказал он, — Истина — честный вор: она возвращает тебе твоё зеркало».",
+      "hints": {
+        "brings": "приносит",
+        "back": "обратно"
+      }
+    },
+    {
+      "id": 51,
+      "en": "All eyes were turned on me.",
+      "ru": "Все взгляды были обращены на меня.",
+      "hints": {
+        "all": "все",
+        "eyes": "взгляды"
+      }
+    },
+    {
+      "id": 52,
+      "en": "“Arrest Truth!”",
+      "ru": "«Арестуйте Истину!» —",
+      "hints": {
+        "arrest": "арестуйте",
+        "truth": "истина"
+      }
+    },
+    {
+      "id": 53,
+      "en": "I cried, forgetting it was not a mirror but a purse I lost, standing with Pierrot, there, where the throng was thickest in the street.",
+      "ru": "закричал я, позабыв, что потерял кошель, а не зеркало, пока стоял с Пьеро там, в самой гуще уличной толпы.",
+      "hints": {
+        "forgetting": "позабыв",
+        "lost": "потерял"
+      }
+    },
+    {
+      "id": 54,
+      "en": "The Jester.",
+      "ru": "Шут.",
+      "hints": {
+        "the": "определённый артикль",
+        "jester": "шут"
+      }
+    },
+    {
+      "id": 55,
+      "en": "“Was she fair?”",
+      "ru": "«Она была хороша собой?» —",
+      "hints": {
+        "fair": "красива",
+        "she": "она"
+      }
+    },
+    {
+      "id": 56,
+      "en": "I asked, but he only chuckled, listening to the bells jingling on his cap.",
+      "ru": "спросил я, но он лишь хихикнул, слушая, как звенят бубенчики на колпаке.",
+      "hints": {
+        "bells": "бубенчики",
+        "cap": "колпак"
+      }
+    },
+    {
+      "id": 57,
+      "en": "“Stabbed,” he tittered; “think of the long journey, the days of peril, the dreadful nights!",
+      "ru": "«Заколот, — захихикал он. — Подумай о долгом пути, об опасных днях, об ужасных ночах!",
+      "hints": {
+        "stabbed": "заколот",
+        "peril": "опасность"
+      }
+    },
+    {
+      "id": 58,
+      "en": "Think how he wandered, for her sake, year after year, through hostile lands, yearning for kith and kin, yearning for her!”",
+      "ru": "Подумай, как ради неё он год за годом скитался по враждебным землям, тоскуя по родным и близким, тоскуя по ней!»",
+      "hints": {
+        "hostile": "враждебные",
+        "yearning": "тоскуя"
+      }
+    },
+    {
+      "id": 59,
+      "en": "“Stabbed,” he tittered, listening to the bells jingling on his cap.",
+      "ru": "«Заколот», — захихикал он, слушая звон бубенчиков на колпаке.",
+      "hints": {
+        "tittered": "захихикал",
+        "jingling": "позвякивающие"
+      }
+    },
+    {
+      "id": 60,
+      "en": "“Was she fair?”",
+      "ru": "«Она была хороша собой?» —",
+      "hints": {
+        "fair": "красива",
+        "was": "была"
+      }
+    },
+    {
+      "id": 61,
+      "en": "I asked, but he only snarled, muttering to the bells jingling on his cap.",
+      "ru": "спросил я, но он лишь огрызнулся и что-то пробормотал звенящим на колпаке бубенчикам.",
+      "hints": {
+        "snarled": "огрызнулся",
+        "muttering": "бормоча"
+      }
+    },
+    {
+      "id": 62,
+      "en": "“She kissed him at the gate,” he tittered, “but in the hall his brother’s welcome touched his heart.”",
+      "ru": "«Она поцеловала его у ворот, — захихикал он, — но в зале приветствие брата тронуло самое его сердце».",
+      "hints": {
+        "kissed": "поцеловала",
+        "welcome": "приветствие"
+      }
+    },
+    {
+      "id": 63,
+      "en": "“Was she fair?”",
+      "ru": "«Она была хороша собой?» —",
+      "hints": {
+        "fair": "красива",
+        "she": "она"
+      }
+    },
+    {
+      "id": 64,
+      "en": "I asked.",
+      "ru": "спросил я.",
+      "hints": {
+        "i": "я",
+        "asked": "спросил"
+      }
+    },
+    {
+      "id": 65,
+      "en": "“Stabbed,” he chuckled; “think of the long journey, the days of peril, the dreadful nights!",
+      "ru": "«Заколот, — усмехнулся он. — Подумай о долгом пути, об опасных днях, об ужасных ночах!",
+      "hints": {
+        "journey": "путь",
+        "dreadful": "ужасные"
+      }
+    },
+    {
+      "id": 66,
+      "en": "Think how he wandered, for her sake, year after year, through hostile lands, yearning for kith and kin, yearning for her!",
+      "ru": "Подумай, как ради неё он год за годом скитался по враждебным землям, тоскуя по родным и близким, тоскуя по ней!",
+      "hints": {
+        "wandered": "скитался",
+        "kin": "родные"
+      }
+    },
+    {
+      "id": 67,
+      "en": "“She kissed him at the gate, but in the hall his brother’s welcome touched his heart.”",
+      "ru": "Она поцеловала его у ворот, но в зале приветствие брата тронуло самое его сердце».",
+      "hints": {
+        "hall": "зал",
+        "heart": "сердце"
+      }
+    },
+    {
+      "id": 68,
+      "en": "“Was she fair?”",
+      "ru": "«Она была хороша собой?» —",
+      "hints": {
+        "fair": "красива",
+        "was": "была"
+      }
+    },
+    {
+      "id": 69,
+      "en": "I asked; but he only snarled, listening to the bells jingling in his cap.",
+      "ru": "спросил я; но он лишь огрызнулся, слушая звон бубенчиков на колпаке.",
+      "hints": {
+        "listening": "прислушиваясь",
+        "bells": "бубенчики"
+      }
+    },
+    {
+      "id": 70,
+      "en": "The Green Room.",
+      "ru": "Уборная артистов.",
+      "hints": {
+        "green": "зелёная (в названии актёрской)",
+        "room": "комната"
+      }
+    },
+    {
+      "id": 71,
+      "en": "The Clown turned his powdered face to the mirror.",
+      "ru": "Клоун повернул напудренное лицо к зеркалу.",
+      "hints": {
+        "powdered": "напудренное",
+        "mirror": "зеркало"
+      }
+    },
+    {
+      "id": 72,
+      "en": "“If to be fair is to be beautiful,” he said, “who can compare with me in my white mask?”",
+      "ru": "«Если быть белолицым значит быть прекрасным, — сказал он, — кто сравнится со мною в моей белой маске?»",
+      "hints": {
+        "fair": "светлолицый",
+        "compare": "сравниться"
+      }
+    },
+    {
+      "id": 73,
+      "en": "“Who can compare with him in his white mask?”",
+      "ru": "«Кто сравнится с ним в его белой маске?» —",
+      "hints": {
+        "white": "белая",
+        "mask": "маска"
+      }
+    },
+    {
+      "id": 74,
+      "en": "I asked of Death beside me.",
+      "ru": "спросил я у стоявшей рядом Смерти.",
+      "hints": {
+        "death": "смерть",
+        "beside": "рядом"
+      }
+    },
+    {
+      "id": 75,
+      "en": "“Who can compare with me?” said Death, “for I am paler still.”",
+      "ru": "«Кто сравнится со мной? — сказала Смерть. — Ведь я ещё бледнее».",
+      "hints": {
+        "paler": "бледнее",
+        "still": "ещё"
+      }
+    },
+    {
+      "id": 76,
+      "en": "“You are very beautiful,” sighed the Clown, turning his powdered face from the mirror.",
+      "ru": "«Вы очень красивы», — вздохнул Клоун, отворачивая напудренное лицо от зеркала.",
+      "hints": {
+        "beautiful": "красивы",
+        "sighed": "вздохнул"
+      }
+    },
+    {
+      "id": 77,
+      "en": "The Love Test.",
+      "ru": "Испытание любви.",
+      "hints": {
+        "love": "любовь",
+        "test": "испытание"
+      }
+    },
+    {
+      "id": 78,
+      "en": "“If it is true that you love,” said Love, “then wait no longer.",
+      "ru": "«Если ты и вправду любишь, — сказала Любовь, — больше не жди.",
+      "hints": {
+        "true": "правда",
+        "wait": "ждать"
+      }
+    },
+    {
+      "id": 79,
+      "en": "Give her these jewels which would dishonor her and so dishonor you in loving one dishonored.",
+      "ru": "Подари ей эти драгоценности, которые обесчестят её, а с ней и тебя, полюбившего обесчещенную.",
+      "hints": {
+        "jewels": "драгоценности",
+        "dishonor": "обесчестить"
+      }
+    },
+    {
+      "id": 80,
+      "en": "If it is true that you love,” said Love, “then wait no longer.”",
+      "ru": "Если ты и вправду любишь, — сказала Любовь, — больше не жди».",
+      "hints": {
+        "longer": "дольше",
+        "love": "любишь"
+      }
+    },
+    {
+      "id": 81,
+      "en": "I took the jewels and went to her, but she trod upon them, sobbing: “Teach me to wait,—I love you!”",
+      "ru": "Я взял драгоценности и пошёл к ней, но она растоптала их, рыдая: «Научи меня ждать — я люблю тебя!»",
+      "hints": {
+        "trod": "наступила",
+        "sobbing": "рыдая"
+      }
+    },
+    {
+      "id": 82,
+      "en": "“Then wait, if it is true,” said Love.",
+      "ru": "«Тогда жди, если это правда», — сказала Любовь.",
+      "hints": {
+        "then": "тогда",
+        "wait": "жди"
+      }
+    }
+  ]
+}

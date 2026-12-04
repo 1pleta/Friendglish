@@ -28,7 +28,7 @@ import java.time.LocalDate
     val key=book.id+"/"+line.id
     val available=(2-s.p.hints[key].orEmpty().size).coerceIn(0,2)
     var word by remember(key){mutableStateOf("")}
-    val tokens=remember(key,line.en){Regex("[A-Za-z]+(?:['’-][A-Za-z]+)*").findAll(line.en).toList()}
+    val tokens=remember(key,line.en){englishWord.findAll(line.en).toList()}
     var choosing by remember(key){mutableStateOf(false)}
     val density=LocalDensity.current
     var layout by remember(key){mutableStateOf<TextLayoutResult?>(null)}
@@ -39,7 +39,7 @@ import java.time.LocalDate
         word=token.value.lowercase()
     }
     var draw by remember(key){mutableStateOf<Word?>(null)}
-    Text(book.title+"   ›   Глава "+(s.position/8+1)+"     ·     "+(s.position+1)+" / "+book.sentences.size)
+    Text(book.title+"   ›   Глава "+(book.chapterAt(s.position)+1)+"     ·     "+(s.position+1)+" / "+book.sentences.size)
     LinearProgressIndicator(s.position.toFloat()/book.sentences.size,Modifier.fillMaxWidth())
     Tile {
         Box {
@@ -48,12 +48,12 @@ import java.time.LocalDate
             }
             DropdownMenu(offset=anchor,expanded=word.isNotEmpty(),onDismissRequest={word=""}){
                 if(word.isNotEmpty()){
-                    val w=s.p.words[word] ?: Word(word,dictionary[word].orEmpty(),line.en,book.title,added=today())
+                    val w=s.p.words[word] ?: Word(word,line.gloss(word),line.en,book.title,added=today())
                     val seen=word in s.p.hints[key].orEmpty()
                     Column(Modifier.widthIn(min=248.dp,max=320.dp).padding(horizontal=16.dp,vertical=8.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
                         Row(verticalAlignment=androidx.compose.ui.Alignment.CenterVertically){Text(word,Modifier.weight(1f),fontSize=16.sp);WordTool("♪","Озвучить слово"){s.speak(word)};WordTool(if(word in s.p.words)"★" else "☆","Сохранить слово"){s.word(w)};WordTool("✎","Рисунок слова"){draw=w;word=""}}
-                        when {w.ru.isBlank()->Text("Перевода в словаре пока нет")
-                            seen->Text(w.ru,fontSize=28.sp,fontWeight=androidx.compose.ui.text.font.FontWeight.Bold)
+                        when {line.gloss(word).isBlank()->Text("Перевода в словаре пока нет")
+                            seen->Text(line.gloss(word),fontSize=28.sp,fontWeight=androidx.compose.ui.text.font.FontWeight.Bold)
                             else->TextButton(enabled=available>0,onClick={s.update(s.p.hint(key,word))}){Text("Открыть перевод")}
                         }
                     }
@@ -159,17 +159,52 @@ private val inks=listOf(Color.Black,Color(0xFF935CB7),Color.Red,Color.Blue,Color
     }
 }
 @Composable fun Library(s:Session){
-    Heading(s.label("Моя библиотека"))
-    var chapter by remember {mutableStateOf<Pair<Book,Int>?>(null)}
-    var catalog by remember {mutableStateOf(false)}
-    Btn(if(catalog)"Показать мою библиотеку" else "Каталог · выбрать книгу"){catalog=!catalog}
-    if(!catalog && books.none {(s.p.positions[it.id] ?: 0)>=it.chapters.first().size})Text("Завершите главу, и книга появится здесь.")
-    books.filter {catalog || (s.p.positions[it.id] ?: 0)>=it.chapters.first().size}.forEach {book->
-        val pos=s.p.positions[book.id] ?: 0
-        Tile {Heading(book.title);Text(book.author+" · "+book.level+" · "+pos+" / "+book.sentences.size)
+    val title = when (s.p.theme) {
+        "Garage" -> "Литературные маршруты"
+        "Terminal" -> "Каталог файлов"
+        else -> "Домашняя библиотека"
+    }
+    Heading(title)
+    var chapter by remember { mutableStateOf<Pair<Book,Int>?>(null) }
+    var catalog by remember { mutableStateOf(true) }
+    var level by remember { mutableStateOf("Все") }
+    Row {
+        TextButton(onClick={catalog=true}) { Text(if(catalog) "● Все книги" else "Все книги") }
+        TextButton(onClick={catalog=false}) { Text(if(catalog) "● Завершённые главы" else "Завершённые главы") }
+    }
+    if (catalog) Row(Modifier.horizontalScroll(rememberScrollState())) {
+        (listOf("Все") + levels).forEach { value ->
+            TextButton(onClick={level=value}) { Text(if(value == level) "● $value" else value) }
+        }
+    }
+    val visible = books.filter { book ->
+        if(catalog) level == "Все" || book.level == level
+        else (s.p.positions[book.id] ?: 0) >= book.chapterEnd(0)
+    }
+    if(visible.isEmpty()) Text("Прочитайте первую главу, и здесь появится её запись для прослушивания.")
+    visible.forEach { book ->
+        val pos=(s.p.positions[book.id] ?: 0).coerceIn(0,book.sentences.size)
+        Tile {
+            Row(horizontalArrangement=Arrangement.spacedBy(14.dp)) {
+                BookCover(book)
+                Column(Modifier.weight(1f), verticalArrangement=Arrangement.spacedBy(4.dp)) {
+                    if(s.p.theme=="Terminal") Text(book.id + ".txt",color=accent,fontSize=11.sp)
+                    Heading(book.title)
+                    Text(book.author + " · " + book.year)
+                    Text(book.level + " · " + book.genre + if(book.level==s.p.level) " · Ваш уровень" else "")
+                    Text(book.description)
+                }
+            }
+            Text("Слов: " + book.wordCount + " · Глав: " + book.chapterStarts.size + " · Прочитано: " + pos + "/" + book.sentences.size)
             LinearProgressIndicator(pos.toFloat()/book.sentences.size,Modifier.fillMaxWidth().height(5.dp))
-            Btn("Читать"){s.update(s.p.copy(book=book.id));s.page="Learn"}
-            book.chapters.forEachIndexed {i,lines->if(pos>=i*8+lines.size) TextButton(onClick={chapter=book to i}){Text("Глава "+(i+1)+" · Читать и слушать")}}
+            if(pos<book.sentences.size) Btn(if(pos==0) "Начать" else "Продолжить") {
+                Speech.stop()
+                s.update(s.p.copy(book=book.id))
+                s.page="Learn"
+            } else Text("Книга прочитана")
+            book.chapterStarts.indices.filter {pos >= book.chapterEnd(it)}.forEach {i ->
+                TextButton(onClick={chapter=book to i}) { Text("Глава "+(i+1)+" · Читать и слушать") }
+            }
         }
     }
     var showArchive by remember {mutableStateOf(false)}

@@ -16,16 +16,24 @@ class MagnifierTest {
             val scene=ImageComposeScene(1000,700){Screen(session)}
             try {
                 var time=0L
-                fun click(x:Float,y:Float){
-                    repeat(18){time+=16_000_000;scene.render(time).close()}
+                fun frames() { repeat(18){ time+=16_000_000; scene.render(time).close() } }
+                fun click(x:Float,y:Float) {
                     scene.sendPointerEvent(PointerEventType.Press,Offset(x,y))
                     scene.sendPointerEvent(PointerEventType.Release,Offset(x,y))
+                    frames()
                 }
-                click(400f,149f)
-                click(390f,241f)
+                frames()
+                click(400f,229f) // Magnifier, after revealing the reference.
+                click(390f,320f) // "presently" from the list
                 assertEquals(0,session.p.hints[key].orEmpty().size)
+                click(550f,214f)
+                assertEquals(setOf("presently"),session.p.hints[key])
+                click(645f,160f) // Save to My Words.
+                assertEquals("скоро",session.p.words["presently"]?.ru)
+                click(850f,300f)
+                click(220f,103f) // "My" directly in the English text.
                 click(283f,214f)
-                assertEquals(setOf("a"),session.p.hints[key])
+                assertEquals(setOf("presently","my"),session.p.hints[key])
             } finally { scene.close() }
         }
     }

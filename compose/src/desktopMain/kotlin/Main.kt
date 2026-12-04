@@ -27,7 +27,7 @@ class Session(val disk:Disk, initial:Profile) {
     var notice by mutableStateOf("")
     var voices by mutableStateOf(emptyList<String>())
     val book get()=books.find { it.id==p.book } ?: originalBook
-    val position get()=p.positions[book.id] ?: 0
+    val position get()=(p.positions[book.id] ?: 0).coerceIn(0,book.sentences.size)
     fun update(next:Profile) { if(next!=p) try {disk.save(next);p=next} catch(e:Exception){notice="Ошибка сохранения: "+e.message} }
     fun speak(text:String) { runCatching { Speech.start(text,p.voice.takeIf { it in voices } ?: voices.firstOrNull().orEmpty(),p.speed) }.onFailure {notice=it.message.orEmpty()} }
     fun word(w:Word) {update(p.copy(words=p.words+(w.en.lowercase() to w)))}
@@ -80,7 +80,7 @@ fun main() {
             }
         }
         DisposableEffect(Unit){onDispose {Speech.stop();disk.getOrNull()?.close()}}
-        Window(onCloseRequest={if(hasTray && s!=null){visible=false;Speech.stop()} else exitApplication()},visible=visible,title="Friendglish v0.3.0",state=rememberWindowState(width=1060.dp,height=710.dp)) {
+        Window(onCloseRequest={if(hasTray && s!=null){visible=false;Speech.stop()} else exitApplication()},visible=visible,title="Friendglish v0.3.0.9",state=rememberWindowState(width=1060.dp,height=710.dp)) {
             if(s==null) {
                 val storage=disk.getOrNull()
                 val legacy=session.exceptionOrNull() is ImportUnavailable
@@ -137,7 +137,7 @@ fun main() {
                         }
                         if(s.p.theme=="Garage") TooltipArea(tooltip={Surface(shape=panelShape,elevation=3.dp){Text(page,Modifier.padding(8.dp))}}){navLabel()} else navLabel()
                     }
-                    Spacer(Modifier.weight(1f)); Text("v0.3.0  ·  Офлайн",fontSize=12.sp)
+                    Spacer(Modifier.weight(1f)); Text("v0.3.0.9  ·  Офлайн",fontSize=12.sp)
                 }
                 Column(Modifier.weight(1f).fillMaxHeight().padding(18.dp)) {
                     Crossfade(targetState=s.page,animationSpec=tween(if(s.p.motion) 220 else 0)) {page->
@@ -149,7 +149,7 @@ fun main() {
             }
         }
         UpdateOffer(s)
-        if(s.p.level.isEmpty()) AlertDialog(onDismissRequest={},title={Text("С какого уровня начнём?")},text={Column {levels.forEachIndexed { i,l->TextButton(onClick={s.update(s.p.copy(level=l,book=(books.find { it.level==l } ?: originalBook).id))}){Text(l+"  "+levelNames[i])} }}},confirmButton={})
+        if(s.p.level.isEmpty()) AlertDialog(onDismissRequest={},title={Text("С какого уровня начнём?")},text={Column {levels.forEachIndexed { i,l->TextButton(onClick={s.update(s.p.copy(level=l))}){Text(l+"  "+levelNames[i])} }}},confirmButton={})
         if(s.notice.isNotEmpty()) AlertDialog(onDismissRequest={s.notice=""},text={Text(s.notice)},confirmButton={Btn("Понятно"){s.notice=""}})
     }
 }
@@ -169,7 +169,7 @@ fun main() {
     Tile {    Text("Голос: "+s.p.voice.ifBlank {s.voices.firstOrNull() ?: "Добавьте английский голос в параметрах речи Windows"})
         s.voices.forEach { TextButton(onClick={s.update(s.p.copy(voice=it))}){Text(it)} }
         Text("Скорость речи: "+s.p.speed); Slider(s.p.speed.toFloat(),{s.update(s.p.copy(speed=it.toInt()))},valueRange=-5f..5f,steps=9)
-        Text("Friendglish 0.3.0 · Pleta · MIT");Text("github.com/1pleta/Friendglish")
+        Text("Friendglish 0.3.0.9 · Pleta · MIT");Text("github.com/1pleta/Friendglish")
     }
 }
 

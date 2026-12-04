@@ -14,7 +14,9 @@ kotlin {
     }
 }
 tasks.named<Copy>("desktopProcessResources") {
-    from("../content") { include("story.json", "dictionary.json") }
+    from("../content") { include("dictionary.json") }
+    exclude("books.json")
+    from("../THIRD_PARTY_NOTICES.md")
     from("../assets") { include("Garage.png", "Friendglish.ico") }
 }
 compose.desktop.application {
@@ -27,5 +29,9 @@ compose.desktop.application {
     }
 }
 
-
-
+tasks.matching { it.name == "createDistributable" }.configureEach {
+    doLast {
+        layout.buildDirectory.file("compose/binaries/main/app/Friendglish/version.txt")
+            .get().asFile.writeText("0.3.0.9")
+    }
+}

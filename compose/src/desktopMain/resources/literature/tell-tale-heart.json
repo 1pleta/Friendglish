@@ -1,0 +1,954 @@
+{
+  "id": "tell-tale-heart-1843-original-v1",
+  "title": "The Tell-Tale Heart",
+  "author": "Edgar Allan Poe",
+  "level": "C1",
+  "year": 1843,
+  "genre": "Психологический рассказ",
+  "description": "Безымянный рассказчик обращается прямо к слушателю, пытаясь доказать остроту своего рассудка.",
+  "source": "https://www.eapoe.org/works/tales/thearta.htm",
+  "rights": "Общественное достояние в США (текст указанного издания).",
+  "wordCount": 2192,
+  "chapterStarts": [
+    0,
+    17,
+    29,
+    38,
+    48,
+    58,
+    64,
+    81,
+    101,
+    115,
+    129,
+    139
+  ],
+  "sentences": [
+    {
+      "id": 1,
+      "en": "Art is long and Time is fleeting, And our hearts, though stout and brave, Still, like muffled drums, are beating Funeral marches to the grave. Longfellow.",
+      "ru": "Долог путь искусства, время быстротечно; и отважным, крепким нашим сердцам всё же бить, как приглушённым барабанам, похоронный марш до самой могилы. Лонгфелло.",
+      "hints": {
+        "art": "искусство",
+        "fleeting": "быстротечно",
+        "stout": "крепкие",
+        "grave": "могила"
+      }
+    },
+    {
+      "id": 2,
+      "en": "—— TRUE! — nervous — very, very dreadfully nervous I had been, and am; but why will you say that I am mad?",
+      "ru": "— ПРАВДА! Нервы — да, нервы мои были и остаются ужасно, невыносимо расстроенными; но зачем вы твердите, будто я безумен?",
+      "hints": {}
+    },
+    {
+      "id": 3,
+      "en": "The disease had sharpened my senses — not destroyed — not dulled them.",
+      "ru": "Болезнь обострила мои чувства, а не разрушила, не притупила их.",
+      "hints": {
+        "senses": "органы чувств"
+      }
+    },
+    {
+      "id": 4,
+      "en": "Above all was the sense of hearing acute.",
+      "ru": "Особенно острым стал слух.",
+      "hints": {}
+    },
+    {
+      "id": 5,
+      "en": "I heard all things in the heaven and in the earth.",
+      "ru": "Я слышал всё на небесах и на земле.",
+      "hints": {}
+    },
+    {
+      "id": 6,
+      "en": "I heard many things in hell.",
+      "ru": "Многое слышал и в аду.",
+      "hints": {}
+    },
+    {
+      "id": 7,
+      "en": "How, then, am I mad?",
+      "ru": "Какой же я безумец?",
+      "hints": {}
+    },
+    {
+      "id": 8,
+      "en": "Harken! and observe how healthily — how calmly I can tell you the whole story.",
+      "ru": "Вслушайтесь! И заметьте, как здраво, как спокойно я могу рассказать вам всё от начала до конца.",
+      "hints": {}
+    },
+    {
+      "id": 9,
+      "en": "It is impossible to say how first the idea entered my brain; but, once conceived, it haunted me day and night.",
+      "ru": "Невозможно сказать, как впервые запала мне в голову эта мысль; но, зародившись, она преследовала меня день и ночь.",
+      "hints": {}
+    },
+    {
+      "id": 10,
+      "en": "Object there was none.",
+      "ru": "Цели у меня не было.",
+      "hints": {
+        "object": "цель, мотив"
+      }
+    },
+    {
+      "id": 11,
+      "en": "Passion there was none.",
+      "ru": "Страсти тоже не было.",
+      "hints": {}
+    },
+    {
+      "id": 12,
+      "en": "I loved the old man.",
+      "ru": "Я любил старика.",
+      "hints": {}
+    },
+    {
+      "id": 13,
+      "en": "He had never wronged me.",
+      "ru": "Он никогда не причинял мне зла.",
+      "hints": {}
+    },
+    {
+      "id": 14,
+      "en": "He had never given me insult.",
+      "ru": "Никогда ничем меня не оскорблял.",
+      "hints": {}
+    },
+    {
+      "id": 15,
+      "en": "For his gold I had no desire.",
+      "ru": "Его золота я не желал.",
+      "hints": {}
+    },
+    {
+      "id": 16,
+      "en": "I think it was his eye! — yes, it was this!",
+      "ru": "Думаю, всё дело было в глазе. Да, в нём!",
+      "hints": {
+        "eye": "глаз"
+      }
+    },
+    {
+      "id": 17,
+      "en": "He had the eye of a vulture — a pale blue eye, with a film over it.",
+      "ru": "Глаз у него был как у грифа — бледно-голубой, затянутый плёнкой.",
+      "hints": {}
+    },
+    {
+      "id": 18,
+      "en": "Whenever it fell upon me, my blood ran cold; and so, by degrees — very gradually — I made up my mind to take the life of the old man, and thus rid myself of the eye forever.",
+      "ru": "Всякий раз, когда он останавливался на мне, кровь моя леденела; так понемногу, мало-помалу, решил я отнять у старика жизнь и навсегда избавиться от его глаза.",
+      "hints": {}
+    },
+    {
+      "id": 19,
+      "en": "Now this is the point.",
+      "ru": "Вот что здесь важно.",
+      "hints": {}
+    },
+    {
+      "id": 20,
+      "en": "You fancy me mad.",
+      "ru": "Вы считаете меня безумным.",
+      "hints": {
+        "fancy": "считаете"
+      }
+    },
+    {
+      "id": 21,
+      "en": "Madmen know nothing.",
+      "ru": "Безумцы ничего не знают.",
+      "hints": {}
+    },
+    {
+      "id": 22,
+      "en": "But you should have seen me.",
+      "ru": "А вам бы посмотреть на меня.",
+      "hints": {}
+    },
+    {
+      "id": 23,
+      "en": "You should have seen how wisely I proceeded — with what caution — with what foresight — with what dissimulation I went to work!",
+      "ru": "Видели бы вы, с каким умом я действовал, с какой осторожностью, с какой предусмотрительностью, с каким притворством я взялся за дело!",
+      "hints": {}
+    },
+    {
+      "id": 24,
+      "en": "I was never kinder to the old man than during the whole week before I killed him.",
+      "ru": "Никогда не был я так добр к старику, как всю неделю перед тем, как убил его.",
+      "hints": {}
+    },
+    {
+      "id": 25,
+      "en": "And every night, about midnight, I turned the latch of his door and opened it — oh so gently!",
+      "ru": "Каждую ночь около полуночи я поворачивал щеколду и открывал его дверь — о, так тихонько!",
+      "hints": {}
+    },
+    {
+      "id": 26,
+      "en": "And then, when I had made an opening sufficient for my head, I first put in a dark lantern, all closed, closed, so that no light shone out, and then I thrust in my head.",
+      "ru": "Когда щель становилась достаточно широкой для головы, я сперва просовывал туда потайной фонарь, наглухо закрытый, чтоб наружу не пробилось ни лучика, а следом просовывал голову.",
+      "hints": {}
+    },
+    {
+      "id": 27,
+      "en": "Oh, you would have laughed to see how cunningly I thrust it in!",
+      "ru": "О, вы бы рассмеялись, увидев, с какой хитростью я её просовывал!",
+      "hints": {}
+    },
+    {
+      "id": 28,
+      "en": "I moved it slowly — very, very slowly, so that I might not disturb the old man's sleep.",
+      "ru": "Я двигался медленно, очень, очень медленно, чтобы не потревожить стариковский сон.",
+      "hints": {
+        "might": "мог бы"
+      }
+    },
+    {
+      "id": 29,
+      "en": "It took me an hour to place my whole head within the opening so far that I could see the old man as he lay upon his bed.",
+      "ru": "Целый час уходил на то, чтобы просунуть голову так далеко, чтоб я мог видеть старика, лежавшего на постели.",
+      "hints": {}
+    },
+    {
+      "id": 30,
+      "en": "Ha! — would a madman have been so wise as this?",
+      "ru": "Ха! Разве безумец проявил бы такую мудрость?",
+      "hints": {}
+    },
+    {
+      "id": 31,
+      "en": "And then, when my head was well in the room, I undid the lantern cautiously — oh, so cautiously (for the hinges creaked) — I undid it just so much that a single thin ray fell upon the vulture eye.",
+      "ru": "Когда голова моя уже оказывалась в комнате, я осторожно приоткрывал фонарь — о, как осторожно, петли ведь скрипели, — ровно настолько, чтобы на глаз грифа упал один тоненький луч.",
+      "hints": {}
+    },
+    {
+      "id": 32,
+      "en": "And this I did for seven long nights — every night just at midnight — but I found the eye always closed; and so it was impossible to do the work; for it was not the old man who vexed me, but his Evil Eye.",
+      "ru": "Так я делал семь долгих ночей, каждую ровно в полночь, но глаз всегда был закрыт, и я не мог свершить задуманное: ведь мучил меня не старик, а его Дурной Глаз.",
+      "hints": {}
+    },
+    {
+      "id": 33,
+      "en": "And every morning, when the day broke, I went boldly into his chamber, and spoke courageously to him, calling him by name in a hearty tone, and inquiring how he has passed the night.",
+      "ru": "А утром, едва светало, я смело заходил в его спальню и без робости заговаривал с ним, бодро называл по имени и спрашивал, как он провёл ночь.",
+      "hints": {}
+    },
+    {
+      "id": 34,
+      "en": "So you see he would have been a very profound old man, indeed, to suspect that every night, just at twelve, I looked in upon him while he slept.",
+      "ru": "Согласитесь, надо было быть на редкость проницательным стариком, чтобы заподозрить, что каждую ночь ровно в двенадцать я заглядываю к нему, пока он спит.",
+      "hints": {}
+    },
+    {
+      "id": 35,
+      "en": "Upon the eighth night I was more than usually cautious in opening the door.",
+      "ru": "На восьмую ночь я открывал дверь с необычайной осторожностью.",
+      "hints": {}
+    },
+    {
+      "id": 36,
+      "en": "A watch's minute-hand moves more quickly than did mine.",
+      "ru": "Минутная стрелка часов движется быстрее, чем двигалась моя рука.",
+      "hints": {
+        "mine": "моя рука"
+      }
+    },
+    {
+      "id": 37,
+      "en": "Never, before that night, had I felt the extent of my own powers — of my sagacity.",
+      "ru": "Никогда до той ночи не ощущал я в полной мере собственной силы и проницательности.",
+      "hints": {}
+    },
+    {
+      "id": 38,
+      "en": "I could scarcely contain my feelings of triumph.",
+      "ru": "Я едва сдерживал своё торжество.",
+      "hints": {}
+    },
+    {
+      "id": 39,
+      "en": "To think that there I was, opening the door, little by little, and the old man not even to dream of my secret deeds or thoughts.",
+      "ru": "Подумать только: вот я открываю дверь понемногу, а старик и во сне не подозревает о моих тайных мыслях и поступках!",
+      "hints": {}
+    },
+    {
+      "id": 40,
+      "en": "I fairly chuckled at the idea.",
+      "ru": "Я даже тихонько усмехнулся при этой мысли.",
+      "hints": {}
+    },
+    {
+      "id": 41,
+      "en": "And perhaps the old man heard me; for he moved in the bed suddenly, as if startled.",
+      "ru": "Возможно, старик услышал: он вдруг шевельнулся в постели, словно вздрогнув.",
+      "hints": {}
+    },
+    {
+      "id": 42,
+      "en": "Now you may think that I drew back — but no.",
+      "ru": "Вы, верно, думаете, что я отпрянул? Ничуть.",
+      "hints": {}
+    },
+    {
+      "id": 43,
+      "en": "His room was as black as pitch with the thick darkness, (for the shutters were close fastened, through fear of robbers,) and so I knew that he could not see the opening of the door, and I kept on pushing it steadily, steadily.",
+      "ru": "В комнате стояла кромешная тьма, чёрная как смоль (из страха перед грабителями ставни были плотно заперты), так что я знал: приоткрывающейся двери он не увидит. И я всё толкал её, ровно, ровно.",
+      "hints": {}
+    },
+    {
+      "id": 44,
+      "en": "I had got my head in, und was about to open the lantern, when my thumb slipped upon the tin fastening, and the old man sprang up in bed, crying out — “Who's there?”",
+      "ru": "Я уже просунул голову и собирался открыть фонарь, когда большой палец соскользнул с жестяной застёжки; старик вскинулся на постели с криком: «Кто там?»",
+      "hints": {}
+    },
+    {
+      "id": 45,
+      "en": "I kept quite still and said nothing.",
+      "ru": "Я замер и не отозвался.",
+      "hints": {}
+    },
+    {
+      "id": 46,
+      "en": "For another hour I did not move a muscle, and in the meantime I did not hear the old man lie down.",
+      "ru": "Ещё целый час я не шевельнул ни единым мускулом и за это время не услышал, чтобы старик лёг.",
+      "hints": {}
+    },
+    {
+      "id": 47,
+      "en": "He was still sitting up in the bed, listening; — just as I have done, night after night, hearkening to the death-watches in the wall.",
+      "ru": "Он всё сидел в постели и прислушивался — так же, как я сам ночь за ночью внимал тиканью жуков-точильщиков в стене.",
+      "hints": {}
+    },
+    {
+      "id": 48,
+      "en": "Presently I heard a slight groan, and I knew that it was the groan of mortal terror.",
+      "ru": "Вскоре я услышал слабый стон и понял, что это стон смертельного ужаса.",
+      "hints": {}
+    },
+    {
+      "id": 49,
+      "en": "It was not a groan of pain, or of grief — oh, no! — it was the low, stifled sound that arises from the bottom of the soul when overcharged with awe.",
+      "ru": "Так стонут не от боли и не от горя — о нет! То был тихий сдавленный звук, рвущийся из самой глубины души, переполненной ужасом.",
+      "hints": {}
+    },
+    {
+      "id": 50,
+      "en": "I knew the sound well.",
+      "ru": "Мне был хорошо знаком этот звук.",
+      "hints": {}
+    },
+    {
+      "id": 51,
+      "en": "Many a night, just at midnight, when all the world slept, it has welled up from my own bosom, deepening, with its dreadful echo, the terrors that distracted me.",
+      "ru": "Сколько ночей ровно в полночь, когда весь мир спал, он поднимался в моей собственной груди, зловещим эхом усиливая терзавшие меня страхи.",
+      "hints": {}
+    },
+    {
+      "id": 52,
+      "en": "I say I knew it well.",
+      "ru": "Говорю вам: я его хорошо знал.",
+      "hints": {}
+    },
+    {
+      "id": 53,
+      "en": "I knew what the old man felt, and pitied him, although I chuckled at heart.",
+      "ru": "Я знал, что чувствует старик, и жалел его, хотя в душе посмеивался.",
+      "hints": {}
+    },
+    {
+      "id": 54,
+      "en": "I knew that he had been lying awake ever since the first slight noise, when he had turned in the bed.",
+      "ru": "Я знал, что он не спал с первого же тихого шороха, заставившего его повернуться в постели.",
+      "hints": {}
+    },
+    {
+      "id": 55,
+      "en": "His fears had been, ever since, growing upon him.",
+      "ru": "С той минуты страх всё сильнее овладевал им.",
+      "hints": {}
+    },
+    {
+      "id": 56,
+      "en": "He had been trying to fancy them causeless, but could not.",
+      "ru": "Он старался внушить себе, что бояться нечего, и не мог.",
+      "hints": {}
+    },
+    {
+      "id": 57,
+      "en": "He had been saying to himself — “It is nothing but the wind in the chimney — it is only a mouse crossing the floor,” or “it is merely a cricket which has made a single chirp.”",
+      "ru": "Он твердил себе: «Это всего лишь ветер в трубе, просто мышь перебежала по полу» или «Это только сверчок разок стрекотнул».",
+      "hints": {}
+    },
+    {
+      "id": 58,
+      "en": "Yes, he had been trying to comfort himself with these suppositions; but he had found all in vain.",
+      "ru": "Да, он пытался успокоить себя этими догадками, но всё было тщетно.",
+      "hints": {}
+    },
+    {
+      "id": 59,
+      "en": "All in vain: because death, in approaching the old man had stalked with his black shadow before him, and the shadow had now reached and enveloped the victim.",
+      "ru": "Всё тщетно: смерть, уже приближаясь к старику, выступала, посылая вперёд свою чёрную тень; и та уже настигла и окутала жертву.",
+      "hints": {}
+    },
+    {
+      "id": 60,
+      "en": "And it was the mournful influence of the unperceived shadow that caused him to feel — although he neither saw nor heard me — to feel the presence of my head within the room.",
+      "ru": "От мрачного воздействия незримой тени он чувствовал — хотя не видел и не слышал меня, — чувствовал, что в комнате моя голова.",
+      "hints": {}
+    },
+    {
+      "id": 61,
+      "en": "When I had waited a long time, very patiently, without hearing the old man lie down, I resolved to open a little — a very, very little crevice in the lantern.",
+      "ru": "Долго и терпеливо ждал я, так и не услышав, чтобы старик лёг; наконец решил приоткрыть в фонаре щёлочку — крошечную, едва заметную.",
+      "hints": {}
+    },
+    {
+      "id": 62,
+      "en": "So I opened it — you cannot imagine how stealthily, stealthily — until, at length, a single dim ray, like the thread of the spider, shot from out the crevice and fell full upon the vulture eye.",
+      "ru": "И вот я открыл его — вам не представить, как скрытно, как осторожно! — пока наконец из щели не выскользнул один тусклый луч, тонкий, как паутина, и не упал прямо на глаз грифа.",
+      "hints": {}
+    },
+    {
+      "id": 63,
+      "en": "It was open — wide, wide open — and I grew furious as I gazed upon it.",
+      "ru": "Он был открыт, широко-широко открыт, и, глядя на него, я приходил в бешенство.",
+      "hints": {}
+    },
+    {
+      "id": 64,
+      "en": "I saw it with perfect distinctness — all a dull blue, with a hideous veil over it that chilled the very marrow in my bones; but I could see nothing else of the old man's face or person; for I had directed the ray, as if by instinct, precisely upon the damned spot.",
+      "ru": "Я видел его с полной отчётливостью: весь тускло-голубой, под отвратительной пеленой, от которой холод проникал до мозга костей; но больше ничего в лице и фигуре старика не видел, ибо, словно повинуясь чутью, направил луч точно в проклятое место.",
+      "hints": {}
+    },
+    {
+      "id": 65,
+      "en": "And now — have I not told you that what you mistake for madness is but over acuteness of the senses? — now, I say, there came to my ears a low, dull, quick sound — much such a sound as a watch makes when enveloped in cotton.",
+      "ru": "И вот — разве я не говорил вам, что вы принимаете за безумие всего лишь чрезмерную остроту чувств? — вот, говорю я, до моего слуха донёсся негромкий, глухой, частый звук, какой издают часы, завёрнутые в вату.",
+      "hints": {
+        "watch": "часы",
+        "sound": "звук"
+      }
+    },
+    {
+      "id": 66,
+      "en": "I knew that sound well, too.",
+      "ru": "Этот звук я тоже хорошо знал.",
+      "hints": {}
+    },
+    {
+      "id": 67,
+      "en": "It was the beating of the old man's heart.",
+      "ru": "То стучало сердце старика.",
+      "hints": {}
+    },
+    {
+      "id": 68,
+      "en": "It increased my fury, as the beating of a drum stimulates the soldier into courage.",
+      "ru": "Оно распаляло мою ярость, как барабанный бой придаёт солдату отваги.",
+      "hints": {}
+    },
+    {
+      "id": 69,
+      "en": "But even yet I refrained and kept still.",
+      "ru": "Но я всё ещё сдерживался и оставался неподвижен.",
+      "hints": {}
+    },
+    {
+      "id": 70,
+      "en": "I scarcely breathed.",
+      "ru": "Я едва дышал.",
+      "hints": {}
+    },
+    {
+      "id": 71,
+      "en": "I held the lantern motionless.",
+      "ru": "Я держал фонарь неподвижно.",
+      "hints": {}
+    },
+    {
+      "id": 72,
+      "en": "I tried how steadily I could maintain the ray upon the eye.",
+      "ru": "Я старался как можно ровнее удерживать луч на глазу.",
+      "hints": {}
+    },
+    {
+      "id": 73,
+      "en": "Meantime the hellish tattoo of the heart increased.",
+      "ru": "Тем временем адская барабанная дробь сердца нарастала.",
+      "hints": {
+        "tattoo": "барабанная дробь"
+      }
+    },
+    {
+      "id": 74,
+      "en": "It grew quicker, and louder and louder every instant.",
+      "ru": "Она становилась всё быстрее и с каждым мигом всё громче.",
+      "hints": {}
+    },
+    {
+      "id": 75,
+      "en": "The old man's terror must have been extreme!",
+      "ru": "До чего же старик, должно быть, был напуган!",
+      "hints": {}
+    },
+    {
+      "id": 76,
+      "en": "It grew louder, I say, louder every moment: — do you mark me well?",
+      "ru": "Всё громче, говорю вам, с каждым мигом громче, — вы хорошо меня слушаете?",
+      "hints": {}
+    },
+    {
+      "id": 77,
+      "en": "I have told you that I am nervous: — so I am.",
+      "ru": "Я сказал вам, что нервы мои расстроены, — так оно и есть.",
+      "hints": {}
+    },
+    {
+      "id": 78,
+      "en": "And now, at the dead hour of the night, and amid the dreadful silence of that old house, so strange a noise as this excited me to uncontrollable wrath.",
+      "ru": "И в этот глухой ночной час, в страшной тишине старого дома столь странный шум возбудил во мне неукротимую ярость.",
+      "hints": {}
+    },
+    {
+      "id": 79,
+      "en": "Yet, for some minutes longer, I refrained and kept still.",
+      "ru": "И всё же ещё несколько минут я сдерживался и стоял неподвижно.",
+      "hints": {}
+    },
+    {
+      "id": 80,
+      "en": "But the beating grew louder, louder!",
+      "ru": "Но стук нарастал, всё громче, громче!",
+      "hints": {}
+    },
+    {
+      "id": 81,
+      "en": "I thought the heart must burst!",
+      "ru": "Я думал, сердце вот-вот разорвётся!",
+      "hints": {}
+    },
+    {
+      "id": 82,
+      "en": "And now a new anxiety seized me — the sound would be heard by a neighbor!",
+      "ru": "Тут меня охватила новая тревога: ведь звук услышит сосед!",
+      "hints": {}
+    },
+    {
+      "id": 83,
+      "en": "The old man's hour had come!",
+      "ru": "Час старика пробил!",
+      "hints": {}
+    },
+    {
+      "id": 84,
+      "en": "With a loud yell, I threw open the lantern and leaped into the room.",
+      "ru": "С громким воплем я распахнул фонарь и прыгнул в комнату.",
+      "hints": {}
+    },
+    {
+      "id": 85,
+      "en": "He shrieked once — once only.",
+      "ru": "Он вскрикнул раз — всего один.",
+      "hints": {}
+    },
+    {
+      "id": 86,
+      "en": "In an instant I dragged him to the floor, and pulled the heavy bed over him.",
+      "ru": "В одно мгновение я стащил его на пол и навалил на него тяжёлую кровать.",
+      "hints": {}
+    },
+    {
+      "id": 87,
+      "en": "I then sat upon the bed and smiled gaily, to find the deed so far done.",
+      "ru": "Потом уселся сверху и весело улыбнулся: вот до чего дело уже доведено.",
+      "hints": {}
+    },
+    {
+      "id": 88,
+      "en": "But, for many minutes, the heart beat on, with a muffled sound.",
+      "ru": "Но ещё долгие минуты сердце продолжало глухо стучать.",
+      "hints": {}
+    },
+    {
+      "id": 89,
+      "en": "This, however, did not vex me; it would not be heard through the walls.",
+      "ru": "Впрочем, это меня не тревожило: через стены его было не услышать.",
+      "hints": {}
+    },
+    {
+      "id": 90,
+      "en": "At length it ceased.",
+      "ru": "Наконец оно смолкло.",
+      "hints": {}
+    },
+    {
+      "id": 91,
+      "en": "The old man was dead.",
+      "ru": "Старик был мёртв.",
+      "hints": {}
+    },
+    {
+      "id": 92,
+      "en": "I removed the bed and examined the corpse.",
+      "ru": "Я отодвинул кровать и осмотрел тело.",
+      "hints": {}
+    },
+    {
+      "id": 93,
+      "en": "Yes, he was stone, stone dead.",
+      "ru": "Да, он был мёртв, совершенно мёртв.",
+      "hints": {}
+    },
+    {
+      "id": 94,
+      "en": "I placed my hand upon the heart and held it there many minutes.",
+      "ru": "Я положил ладонь ему на сердце и продержал так много минут.",
+      "hints": {}
+    },
+    {
+      "id": 95,
+      "en": "There was no pulsation.",
+      "ru": "Оно не билось.",
+      "hints": {}
+    },
+    {
+      "id": 96,
+      "en": "The old man was stone dead.",
+      "ru": "Старик был мёртв окончательно.",
+      "hints": {}
+    },
+    {
+      "id": 97,
+      "en": "His eye would trouble me no more.",
+      "ru": "Его глаз больше не побеспокоит меня.",
+      "hints": {}
+    },
+    {
+      "id": 98,
+      "en": "If, still, you think me mad, you will think so no longer when I describe the wise precautions I took for the concealment of the body.",
+      "ru": "Если вы ещё считаете меня сумасшедшим, то перестанете, когда я опишу, как предусмотрительно я скрыл тело.",
+      "hints": {}
+    },
+    {
+      "id": 99,
+      "en": "The night waned, and I worked hastily, but in silence.",
+      "ru": "Ночь шла на убыль, и я работал поспешно, но бесшумно.",
+      "hints": {}
+    },
+    {
+      "id": 100,
+      "en": "First of all I dismembered the corpse.",
+      "ru": "Первым делом я расчленил труп.",
+      "hints": {
+        "first": "сначала"
+      }
+    },
+    {
+      "id": 101,
+      "en": "I cut off the head and the arms and the legs.",
+      "ru": "Отделил голову, руки и ноги.",
+      "hints": {}
+    },
+    {
+      "id": 102,
+      "en": "I then took up three planks from the flooring of the chamber, and deposited all between the scantlings.",
+      "ru": "Затем поднял три половицы в спальне и сложил всё в промежутки между балками.",
+      "hints": {}
+    },
+    {
+      "id": 103,
+      "en": "I then replaced the boards so cleverly, so cunningly, that no human eye — not even his — could have detected anything wrong.",
+      "ru": "Доски я положил на место так ловко, так искусно, что ни один человеческий глаз — даже его глаз — не заметил бы ничего неладного.",
+      "hints": {
+        "boards": "половицы"
+      }
+    },
+    {
+      "id": 104,
+      "en": "There was nothing to wash out — no stain of any kind — no blood-spot whatever.",
+      "ru": "Ничего не пришлось отмывать: нигде ни пятнышка, ни капли крови.",
+      "hints": {}
+    },
+    {
+      "id": 105,
+      "en": "I had been too wary for that.",
+      "ru": "Для этого я был слишком осмотрителен.",
+      "hints": {}
+    },
+    {
+      "id": 106,
+      "en": "A tub had caught all — ha! ha!",
+      "ru": "Всё собрала лохань — ха! ха!",
+      "hints": {}
+    },
+    {
+      "id": 107,
+      "en": "When I had made an end of these labors, it was four o'clock — still dark as midnight.",
+      "ru": "Когда я кончил эти труды, было четыре часа; всё ещё темно, как в полночь.",
+      "hints": {}
+    },
+    {
+      "id": 108,
+      "en": "As the bell sounded the hour, there came a knocking at the street door.",
+      "ru": "Едва колокол пробил час, как во входную дверь постучали.",
+      "hints": {}
+    },
+    {
+      "id": 109,
+      "en": "I went down to open it with a light heart, — for what had I now to fear?",
+      "ru": "Я спустился открыть с лёгким сердцем: чего теперь бояться?",
+      "hints": {}
+    },
+    {
+      "id": 110,
+      "en": "There entered three men, who introduced themselves, with perfect suavity, as officers of the police.",
+      "ru": "Вошли трое и с безукоризненной учтивостью представились полицейскими.",
+      "hints": {
+        "officers": "полицейские"
+      }
+    },
+    {
+      "id": 111,
+      "en": "A shriek had been heard by a neighbor during the night; suspicion of foul play had been aroused; information had been lodged at the police-office, and they (the officers) had been deputed to search the premises.",
+      "ru": "Сосед ночью услыхал крик, возникло подозрение в злодеянии, в участок поступило заявление, и их, полицейских, прислали обыскать дом.",
+      "hints": {}
+    },
+    {
+      "id": 112,
+      "en": "I smiled, — for what had I to fear?",
+      "ru": "Я улыбнулся — чего мне было бояться?",
+      "hints": {}
+    },
+    {
+      "id": 113,
+      "en": "I bade the gentlemen welcome.",
+      "ru": "Я приветливо встретил господ.",
+      "hints": {}
+    },
+    {
+      "id": 114,
+      "en": "The shriek, I said, was my own in a dream.",
+      "ru": "Это я крикнул во сне, сказал я.",
+      "hints": {}
+    },
+    {
+      "id": 115,
+      "en": "The old man, I mentioned, was absent in the country.",
+      "ru": "А старик, заметил я, уехал за город.",
+      "hints": {}
+    },
+    {
+      "id": 116,
+      "en": "I took my visiters all over the house.",
+      "ru": "Я провёл посетителей по всему дому.",
+      "hints": {}
+    },
+    {
+      "id": 117,
+      "en": "I bade them search — search well.",
+      "ru": "Предложил обыскать его, обыскать хорошенько.",
+      "hints": {}
+    },
+    {
+      "id": 118,
+      "en": "I led them, at length, to his chamber.",
+      "ru": "Наконец привёл их в его спальню.",
+      "hints": {}
+    },
+    {
+      "id": 119,
+      "en": "I showed them his treasures, secure, undisturbed.",
+      "ru": "Я показал его сокровища: всё цело, всё нетронуто.",
+      "hints": {}
+    },
+    {
+      "id": 120,
+      "en": "In the enthusiasm of my confidence, I brought chairs into the room, and desired them here to rest from their fatigues; while I myself, in the wild audacity of my perfect triumph, placed my own seat upon the very spot beneath which reposed the corpse of the victim.",
+      "ru": "В порыве самоуверенности я принёс стулья и предложил им отдохнуть от трудов, а сам в безумной дерзости полного торжества поставил свой стул прямо над местом, где покоилось тело моей жертвы.",
+      "hints": {}
+    },
+    {
+      "id": 121,
+      "en": "The officers were satisfied.",
+      "ru": "Полицейские остались довольны.",
+      "hints": {}
+    },
+    {
+      "id": 122,
+      "en": "My manner had convinced them.",
+      "ru": "Моя манера держаться убедила их.",
+      "hints": {}
+    },
+    {
+      "id": 123,
+      "en": "I was singularly at ease.",
+      "ru": "Я чувствовал себя удивительно непринуждённо.",
+      "hints": {}
+    },
+    {
+      "id": 124,
+      "en": "They sat, and, while I answered cheerily, they chatted of familiar things.",
+      "ru": "Они сидели и болтали об обыденных вещах, а я весело им отвечал.",
+      "hints": {}
+    },
+    {
+      "id": 125,
+      "en": "But, ere long, I felt myself getting pale and wished them gone.",
+      "ru": "Но вскоре я почувствовал, что бледнею, и захотел, чтобы они ушли.",
+      "hints": {}
+    },
+    {
+      "id": 126,
+      "en": "My head ached, and I fancied a ringing in my ears: but still they sat and still chatted.",
+      "ru": "Голова болела, и мне чудилось, будто в ушах звенит; а они всё сидели и всё болтали.",
+      "hints": {}
+    },
+    {
+      "id": 127,
+      "en": "The ringing became more distinct: I talked more freely, to get rid of the feeling; but it continued and gained definiteness — until, at length, I found that the noise was not within my ears.",
+      "ru": "Звон становился отчётливее; я заговорил свободнее, силясь отделаться от этого ощущения, но оно не проходило и становилось всё определённее, пока наконец я не понял: шум не в ушах.",
+      "hints": {}
+    },
+    {
+      "id": 128,
+      "en": "No doubt I now grew very pale; — but I talked more fluently, and with a heightened voice.",
+      "ru": "Без сомнения, я теперь сильно побледнел; но говорил всё бойчее и всё громче.",
+      "hints": {}
+    },
+    {
+      "id": 129,
+      "en": "Yet the sound increased — and what could I do?",
+      "ru": "А звук нарастал — и что я мог поделать?",
+      "hints": {}
+    },
+    {
+      "id": 130,
+      "en": "It was a low, dull, quick sound — much such a sound as a watch makes when enveloped in cotton.",
+      "ru": "Это был тихий, глухой, частый звук, какой издают часы, завёрнутые в вату.",
+      "hints": {}
+    },
+    {
+      "id": 131,
+      "en": "I gasped for breath — and yet the officers heard it not.",
+      "ru": "Я задыхался, но полицейские его не слышали.",
+      "hints": {}
+    },
+    {
+      "id": 132,
+      "en": "I talked more quickly — more vehemently; — but the noise steadily increased.",
+      "ru": "Я заговорил быстрее, с большим жаром, но шум неуклонно нарастал.",
+      "hints": {}
+    },
+    {
+      "id": 133,
+      "en": "I arose, and argued about trifles, in a high key and with violent gesticulations; — but the noise steadily increased.",
+      "ru": "Я вскочил, начал спорить о пустяках на повышенных тонах, неистово жестикулируя, но шум неуклонно нарастал.",
+      "hints": {}
+    },
+    {
+      "id": 134,
+      "en": "Why would they not be gone?",
+      "ru": "Почему же они не уходили?",
+      "hints": {}
+    },
+    {
+      "id": 135,
+      "en": "I paced the floor to and fro, with heavy strides, as if excited to fury by the observations of the men; — but the noise steadily increased.",
+      "ru": "Тяжёлыми шагами я мерил комнату взад и вперёд, будто замечания этих людей приводили меня в ярость, но шум неуклонно нарастал.",
+      "hints": {
+        "observations": "замечания"
+      }
+    },
+    {
+      "id": 136,
+      "en": "Oh God! what could I do?",
+      "ru": "О Боже! Что мне было делать?",
+      "hints": {}
+    },
+    {
+      "id": 137,
+      "en": "I foamed — I raved — I swore!",
+      "ru": "С пеной у рта я бредил, я проклинал!",
+      "hints": {}
+    },
+    {
+      "id": 138,
+      "en": "I swung the chair upon which I had sat, and grated it upon the boards; — but the noise arose over all and continually increased.",
+      "ru": "Я размахивал стулом, на котором сидел, и скрёб им по половицам, но шум всё заглушал и продолжал расти.",
+      "hints": {}
+    },
+    {
+      "id": 139,
+      "en": "It grew louder — louder — louder!",
+      "ru": "Всё громче — громче — громче!",
+      "hints": {}
+    },
+    {
+      "id": 140,
+      "en": "And still the men chatted pleasantly, and smiled.",
+      "ru": "А люди всё так же приветливо болтали и улыбались.",
+      "hints": {}
+    },
+    {
+      "id": 141,
+      "en": "Was it possible they heard not?",
+      "ru": "Возможно ли, чтобы они не слышали?",
+      "hints": {}
+    },
+    {
+      "id": 142,
+      "en": "Almighty God! — no, no!",
+      "ru": "Боже всемогущий! Нет, нет!",
+      "hints": {}
+    },
+    {
+      "id": 143,
+      "en": "They heard! — they suspected! — they knew! — they were making a mockery of my horror! — this I thought, and this I think.",
+      "ru": "Они услышали! Заподозрили! Они знали! Они издевались над моим ужасом! Так я думал, так думаю и теперь.",
+      "hints": {}
+    },
+    {
+      "id": 144,
+      "en": "But anything better than this agony!",
+      "ru": "Да что угодно лучше этой муки!",
+      "hints": {}
+    },
+    {
+      "id": 145,
+      "en": "Anything was more tolerable than this derision!",
+      "ru": "Что угодно было сноснее этой насмешки!",
+      "hints": {
+        "derision": "издёвка"
+      }
+    },
+    {
+      "id": 146,
+      "en": "I could bear those hypocritical smiles no longer!",
+      "ru": "Я больше не мог выносить этих лицемерных улыбок!",
+      "hints": {}
+    },
+    {
+      "id": 147,
+      "en": "I felt that I must scream or die! — and now — again! — hark! louder! louder! louder! louder! — “Villains!”",
+      "ru": "Я чувствовал: надо закричать или умереть! И вот — опять! Слушайте! Громче! Громче! Громче! Громче! «Злодеи! —",
+      "hints": {}
+    },
+    {
+      "id": 148,
+      "en": "I shrieked, “dissemble no more!",
+      "ru": "взвизгнул я. — Довольно притворяться!",
+      "hints": {}
+    },
+    {
+      "id": 149,
+      "en": "I admit the deed! — tear up the planks! — here, here! — it is the beating of his hideous heart!”",
+      "ru": "Я сознаюсь! Сорвите половицы! Здесь, здесь! Это стук его омерзительного сердца!»",
+      "hints": {}
+    }
+  ]
+}

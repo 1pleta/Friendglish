@@ -7,7 +7,7 @@ fun verifyProfiles() {
     old.writeText(fixture)
     Disk(root).use { disk->
         val p=disk.read()
-        check(p.theme=="Garage" && p.positions[originalBook.id]==2 && p.words["window"]?.ru=="окно")
+        check(p.theme=="Garage" && p.positions[adaptedWindowId]==2 && p.words["window"]?.ru=="окно")
         check(p.legacy!!.contains("old-data") && p.legacy.contains("future"))
         val h=p.hint("line","a").hint("line","a").hint("line","b").hint("line","c")
         check(h.hints["line"]==setOf("a","b"))
@@ -24,7 +24,7 @@ fun verifyProfiles() {
     check(runCatching {Disk(bad).use {it.read()}}.isFailure)
     check(!bad.resolve("Compose/profile.json").exists())
     bad.resolve("profile.bak").writeText(fixture)
-    Disk(bad).use {check(it.read().positions[originalBook.id]==2)}
+    Disk(bad).use {check(it.read().positions[adaptedWindowId]==2)}
     for(encoding in listOf(Charsets.UTF_8,Charsets.UTF_16LE,Charsets.UTF_16BE)) {
         val rootEncoding=Files.createTempDirectory("fg-encoding-")
         val src=rootEncoding.resolve("profile.json")
@@ -49,7 +49,7 @@ fun verifyProfiles() {
         check(runCatching {d.read()}.exceptionOrNull() is ImportUnavailable)
         check(d.startSeparate(true).level=="C1")
         legacy.writeText(fixture)
-        check(d.retry().positions[originalBook.id]==2)
+        check(d.retry().positions[adaptedWindowId]==2)
     }
     check(pending.resolve("Compose/profile-deferred.json").readText().contains("C1"))
     val log=pending.resolve("Compose/startup.log").readText()
@@ -59,7 +59,47 @@ fun verifyProfiles() {
     Disk(rejected).use {d->runCatching {d.read()};d.startSeparate(false)}
     Disk(rejected).use {d->check(d.read()==Profile())}
     check(rejected.resolve("profile.json").readText()=="broken-json")
-    check(books.size==6 && books.map {it.id}.distinct().size==6)
+    check(books.size==7 && books.map {it.id}.distinct().size==7)
+    for(book in books) {
+        check(book.wordCount <= 3000)
+        check(book.chapterStarts.first()==0 && book.chapterStarts.zipWithNext().all { (a,b)->a<b })
+        check(book.sentences.map { it.id }.distinct().size==book.sentences.size)
+        check(book.sentences.sumOf { englishWord.findAll(it.en).count() } == book.wordCount)
+        val expected=Files.readString(java.nio.file.Paths.get("../content/literature/"+book.id.substringBeforeLast("-original-v1").substringBeforeLast("-")+".txt"))
+        check(expected.trim().split(Regex("\\s+")).joinToString(" ") == book.sentences.joinToString(" ") {it.en})
+        for(line in book.sentences) {
+            val choices=englishWord.findAll(line.en.lowercase()).map { it.value }.distinct().toList()
+            check(choices.size>=2 && line.ru.any {it in 'А'..'я'})
+            check(choices.all {line.gloss(it).isNotBlank()}) { "Missing gloss: ${book.id}/${line.id}" }
+            val key=book.id+"/"+line.id
+            val first=choices.last()
+            val second=choices.first()
+            val selected=Profile().hint(key,first).hint(key,first).hint(key,second).hint(key,"extra")
+            check(selected.hints[key]==setOf(first,second))
+        }
+    }
+    check(books.none {it.id==adaptedWindowId})
+    Disk(root).use { disk ->
+        val oldProfile=disk.read().copy(book=adaptedWindowId,positions=mapOf(adaptedWindowId to 27),
+            answers=mapOf("$adaptedWindowId/1" to "мой старый перевод"))
+        disk.save(oldProfile)
+        val session=Session(disk,disk.read())
+        check(session.book==originalBook && session.position==0)
+        val other=books.first()
+        session.update(session.p.copy(book=other.id,positions=session.p.positions+(other.id to 3)))
+        session.update(session.p.copy(book=originalBook.id))
+        check(session.position==0 && session.p.answers==oldProfile.answers && session.p.words==oldProfile.words)
+        check(disk.read().positions[other.id]==3)
+        val firstEnd=other.chapterEnd(0)
+        session.update(session.p.copy(book=other.id,positions=session.p.positions+(other.id to firstEnd)))
+        check(session.book.chapterAt(session.position)==1)
+        check(other.chapters.first()==other.sentences.take(firstEnd))
+        val strokes=listOf(Stroke(1,4f,listOf(Mark(.15f,.2f),Mark(.55f,.75f))))
+        session.word(Word("hen","курочка",other.sentences.first().en,other.title,strokes))
+        session.update(session.p.copy(book=originalBook.id))
+        check(disk.read().words.getValue("hen").strokes==strokes)
+
+    }
     for(book in books)check(book.sentences.isNotEmpty() && book.sentences.all {it.en.isNotBlank() && it.ru.isNotBlank()})
     var hints=Profile()
     for(line in originalBook.sentences.take(5)){

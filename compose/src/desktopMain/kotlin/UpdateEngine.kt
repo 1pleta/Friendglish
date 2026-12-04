@@ -9,7 +9,7 @@ import java.io.ByteArrayOutputStream
 import java.util.Locale
 
 const val projectUrl="https://github.com/1pleta/Friendglish"
-const val initialVersion="0.3.0.6"
+const val initialVersion="0.3.0.9"
 data class ReleaseFile(val path:String,val size:Long,val hash:String,val url:String)
 data class UpdatePlan(val version:String,val notes:String,val all:List<ReleaseFile>,val changed:List<ReleaseFile>,val fallback:String,val fullSize:Long,val fullHash:String) {
     val bytes get()=changed.sumOf {it.size}

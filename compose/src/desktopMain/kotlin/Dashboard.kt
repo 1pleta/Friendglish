@@ -67,7 +67,9 @@ import androidx.compose.ui.layout.ContentScale
             repeat(32){i->Spacer(Modifier.weight(1f).height(5.dp).background(accent.copy(alpha=if(i<kotlin.math.ceil(fraction*32))1f else .16f)))}
         }else LinearProgressIndicator(fraction,Modifier.fillMaxWidth(),color=accent)
     }
-    val chapterCount=books.sumOf {b->b.chapters.indices.count {i->(s.p.positions[b.id] ?: 0)>=i*8+b.chapters[i].size}}
+    val catalogIds=books.map {it.id}.toSet()
+    val archivedChapters=s.p.positions.filterKeys {it !in catalogIds}.map {(id,n)-> if(id==adaptedWindowId && n==102) 13 else n/8}.sum()
+    val chapterCount=archivedChapters + books.sumOf {b->b.chapters.indices.count {i->(s.p.positions[b.id] ?: 0)>=b.chapterEnd(i)}}
     val stats=listOf(s.p.positions.values.sum() to s.label("предложений"),s.p.words.size to "моих слов",(s.p.activeSeconds/60).toInt() to s.label("минут занятий"),chapterCount to s.label("глав завершено"))
     BoxWithConstraints {
         val columns=if(maxWidth>=580.dp)4 else 2
@@ -104,7 +106,9 @@ import androidx.compose.ui.layout.ContentScale
     Tile {
         Text(s.label("Развитие навыков"),fontWeight=FontWeight.Bold)
         val completed=books.flatMap {book->book.sentences.take(s.p.positions[book.id] ?: 0).map {book.id+"/"+it.id}}
-        val tracked=completed.filter {it in s.p.revealed}
+        val catalogIds=books.map {it.id}.toSet()
+        val archived=s.p.revealed.filter {key-> val id=key.substringBefore("/"); id !in catalogIds && (key.substringAfter("/").toIntOrNull() ?: Int.MAX_VALUE) <= (s.p.positions[id] ?: 0)}
+        val tracked=completed.filter {it in s.p.revealed} + archived
         val independent=tracked.count {s.p.hints[it].isNullOrEmpty()}
         Text(if(tracked.isEmpty())"Самостоятельность перевода появится после первого урока." else "Без подсказок: "+independent+" из "+tracked.size)
         Text("Книг прочитано: "+books.count {(s.p.positions[it.id] ?: 0)>=it.sentences.size}+"   ·   Дней чтения: "+s.p.days.size)
@@ -115,8 +119,9 @@ import androidx.compose.ui.layout.ContentScale
     Tile {
         Text(s.label("Текущая книга"),fontWeight=FontWeight.Bold)
         Heading(s.book.title)
+        TextButton(onClick={s.page="Notebook"}) { Text("Выбрать книгу") }
         Text(s.book.author+"   ·   "+s.book.level)
-        Text("Глава "+(s.position/8+1).coerceAtMost(s.book.chapters.size)+" из "+s.book.chapters.size)
+        Text("Глава "+(s.book.chapterAt(s.position)+1).coerceAtMost(s.book.chapters.size)+" из "+s.book.chapters.size)
         LinearProgressIndicator(s.position.toFloat()/s.book.sentences.size,Modifier.fillMaxWidth())
         Btn(if(s.position<s.book.sentences.size)s.label("Продолжить чтение") else "В библиотеку"){s.page=if(s.position<s.book.sentences.size)"Learn" else "Notebook"}
     }

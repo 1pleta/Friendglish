@@ -1,0 +1,672 @@
+{
+  "id": "little-red-hen-1918-original-v1",
+  "title": "The Little Red Hen",
+  "author": "Traditional · Florence White Williams",
+  "level": "A1",
+  "year": 1918,
+  "genre": "Народная сказка",
+  "description": "Одна находка на птичьем дворе ставит перед курочкой и её соседями простой вопрос: кто возьмётся за дело?",
+  "source": "https://en.wikisource.org/wiki/The_Little_Red_Hen",
+  "rights": "Общественное достояние в США (текст указанного издания).",
+  "wordCount": 1300,
+  "chapterStarts": [
+    0,
+    8,
+    19,
+    25,
+    33,
+    44,
+    54,
+    64
+  ],
+  "sentences": [
+    {
+      "id": 1,
+      "en": "A Little Red Hen lived in a barnyard.",
+      "ru": "Жила на птичьем дворе маленькая рыжая курочка.",
+      "hints": {
+        "hen": "курочка",
+        "barnyard": "птичий двор"
+      }
+    },
+    {
+      "id": 2,
+      "en": "She spent almost all of her time walking about the barnyard in her picketty-pecketty fashion, scratching everywhere for worms.",
+      "ru": "Почти всё время она ходила по двору своей деловитой походкой, клюя и разгребая землю в поисках червячков.",
+      "hints": {
+        "scratching": "разгребая землю",
+        "worms": "червяки"
+      }
+    },
+    {
+      "id": 3,
+      "en": "She dearly loved fat, delicious worms and felt they were absolutely necessary to the health of her children.",
+      "ru": "Жирных вкусных червячков она обожала и считала совершенно необходимыми для здоровья своих деток.",
+      "hints": {
+        "dearly": "нежно",
+        "health": "здоровье"
+      }
+    },
+    {
+      "id": 4,
+      "en": "As often as she found a worm she would call: \"Chuck-chuck-chuck!\" to her chickies.",
+      "ru": "Стоило ей найти червяка, как она звала цыплят: «Ко-ко-ко!»",
+      "hints": {
+        "worm": "червяк",
+        "chickies": "цыплятки"
+      }
+    },
+    {
+      "id": 5,
+      "en": "When they were gathered about her, she would distribute choice morsels of her tid-bit.",
+      "ru": "Когда они собирались вокруг, она раздавала им лучшие кусочки своей находки.",
+      "hints": {
+        "morsels": "кусочки",
+        "choice": "отборные"
+      }
+    },
+    {
+      "id": 6,
+      "en": "A busy little body was she!",
+      "ru": "Вот какая хлопотунья была эта малышка!",
+      "hints": {
+        "busy": "хлопотливая",
+        "little": "маленькая"
+      }
+    },
+    {
+      "id": 7,
+      "en": "A cat usually napped lazily in the barn door, not even bothering herself to scare the rat who ran here and there as he pleased.",
+      "ru": "Кошка обычно лениво дремала в дверях амбара и даже не пыталась припугнуть крысу, которая бегала туда-сюда, куда ей вздумается.",
+      "hints": {
+        "napped": "дремала",
+        "scare": "пугать"
+      }
+    },
+    {
+      "id": 8,
+      "en": "And as for the pig who lived in the sty – he did not care what happened so long as he could eat and grow fat.",
+      "ru": "А поросёнку в свинарнике было всё равно, что творится вокруг, лишь бы есть да толстеть.",
+      "hints": {
+        "sty": "свинарник",
+        "fat": "толстый"
+      }
+    },
+    {
+      "id": 9,
+      "en": "One day the Little Red Hen found a Seed.",
+      "ru": "Однажды маленькая рыжая курочка нашла зёрнышко.",
+      "hints": {
+        "found": "нашла",
+        "seed": "зерно"
+      }
+    },
+    {
+      "id": 10,
+      "en": "It was a Wheat Seed, but the Little Red Hen was so accustomed to bugs and worms that she supposed this to be some new and perhaps very delicious kind of meat.",
+      "ru": "То было пшеничное зерно, но курочка так привыкла к жучкам и червякам, что приняла его за какое-то новое и, возможно, очень вкусное мясцо.",
+      "hints": {
+        "wheat": "пшеница",
+        "bugs": "жучки"
+      }
+    },
+    {
+      "id": 11,
+      "en": "She bit it gently and found that it resembled a worm in no way whatsoever as to taste although because it was long and slender, a Little Red Hen might easily be fooled by its appearance.",
+      "ru": "Она осторожно надкусила его: на вкус оно ничуть не напоминало червяка, хотя с виду, такое длинное и тоненькое, легко могло обмануть маленькую рыжую курочку.",
+      "hints": {
+        "slender": "тоненькое",
+        "taste": "вкус"
+      }
+    },
+    {
+      "id": 12,
+      "en": "Carrying it about, she made many inquiries as to what it might be.",
+      "ru": "Нося свою находку с собой, она у всех расспрашивала, что бы это могло быть.",
+      "hints": {
+        "carrying": "неся",
+        "inquiries": "расспросы"
+      }
+    },
+    {
+      "id": 13,
+      "en": "She found it was a Wheat Seed and that, if planted, it would grow up and when ripe it could be made into flour and then into bread.",
+      "ru": "Оказалось, это пшеничное зерно: если его посадить, оно прорастёт, а созревшую пшеницу можно смолоть в муку и испечь хлеб.",
+      "hints": {
+        "ripe": "спелый",
+        "flour": "мука"
+      }
+    },
+    {
+      "id": 14,
+      "en": "When she discovered that, she knew it ought to be planted.",
+      "ru": "Узнав это, курочка поняла, что зерно нужно посадить.",
+      "hints": {
+        "discovered": "узнала",
+        "planted": "посажено"
+      }
+    },
+    {
+      "id": 15,
+      "en": "She was so busy hunting food for herself and her family that, naturally, she thought she ought not to take time to plant it.",
+      "ru": "Но на поиски корма себе и деткам уходило столько времени, что отвлекаться на посадку ей, конечно, казалось неправильным.",
+      "hints": {
+        "hunting": "разыскивая",
+        "food": "корм"
+      }
+    },
+    {
+      "id": 16,
+      "en": "So she thought of the Pig - upon whom time must hang heavily and of the Cat who had nothing to do, and of the great fat Rat with his idle hours, and she called loudly: \"Who will plant the Seed?\"",
+      "ru": "Она вспомнила о Поросёнке, который наверняка томился от скуки, о Кошке, которой нечего было делать, и о здоровенном толстом Крысе с его праздными часами и громко позвала: «Кто посадит зёрнышко?»",
+      "hints": {
+        "idle": "праздные",
+        "plant": "сажать"
+      }
+    },
+    {
+      "id": 17,
+      "en": "But the Pig said, \"Not I,\" and the Cat said, \"Not I,\" and the Rat said, \"Not I.\"",
+      "ru": "Но Поросёнок сказал: «Не я», и Кошка сказала: «Не я», и Крыс сказал: «Не я».",
+      "hints": {
+        "pig": "поросёнок",
+        "rat": "крыс"
+      }
+    },
+    {
+      "id": 18,
+      "en": "\"Well, then,\" said the Little Red Hen, \"I will.\"",
+      "ru": "«Что ж, тогда я сама», — сказала маленькая рыжая курочка.",
+      "hints": {
+        "then": "тогда",
+        "said": "сказала"
+      }
+    },
+    {
+      "id": 19,
+      "en": "And she did.",
+      "ru": "И посадила.",
+      "hints": {
+        "she": "она",
+        "did": "сделала"
+      }
+    },
+    {
+      "id": 20,
+      "en": "Then she went on with her daily duties through the long summer days, scratching for worms and feeding her chicks, while the Pig grew fat, and the Cat grew fat, and the Rat grew fat, and the Wheat grew tall and ready for harvest.",
+      "ru": "Всё долгое лето она занималась обычными делами: копала червячков, кормила цыплят, а Поросёнок толстел, Кошка толстела, Крыс толстел, и пшеница выросла высокая — пора было жать.",
+      "hints": {
+        "duties": "обязанности",
+        "harvest": "жатва"
+      }
+    },
+    {
+      "id": 21,
+      "en": "So one day the Little Red Hen chanced to notice how large the Wheat was and that the grain was ripe, so she ran about calling briskly: \"Who will cut the Wheat?\"",
+      "ru": "Однажды курочке бросилось в глаза, какая большая стала пшеница и как поспело зерно. Она бойко забегала по двору: «Кто сожнёт пшеницу?»",
+      "hints": {
+        "grain": "зерно",
+        "cut": "сжать"
+      }
+    },
+    {
+      "id": 22,
+      "en": "The Pig said, \"Not I,\" the Cat said, \"Not I,\" and the Rat said, \"Not I.\"",
+      "ru": "Поросёнок сказал: «Не я», Кошка сказала: «Не я», и Крыс сказал: «Не я».",
+      "hints": {
+        "cat": "кошка",
+        "pig": "поросёнок"
+      }
+    },
+    {
+      "id": 23,
+      "en": "\"Well, then,\" said the Little Red Hen, \"I will.\"",
+      "ru": "«Что ж, тогда я сама», — сказала маленькая рыжая курочка.",
+      "hints": {
+        "well": "что ж",
+        "then": "тогда"
+      }
+    },
+    {
+      "id": 24,
+      "en": "And she did.",
+      "ru": "И сжала.",
+      "hints": {
+        "she": "она",
+        "did": "сделала"
+      }
+    },
+    {
+      "id": 25,
+      "en": "She got the sickle from among the farmer's tools in the barn and proceeded to cut off all of the big plant of Wheat.",
+      "ru": "В амбаре среди хозяйских инструментов она нашла серп и взялась срезать всю выросшую из зёрнышка пшеницу.",
+      "hints": {
+        "sickle": "серп",
+        "barn": "амбар"
+      }
+    },
+    {
+      "id": 26,
+      "en": "On the ground lay the nicely cut Wheat, ready to be gathered and threshed, but the newest and yellowest and downiest of Mrs. Hen's chicks set up a \"peep-peep-peeping\" in their most vigorous fashion, proclaiming to the world at large, but most particularly to their mother, that she was neglecting them.",
+      "ru": "Аккуратно срезанная пшеница лежала на земле, готовая к сбору и обмолоту, но самые маленькие, жёлтенькие и пушистые из цыплят госпожи Курочки подняли отчаянный писк, объявляя всему свету, а особенно маме, что о них забыли.",
+      "hints": {
+        "threshed": "обмолочена",
+        "neglecting": "оставляет без внимания"
+      }
+    },
+    {
+      "id": 27,
+      "en": "Poor Little Red Hen!",
+      "ru": "Бедная маленькая рыжая курочка!",
+      "hints": {
+        "poor": "бедная",
+        "red": "рыжая"
+      }
+    },
+    {
+      "id": 28,
+      "en": "She felt quite bewildered and hardly knew where to turn.",
+      "ru": "Она совсем растерялась и не знала, куда податься.",
+      "hints": {
+        "bewildered": "растерянная",
+        "turn": "податься"
+      }
+    },
+    {
+      "id": 29,
+      "en": "Her attention was sorely divided between her duty to her children and her duty to the Wheat, for which she felt responsible.",
+      "ru": "Как было разорваться между детками, о которых она должна заботиться, и пшеницей, за которую тоже в ответе?",
+      "hints": {
+        "duty": "долг",
+        "responsible": "в ответе"
+      }
+    },
+    {
+      "id": 30,
+      "en": "So, again, in a very hopeful tone, she called out, \"Who will thresh the Wheat?\"",
+      "ru": "И опять она с надеждой крикнула: «Кто обмолотит пшеницу?»",
+      "hints": {
+        "hopeful": "полный надежды",
+        "thresh": "обмолотить"
+      }
+    },
+    {
+      "id": 31,
+      "en": "But the Pig, with a grunt, said, \"Not I,\" and the Cat, with a meow, said, \"Not I,\" and the Rat, with a squeak, said, \"Not I.\"",
+      "ru": "Но Поросёнок хрюкнул: «Не я», Кошка мяукнула: «Не я», а Крыс пискнул: «Не я».",
+      "hints": {
+        "grunt": "хрюканье",
+        "squeak": "писк"
+      }
+    },
+    {
+      "id": 32,
+      "en": "So the Little Red Hen, looking, it must be admitted, rather discouraged, said, \"Well, I will, then.\"",
+      "ru": "Курочка, по правде говоря, уже порядком приуныла. «Что ж, тогда я сама», — сказала она.",
+      "hints": {
+        "discouraged": "приунывшая",
+        "rather": "довольно"
+      }
+    },
+    {
+      "id": 33,
+      "en": "And she did.",
+      "ru": "И обмолотила.",
+      "hints": {
+        "she": "она",
+        "did": "сделала"
+      }
+    },
+    {
+      "id": 34,
+      "en": "Of course, she had to feed her babies first, though, and when she had gotten them all to sleep for their afternoon nap, she went out and threshed the Wheat.",
+      "ru": "Сперва ей, конечно, пришлось покормить малышей, и только уложив всех на дневной сон, она вышла и обмолотила пшеницу.",
+      "hints": {
+        "feed": "кормить",
+        "nap": "короткий сон"
+      }
+    },
+    {
+      "id": 35,
+      "en": "Then she called out: \"Who will carry the Wheat to the mill to be ground?\"",
+      "ru": "Потом она позвала: «Кто отнесёт пшеницу на мельницу, чтобы смолоть её?»",
+      "hints": {
+        "mill": "мельница",
+        "ground": "смолота"
+      }
+    },
+    {
+      "id": 36,
+      "en": "Turning their backs with snippy glee, that Pig said, \"Not I,\" and that Cat said, \"Not I,\" and that Rat said, \"Not I.\"",
+      "ru": "Злорадно отворачиваясь, Поросёнок сказал: «Не я», Кошка сказала: «Не я», и Крыс сказал: «Не я».",
+      "hints": {
+        "backs": "спины",
+        "glee": "ликование"
+      }
+    },
+    {
+      "id": 37,
+      "en": "So the good Little Red Hen could do nothing but say, \"I will then.\"",
+      "ru": "Доброй курочке осталось только сказать: «Тогда я сама».",
+      "hints": {
+        "good": "добрая",
+        "nothing": "ничего"
+      }
+    },
+    {
+      "id": 38,
+      "en": "And she did.",
+      "ru": "И отнесла.",
+      "hints": {
+        "she": "она",
+        "did": "сделала"
+      }
+    },
+    {
+      "id": 39,
+      "en": "Carrying the sack of Wheat, she trudged off to the distant mill.",
+      "ru": "Взвалив на себя мешок пшеницы, она тяжело побрела к далёкой мельнице.",
+      "hints": {
+        "sack": "мешок",
+        "trudged": "побрела"
+      }
+    },
+    {
+      "id": 40,
+      "en": "There she ordered the Wheat ground into beautiful white flour.",
+      "ru": "Там она велела смолоть пшеницу в прекрасную белую муку.",
+      "hints": {
+        "ordered": "велела",
+        "white": "белая"
+      }
+    },
+    {
+      "id": 41,
+      "en": "When the miller brought her the flour she walked slowly back all the way to her own barnyard in her own picketty-pecketty fashion.",
+      "ru": "Когда мельник принёс муку, она своей привычной походкой, всё поклёвывая на ходу, не спеша проделала обратный путь до родного двора.",
+      "hints": {
+        "miller": "мельник",
+        "slowly": "медленно"
+      }
+    },
+    {
+      "id": 42,
+      "en": "She even managed, in spite of her load, to catch a nice juicy worm now and then and had one left for the babies when she reached them.",
+      "ru": "Несмотря на тяжёлую ношу, она даже ухитрялась время от времени ловить сочных червячков, а одного донесла до малышей.",
+      "hints": {
+        "load": "ноша",
+        "juicy": "сочный"
+      }
+    },
+    {
+      "id": 43,
+      "en": "Those cunning little fluff-balls were so glad to see their mother.",
+      "ru": "Как обрадовались маме эти славные пушистые комочки!",
+      "hints": {
+        "glad": "рады",
+        "fluff-balls": "пушистые комочки"
+      }
+    },
+    {
+      "id": 44,
+      "en": "For the first time, they really appreciated her.",
+      "ru": "Впервые они по-настоящему оценили её заботу.",
+      "hints": {
+        "first": "первый",
+        "appreciated": "оценили"
+      }
+    },
+    {
+      "id": 45,
+      "en": "After this really strenuous day Mrs. Hen retired to her slumbers earlier than usual - indeed, before the colors came into the sky to herald the setting of the sun, her usual bedtime hour.",
+      "ru": "После такого тяжёлого дня госпожа Курочка отправилась спать раньше обычного — ещё до того, как небо окрасилось в цвета, возвещавшие закат и её привычный час сна.",
+      "hints": {
+        "strenuous": "изнурительный",
+        "herald": "возвещать"
+      }
+    },
+    {
+      "id": 46,
+      "en": "She would have liked to sleep late in the morning, but her chicks, joining in the morning chorus of the hen yard, drove away all hopes of such a luxury.",
+      "ru": "Утром она с удовольствием поспала бы подольше, но цыплята присоединились к утреннему хору птичьего двора, и мечты о такой роскоши пришлось оставить.",
+      "hints": {
+        "chorus": "хор",
+        "luxury": "роскошь"
+      }
+    },
+    {
+      "id": 47,
+      "en": "Even as she sleepily half opened one eye, the thought came to her that to-day that Wheat must, somehow, be made into bread.",
+      "ru": "Едва она сонно приоткрыла один глаз, как вспомнила: сегодня из этой пшеницы надо каким-то образом испечь хлеб.",
+      "hints": {
+        "sleepily": "сонно",
+        "bread": "хлеб"
+      }
+    },
+    {
+      "id": 48,
+      "en": "She was not in the habit of making bread, although, of course, anyone can make it if he or she follows the recipe with care, and she knew perfectly well that she could do it if necessary.",
+      "ru": "Хлеб печь ей доводилось редко, хотя всякий справится, если внимательно следует рецепту, и курочка прекрасно знала, что сумеет, если понадобится.",
+      "hints": {
+        "recipe": "рецепт",
+        "necessary": "необходимо"
+      }
+    },
+    {
+      "id": 49,
+      "en": "So after her children were fed and made sweet and fresh for the day, she hunted up the Pig, the Cat and the Rat.",
+      "ru": "Накормив деток и приведя их в порядок к новому дню, она разыскала Поросёнка, Кошку и Крыса.",
+      "hints": {
+        "fed": "накормлены",
+        "hunted": "разыскала"
+      }
+    },
+    {
+      "id": 50,
+      "en": "Still confident that they would surely help her some day she sang out, \"Who will make the bread?\"",
+      "ru": "Всё ещё уверенная, что когда-нибудь они непременно ей помогут, она пропела: «Кто испечёт хлеб?»",
+      "hints": {
+        "confident": "уверенная",
+        "help": "помочь"
+      }
+    },
+    {
+      "id": 51,
+      "en": "Alas for the Little Red Hen!",
+      "ru": "Увы, бедная маленькая рыжая курочка!",
+      "hints": {
+        "alas": "увы",
+        "hen": "курочка"
+      }
+    },
+    {
+      "id": 52,
+      "en": "Once more her hopes were dashed!",
+      "ru": "Её надежды опять пошли прахом!",
+      "hints": {
+        "hopes": "надежды",
+        "dashed": "разбиты"
+      }
+    },
+    {
+      "id": 53,
+      "en": "For the Pig said, \"Not I,\" the Cat said, \"Not I,\" and the Rat said, \"Not I.\"",
+      "ru": "Ведь Поросёнок сказал: «Не я», Кошка сказала: «Не я», и Крыс сказал: «Не я».",
+      "hints": {
+        "said": "сказал",
+        "not": "не"
+      }
+    },
+    {
+      "id": 54,
+      "en": "So the Little Red Hen said once more, \"I will then,\" and she did.",
+      "ru": "И курочка снова сказала: «Тогда я сама», — и взялась за дело.",
+      "hints": {
+        "once": "один раз",
+        "more": "ещё"
+      }
+    },
+    {
+      "id": 55,
+      "en": "Feeling that she might have known all the time that she would have to do it all herself, she went and put on a fresh apron and spotless cook's cap.",
+      "ru": "«Могла бы сразу догадаться, что опять всё самой», — подумала она и надела свежий передник и безукоризненно чистый поварской колпак.",
+      "hints": {
+        "apron": "передник",
+        "spotless": "безукоризненно чистый"
+      }
+    },
+    {
+      "id": 56,
+      "en": "First of all she set the dough, as was proper.",
+      "ru": "Первым делом, как полагается, она поставила тесто.",
+      "hints": {
+        "dough": "тесто",
+        "proper": "положено"
+      }
+    },
+    {
+      "id": 57,
+      "en": "When it was time she brought out the moulding board and the baking tins, moulded the bread, divided it into loaves, and put them into the oven to bake.",
+      "ru": "Когда пришло время, она достала доску и формы, вымесила тесто, разделила на буханки и отправила их в печь.",
+      "hints": {
+        "loaves": "буханки",
+        "oven": "печь"
+      }
+    },
+    {
+      "id": 58,
+      "en": "All the while the Cat sat lazily by, giggling and chuckling.",
+      "ru": "А Кошка всё это время лениво сидела рядом, хихикая и посмеиваясь.",
+      "hints": {
+        "giggling": "хихикая",
+        "lazily": "лениво"
+      }
+    },
+    {
+      "id": 59,
+      "en": "And close at hand the vain Rat powdered his nose and admired himself in a mirror.",
+      "ru": "Неподалёку тщеславный Крыс пудрил нос и любовался собой в зеркале.",
+      "hints": {
+        "vain": "тщеславный",
+        "mirror": "зеркало"
+      }
+    },
+    {
+      "id": 60,
+      "en": "In the distance could be heard the long-drawn snores of the dozing Pig.",
+      "ru": "Издалека доносился протяжный храп задремавшего Поросёнка.",
+      "hints": {
+        "snores": "храп",
+        "dozing": "дремлющий"
+      }
+    },
+    {
+      "id": 61,
+      "en": "At last the great moment arrived.",
+      "ru": "Наконец настал великий миг.",
+      "hints": {
+        "moment": "миг",
+        "arrived": "настал"
+      }
+    },
+    {
+      "id": 62,
+      "en": "A delicious odor was wafted upon the autumn breeze.",
+      "ru": "Осенний ветерок принёс восхитительный запах.",
+      "hints": {
+        "odor": "запах",
+        "breeze": "ветерок"
+      }
+    },
+    {
+      "id": 63,
+      "en": "Everywhere the barnyard citizens sniffed the air with delight.",
+      "ru": "По всему двору его обитатели с наслаждением втягивали носом воздух.",
+      "hints": {
+        "sniffed": "принюхивались",
+        "delight": "наслаждение"
+      }
+    },
+    {
+      "id": 64,
+      "en": "The Red Hen ambled in her picketty-pecketty way toward the source of all this excitement.",
+      "ru": "Рыжая курочка своей привычной неспешной походкой, поклёвывая землю, направилась туда, откуда шло всё это волнение.",
+      "hints": {
+        "ambled": "прохаживалась",
+        "source": "источник"
+      }
+    },
+    {
+      "id": 65,
+      "en": "Although she appeared to be perfectly calm, in reality she could only with difficulty restrain an impulse to dance and sing, for had she not done all the work on this wonderful bread?",
+      "ru": "С виду она была совершенно спокойна, но на самом деле едва сдерживалась, чтобы не запеть и не пуститься в пляс: ведь этот чудесный хлеб от начала до конца сделала она сама!",
+      "hints": {
+        "restrain": "сдержать",
+        "impulse": "порыв"
+      }
+    },
+    {
+      "id": 66,
+      "en": "Small wonder that she was the most excited person in the barnyard!",
+      "ru": "Неудивительно, что на всём дворе никто так не волновался, как она!",
+      "hints": {
+        "wonder": "удивление",
+        "excited": "взволнованная"
+      }
+    },
+    {
+      "id": 67,
+      "en": "She did not know whether the bread would be fit to eat, but - joy of joys! - when the lovely brown loaves came out of the oven, they were done to perfection.",
+      "ru": "Она и сама не знала, можно ли будет есть её хлеб, но — о радость! — из печи вышли дивные румяные буханки, пропечённые безупречно.",
+      "hints": {
+        "fit": "годный",
+        "perfection": "совершенство"
+      }
+    },
+    {
+      "id": 68,
+      "en": "Then, probably because she had acquired the habit, the Red Hen called: \"Who will eat the Bread?\"",
+      "ru": "И тут, наверное уже по привычке, рыжая курочка позвала: «Кто будет есть хлеб?»",
+      "hints": {
+        "habit": "привычка",
+        "eat": "есть"
+      }
+    },
+    {
+      "id": 69,
+      "en": "All the animals in the barnyard were watching hungrily and smacking their lips in anticipation, and the Pig said, \"I will,\" the Cat said, \"I will,\" the Rat said, \"I will.\"",
+      "ru": "Все во дворе жадно смотрели и причмокивали в предвкушении. Поросёнок сказал: «Я буду», Кошка сказала: «Я буду», и Крыс сказал: «Я буду».",
+      "hints": {
+        "hungrily": "жадно",
+        "anticipation": "предвкушение"
+      }
+    },
+    {
+      "id": 70,
+      "en": "But the Little Red Hen said, \"No, you won't.",
+      "ru": "Но маленькая рыжая курочка сказала: «Нет, не будете.",
+      "hints": {
+        "but": "но",
+        "you": "вы"
+      }
+    },
+    {
+      "id": 71,
+      "en": "I will.\"",
+      "ru": "Я сама».",
+      "hints": {
+        "i": "я",
+        "will": "буду"
+      }
+    },
+    {
+      "id": 72,
+      "en": "And she did.",
+      "ru": "И съела.",
+      "hints": {
+        "she": "она",
+        "did": "сделала"
+      }
+    }
+  ]
+}

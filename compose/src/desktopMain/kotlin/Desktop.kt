@@ -8,9 +8,19 @@ import java.util.Base64
 val codec = GsonBuilder().setPrettyPrinting().create()
 inline fun <reified T> Gson.decodeFromString(text:String):T = fromJson(text, object:TypeToken<T>(){}.type)
 private fun resource(name:String) = checkNotNull(Profile::class.java.getResourceAsStream("/"+name)).bufferedReader().use { it.readText().removePrefix("\uFEFF") }
-val originalBook by lazy { codec.decodeFromString<Book>(resource("story.json")) }
-val books by lazy { listOf(originalBook) + codec.decodeFromString<List<Book>>(resource("books.json")) }
-val dictionary by lazy { codec.decodeFromString<Map<String,String>>(resource("dictionary.json")) }
+const val adaptedWindowId = "open-window-1914-adapted-v1"
+val books by lazy {
+    listOf("little-red-hen", "peter-rabbit", "open-window", "jumping-frog",
+        "tell-tale-heart", "quest-of-iranon", "prophets-paradise").map {
+        codec.decodeFromString<Book>(resource("literature/$it.json"))
+    }
+}
+val originalBook get() = books.first { it.id == "open-window-1914-original-v1" }
+val dictionary by lazy {
+    codec.decodeFromString<Map<String,String>>(resource("dictionary.json")) +
+        codec.decodeFromString<Map<String,String>>(resource("literature/glossary.json"))
+}
+fun Line.gloss(word: String) = hints[word] ?: dictionary[word].orEmpty()
 fun today() = LocalDate.now().toEpochDay()
 
 class Disk(private val root:Path) : AutoCloseable {
@@ -102,10 +112,10 @@ fun migrate(old:JsonObject):Profile {
     require((str("Version")?.toInt() ?: 0) in 0..2)
     require(old.keySet().any { it.equals("Position",true)||it.equals("Words",true)||it.equals("Reviews",true) })
     val position=str("Position")?.toInt() ?: 0
-    require(position in 0..originalBook.sentences.size)
+    require(position in 0..102)
     val words=field("Words") as? JsonObject ?: JsonObject()
     return Profile(theme=str("Theme") ?: "Cozy",level=str("Level") ?: "",book=originalBook.id,
-        positions=mapOf(originalBook.id to position),legacy=old.toString(),quiet=str("Quiet")?.toBooleanStrictOrNull() ?: true,
+        positions=mapOf(adaptedWindowId to position),legacy=old.toString(),quiet=str("Quiet")?.toBooleanStrictOrNull() ?: true,
         reminderMinutes=str("Interval")?.toIntOrNull() ?: 60,
         words=words.entrySet().filter { it.value.isJsonPrimitive && it.value.asJsonPrimitive.isString }.associate { (k,v)->k.lowercase() to Word(k,v.asString) })
 }

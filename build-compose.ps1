@@ -6,5 +6,5 @@ try {
     $app = 'build\compose\binaries\main\app\Friendglish'
     if (!(Test-Path "$app\Friendglish.exe")) { throw 'Launcher missing' }
     $dist = New-Item -ItemType Directory -Force "$PSScriptRoot\dist"
-    Compress-Archive "$app" "$dist\Friendglish-v0.3.0-win-x64.zip" -Force
+    Compress-Archive "$app" "$dist\Friendglish-v0.3.0.9-win-x64.zip" -Force
 } finally { Pop-Location }

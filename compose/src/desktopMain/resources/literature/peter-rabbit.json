@@ -1,0 +1,517 @@
+{
+  "id": "peter-rabbit-1902-original-v1",
+  "title": "The Tale of Peter Rabbit",
+  "author": "Beatrix Potter",
+  "level": "A2",
+  "year": 1902,
+  "genre": "Детская сказка",
+  "description": "Пока мама ходит за покупками, Питер решается заглянуть за запретную калитку.",
+  "source": "https://en.wikisource.org/wiki/The_Tale_of_Peter_Rabbit_(1910)",
+  "rights": "Общественное достояние в США (текст указанного издания).",
+  "wordCount": 951,
+  "chapterStarts": [
+    0,
+    7,
+    15,
+    24,
+    34,
+    43
+  ],
+  "sentences": [
+    {
+      "id": 1,
+      "en": "Once upon a time there were four little Rabbits, and their names were— Flopsy, Mopsy, Cotton-tail, and Peter.",
+      "ru": "Жили-были четыре маленьких кролика, и звали их Флопси, Мопси, Хлопкохвостик и Питер.",
+      "hints": {
+        "rabbits": "кролики",
+        "names": "имена"
+      }
+    },
+    {
+      "id": 2,
+      "en": "They lived with their Mother in a sand-bank, underneath the root of a very big fir-tree.",
+      "ru": "Жили они с мамой в песчаном откосе под корнем огромной ели.",
+      "hints": {
+        "root": "корень",
+        "fir-tree": "ель"
+      }
+    },
+    {
+      "id": 3,
+      "en": "'Now, my dears,' said old Mrs. Rabbit one morning, 'you may go into the fields or down the lane, but don't go into Mr. McGregor's garden: your Father had an accident there; he was put in a pie by Mrs. McGregor.'",
+      "ru": "— Ну, дорогие мои, — сказала однажды утром старая миссис Крольчиха, — можете пойти в поле или побегать по дорожке, но в огород мистера Макгрегора не заходите. С вашим папой там приключилось несчастье: миссис Макгрегор запекла его в пироге.",
+      "hints": {
+        "lane": "дорожка",
+        "pie": "пирог"
+      }
+    },
+    {
+      "id": 4,
+      "en": "'Now run along, and don't get into mischief.",
+      "ru": "— Ступайте и не шалите.",
+      "hints": {
+        "run": "бегите",
+        "mischief": "шалости"
+      }
+    },
+    {
+      "id": 5,
+      "en": "I am going out.'",
+      "ru": "А я ухожу.",
+      "hints": {
+        "going": "ухожу",
+        "out": "из дому"
+      }
+    },
+    {
+      "id": 6,
+      "en": "Then old Mrs. Rabbit took a basket and her umbrella, and went through the wood to the baker's.",
+      "ru": "Потом старая миссис Крольчиха взяла корзину и зонтик и пошла через лес к булочнику.",
+      "hints": {
+        "basket": "корзина",
+        "umbrella": "зонтик"
+      }
+    },
+    {
+      "id": 7,
+      "en": "She bought a loaf of brown bread and five currant buns.",
+      "ru": "Она купила буханку тёмного хлеба и пять булочек с мелким изюмом.",
+      "hints": {
+        "loaf": "буханка",
+        "buns": "булочки"
+      }
+    },
+    {
+      "id": 8,
+      "en": "Flopsy, Mopsy, and Cotton-tail, who were good little bunnies, went down the lane to gather blackberries: But Peter, who was very naughty, ran straight away to Mr. McGregor's garden, and squeezed under the gate!",
+      "ru": "Флопси, Мопси и Хлопкохвостик были послушными малышами и пошли по дорожке собирать ежевику. А непослушный Питер помчался прямиком к огороду мистера Макгрегора и протиснулся под калиткой!",
+      "hints": {
+        "blackberries": "ежевика",
+        "squeezed": "протиснулся"
+      }
+    },
+    {
+      "id": 9,
+      "en": "First he ate some lettuces and some French beans; and then he ate some radishes; And then, feeling rather sick, he went to look for some parsley.",
+      "ru": "Сперва он поел салата и стручковой фасоли, потом редиски, а когда его немного замутило, отправился искать петрушку.",
+      "hints": {
+        "radishes": "редиска",
+        "parsley": "петрушка"
+      }
+    },
+    {
+      "id": 10,
+      "en": "But round the end of a cucumber frame, whom should he meet but Mr. McGregor!",
+      "ru": "Но стоило ему обогнуть огуречный парник — кто бы, вы думали, попался навстречу? Сам мистер Макгрегор!",
+      "hints": {
+        "cucumber": "огуречный",
+        "frame": "парник"
+      }
+    },
+    {
+      "id": 11,
+      "en": "Mr. McGREGOR was on his hands and knees planting out young cabbages, but he jumped up and ran after Peter, waving a rake and calling out, 'Stop thief!'",
+      "ru": "Мистер Макгрегор стоял на четвереньках, рассаживая молодую капусту, но тут вскочил и погнался за Питером, размахивая граблями и крича: «Держи вора!»",
+      "hints": {
+        "rake": "грабли",
+        "thief": "вор"
+      }
+    },
+    {
+      "id": 12,
+      "en": "Peter was most dreadfully frightened; he rushed all over the garden, for he had forgotten the way back to the gate.",
+      "ru": "Питер ужасно перепугался и заметался по всему огороду: он забыл обратную дорогу к калитке.",
+      "hints": {
+        "frightened": "испуганный",
+        "gate": "калитка"
+      }
+    },
+    {
+      "id": 13,
+      "en": "He lost one of his shoes among the cabbages, and the other shoe amongst the potatoes.",
+      "ru": "Один башмачок он потерял среди капусты, а другой — в картошке.",
+      "hints": {
+        "cabbages": "капустные кочаны",
+        "potatoes": "картофель"
+      }
+    },
+    {
+      "id": 14,
+      "en": "After losing them, he ran on four legs and went faster, so that I think he might have got away altogether if he had not unfortunately run into a gooseberry net, and got caught by the large buttons on his jacket.",
+      "ru": "Без башмачков он побежал на четырёх лапах, да куда быстрее, и, думаю, совсем бы удрал, если бы на беду не влетел в сетку над крыжовником и не зацепился за неё большими пуговицами курточки.",
+      "hints": {
+        "gooseberry": "крыжовник",
+        "buttons": "пуговицы"
+      }
+    },
+    {
+      "id": 15,
+      "en": "It was a blue jacket with brass buttons, quite new.",
+      "ru": "Курточка была синяя, с латунными пуговицами, совсем новенькая.",
+      "hints": {
+        "brass": "латунные",
+        "jacket": "курточка"
+      }
+    },
+    {
+      "id": 16,
+      "en": "Peter gave himself up for lost, and cried big tears; but his sobs were overheard by some friendly sparrows, who flew to him in great excitement, and implored him to exert himself.",
+      "ru": "Питер решил, что пропал, и заплакал крупными слезами. Но его всхлипы услышали добрые воробьи: они в волнении слетелись к нему и принялись умолять его поднатужиться.",
+      "hints": {
+        "sparrows": "воробьи",
+        "sobs": "всхлипы"
+      }
+    },
+    {
+      "id": 17,
+      "en": "Mr. McGREGOR came up with a sieve, which he intended to pop upon the top of Peter; but Peter wriggled out just in time, leaving his jacket behind him.",
+      "ru": "Мистер Макгрегор подоспел с решетом, собираясь накрыть им Питера. Но Питер в последний миг вывернулся, оставив курточку в сетке.",
+      "hints": {
+        "sieve": "решето",
+        "wriggled": "вывернулся"
+      }
+    },
+    {
+      "id": 18,
+      "en": "And rushed into the tool-shed, and jumped into a can.",
+      "ru": "И бросился в сарай для инструментов, и прыгнул в лейку.",
+      "hints": {
+        "tool-shed": "сарай для инструментов",
+        "can": "лейка"
+      }
+    },
+    {
+      "id": 19,
+      "en": "It would have been a beautiful thing to hide in, if it had not had so much water in it.",
+      "ru": "Вот славно было бы там прятаться, если бы воды в ней было поменьше.",
+      "hints": {
+        "hide": "прятаться",
+        "water": "вода"
+      }
+    },
+    {
+      "id": 20,
+      "en": "Mr. McGREGOR was quite sure that Peter was somewhere in the tool-shed, perhaps hidden underneath a flower-pot.",
+      "ru": "Мистер Макгрегор был совершенно уверен, что Питер где-то в сарае, может быть, под цветочным горшком.",
+      "hints": {
+        "underneath": "под",
+        "flower-pot": "цветочный горшок"
+      }
+    },
+    {
+      "id": 21,
+      "en": "He began to turn them over carefully, looking under each.",
+      "ru": "Он стал осторожно их переворачивать, заглядывая под каждый.",
+      "hints": {
+        "carefully": "осторожно",
+        "each": "каждый"
+      }
+    },
+    {
+      "id": 22,
+      "en": "Presently Peter sneezed—'Kertyschoo!'",
+      "ru": "И тут Питер чихнул: «Апчхи-и!»",
+      "hints": {
+        "presently": "тут",
+        "sneezed": "чихнул"
+      }
+    },
+    {
+      "id": 23,
+      "en": "Mr. McGregor was after him in no time.",
+      "ru": "Мистер Макгрегор вмиг оказался у него за спиной.",
+      "hints": {
+        "after": "следом за",
+        "time": "время"
+      }
+    },
+    {
+      "id": 24,
+      "en": "And tried to put his foot upon Peter, who jumped out of a window, upsetting three plants.",
+      "ru": "И попытался наступить на Питера, но тот выпрыгнул в окно, опрокинув три растения.",
+      "hints": {
+        "foot": "нога",
+        "upsetting": "опрокидывая"
+      }
+    },
+    {
+      "id": 25,
+      "en": "The window was too small for Mr. McGregor, and he was tired of running after Peter.",
+      "ru": "Окно для мистера Макгрегора было слишком мало, да и бегать за Питером ему надоело.",
+      "hints": {
+        "small": "мало",
+        "tired": "усталый"
+      }
+    },
+    {
+      "id": 26,
+      "en": "He went back to his work.",
+      "ru": "Он вернулся к работе.",
+      "hints": {
+        "back": "обратно",
+        "work": "работа"
+      }
+    },
+    {
+      "id": 27,
+      "en": "Peter sat down to rest; he was out of breath and trembling with fright, and he had not the least idea which way to go.",
+      "ru": "Питер присел передохнуть: он запыхался, дрожал от страха и понятия не имел, куда идти.",
+      "hints": {
+        "breath": "дыхание",
+        "fright": "испуг"
+      }
+    },
+    {
+      "id": 28,
+      "en": "Also he was very damp with sitting in that can.",
+      "ru": "Да ещё весь вымок, сидя в той лейке.",
+      "hints": {
+        "damp": "мокрый",
+        "sitting": "сидя"
+      }
+    },
+    {
+      "id": 29,
+      "en": "After a time he began to wander about, going lippity—lippity—not very fast, and looking all round.",
+      "ru": "Немного погодя он побрёл дальше: скок-поскок, потихоньку, озираясь по сторонам.",
+      "hints": {
+        "wander": "бродить",
+        "round": "вокруг"
+      }
+    },
+    {
+      "id": 30,
+      "en": "He found a door in a wall; but it was locked, and there was no room for a fat little rabbit to squeeze underneath.",
+      "ru": "Он нашёл в стене дверцу, но она была заперта, а пролезть под ней толстенький крольчонок не мог.",
+      "hints": {
+        "locked": "заперта",
+        "squeeze": "протиснуться"
+      }
+    },
+    {
+      "id": 31,
+      "en": "An old mouse was running in and out over the stone door-step, carrying peas and beans to her family in the wood.",
+      "ru": "По каменному порогу туда-сюда сновала старая мышь: она носила горох и фасоль своему семейству в лесу.",
+      "hints": {
+        "door-step": "порог",
+        "peas": "горох"
+      }
+    },
+    {
+      "id": 32,
+      "en": "Peter asked her the way to the gate, but she had such a large pea in her mouth that she could not answer.",
+      "ru": "Питер спросил у неё дорогу к калитке, но во рту у мыши была такая большая горошина, что она не смогла ответить.",
+      "hints": {
+        "pea": "горошина",
+        "mouth": "рот"
+      }
+    },
+    {
+      "id": 33,
+      "en": "She shook her head at him.",
+      "ru": "Она только покачала головой.",
+      "hints": {
+        "shook": "покачала",
+        "head": "голова"
+      }
+    },
+    {
+      "id": 34,
+      "en": "Peter began to cry.",
+      "ru": "Питер расплакался.",
+      "hints": {
+        "began": "начал",
+        "cry": "плакать"
+      }
+    },
+    {
+      "id": 35,
+      "en": "Then he tried to find his way straight across the garden, but he became more and more puzzled.",
+      "ru": "Тогда он попытался пройти прямо через огород, но запутывался всё больше.",
+      "hints": {
+        "across": "поперёк",
+        "puzzled": "растерянный"
+      }
+    },
+    {
+      "id": 36,
+      "en": "Presently, he came to a pond where Mr. McGregor filled his water-cans.",
+      "ru": "Наконец он вышел к пруду, где мистер Макгрегор наполнял лейки.",
+      "hints": {
+        "pond": "пруд",
+        "filled": "наполнял"
+      }
+    },
+    {
+      "id": 37,
+      "en": "A white cat was staring at some gold-fish, she sat very, very still, but now and then the tip of her tail twitched as if it were alive.",
+      "ru": "Белая кошка не сводила глаз с золотых рыбок. Она сидела очень-очень тихо, только кончик хвоста время от времени подёргивался, точно сам был живой.",
+      "hints": {
+        "tail": "хвост",
+        "twitched": "подёргивался"
+      }
+    },
+    {
+      "id": 38,
+      "en": "Peter thought it best to go away without speaking to her; he had heard about cats from his cousin, little Benjamin Bunny.",
+      "ru": "Питер решил, что безопаснее уйти и не заговаривать с ней: двоюродный брат, маленький кролик Бенджамин, кое-что рассказывал ему о кошках.",
+      "hints": {
+        "cousin": "двоюродный брат",
+        "heard": "слышал"
+      }
+    },
+    {
+      "id": 39,
+      "en": "He went back towards the tool-shed, but suddenly, quite close to him, he heard the noise of a hoe—scr-r-ritch, scratch, scratch, scritch.",
+      "ru": "Он повернул обратно к сараю, но вдруг совсем рядом послышался скрежет мотыги: шкр-р-яб, скрёб, скрёб, шкряб.",
+      "hints": {
+        "hoe": "мотыга",
+        "noise": "шум"
+      }
+    },
+    {
+      "id": 40,
+      "en": "Peter scuttered underneath the bushes.",
+      "ru": "Питер шмыгнул под кусты.",
+      "hints": {
+        "scuttered": "шмыгнул",
+        "bushes": "кусты"
+      }
+    },
+    {
+      "id": 41,
+      "en": "But presently, as nothing happened, he came out, and climbed upon a wheelbarrow and peeped over.",
+      "ru": "Но вскоре, видя, что ничего не происходит, он выбрался, забрался на тачку и выглянул из-за борта.",
+      "hints": {
+        "wheelbarrow": "тачка",
+        "peeped": "выглянул"
+      }
+    },
+    {
+      "id": 42,
+      "en": "The first thing he saw was Mr. McGregor hoeing onions.",
+      "ru": "Первым делом он увидел мистера Макгрегора, который мотыжил лук.",
+      "hints": {
+        "hoeing": "рыхлящий мотыгой",
+        "onions": "лук"
+      }
+    },
+    {
+      "id": 43,
+      "en": "His back was turned towards Peter, and beyond him was the gate!",
+      "ru": "Тот стоял спиной к Питеру, а за ним виднелась калитка!",
+      "hints": {
+        "beyond": "за",
+        "back": "спина"
+      }
+    },
+    {
+      "id": 44,
+      "en": "Peter got down very quietly off the wheelbarrow, and started running as fast as he could go, along a straight walk behind some black-currant bushes.",
+      "ru": "Питер тихонько слез с тачки и во весь дух побежал по прямой дорожке за кустами чёрной смородины.",
+      "hints": {
+        "walk": "дорожка",
+        "black-currant": "черносмородиновые"
+      }
+    },
+    {
+      "id": 45,
+      "en": "Mr. McGregor caught sight of him at the corner, but Peter did not care.",
+      "ru": "На повороте мистер Макгрегор заметил его, но Питеру уже было всё равно.",
+      "hints": {
+        "corner": "поворот",
+        "sight": "вид"
+      }
+    },
+    {
+      "id": 46,
+      "en": "He slipped underneath the gate, and was safe at last in the wood outside the garden.",
+      "ru": "Он юркнул под калитку и наконец оказался в безопасности, в лесу за огородом.",
+      "hints": {
+        "slipped": "юркнул",
+        "safe": "в безопасности"
+      }
+    },
+    {
+      "id": 47,
+      "en": "Mr. McGREGOR hung up the little jacket and the shoes for a scare-crow to frighten the blackbirds.",
+      "ru": "Мистер Макгрегор развесил курточку и башмачки как пугало, чтобы отпугивать чёрных дроздов.",
+      "hints": {
+        "scare-crow": "пугало",
+        "blackbirds": "чёрные дрозды"
+      }
+    },
+    {
+      "id": 48,
+      "en": "Peter never stopped running or looked behind him till he got home to the big fir-tree.",
+      "ru": "Питер бежал без остановки и не оглядывался до самого дома под большой елью.",
+      "hints": {
+        "running": "бег",
+        "behind": "позади"
+      }
+    },
+    {
+      "id": 49,
+      "en": "He was so tired that he flopped down upon the nice soft sand on the floor of the rabbit-hole and shut his eyes.",
+      "ru": "Он так устал, что плюхнулся на мягкий уютный песок на дне кроличьей норки и закрыл глаза.",
+      "hints": {
+        "flopped": "плюхнулся",
+        "sand": "песок"
+      }
+    },
+    {
+      "id": 50,
+      "en": "His mother was busy cooking; she wondered what he had done with his clothes.",
+      "ru": "Мама стряпала и гадала, куда он девал одежду.",
+      "hints": {
+        "cooking": "приготовление еды",
+        "clothes": "одежда"
+      }
+    },
+    {
+      "id": 51,
+      "en": "It was the second little jacket and pair of shoes that Peter had lost in a fortnight!",
+      "ru": "Ведь за две недели Питер потерял уже вторую курточку и вторую пару башмачков!",
+      "hints": {
+        "fortnight": "две недели",
+        "lost": "потерял"
+      }
+    },
+    {
+      "id": 52,
+      "en": "I am sorry to say that Peter was not very well during the evening.",
+      "ru": "С грустью должна сказать, что к вечеру Питер совсем расхворался.",
+      "hints": {
+        "sorry": "жаль",
+        "evening": "вечер"
+      }
+    },
+    {
+      "id": 53,
+      "en": "His mother put him to bed, and made some camomile tea; and she gave a dose of it to Peter!",
+      "ru": "Мама уложила его в постель, заварила ромашковый чай и дала Питеру выпить положенную дозу!",
+      "hints": {
+        "camomile": "ромашковый",
+        "dose": "доза"
+      }
+    },
+    {
+      "id": 54,
+      "en": "'One table-spoonful to be taken at bed-time.'",
+      "ru": "«По одной столовой ложке перед сном».",
+      "hints": {
+        "table-spoonful": "столовая ложка",
+        "bed-time": "время сна"
+      }
+    },
+    {
+      "id": 55,
+      "en": "But Flopsy, Mopsy, and Cotton-tail had bread and milk and blackberries for supper.",
+      "ru": "А Флопси, Мопси и Хлопкохвостику на ужин достались хлеб, молоко и ежевика.",
+      "hints": {
+        "supper": "ужин",
+        "milk": "молоко"
+      }
+    }
+  ]
+}
