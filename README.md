@@ -4,6 +4,11 @@
 
 **English** · [Русский](README_RU.md)
 
+
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20x64-8B6BB8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-win-x64.zip)
+
+**Free · Portable · Offline-first**
+
 # Friendglish
 
 **Your little English friend.**
