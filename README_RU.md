@@ -7,11 +7,13 @@
 
 [![Скачать для Windows](https://img.shields.io/badge/Скачать-Windows%20x64-8B6BB8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-win-x64.zip)
 
+[![Скачать Android](https://img.shields.io/badge/Скачать-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-android.apk)
+
 **Бесплатно · Без установки · Офлайн**
 
 # Friendglish
 
-**Your little English friend.**  
+**Your little English friend.**
 Офлайн-приложение для Windows от **Pleta** для спокойного изучения английского через короткие литературные произведения, перевод, словарь и рисунки.
 
 Friendglish помогает читать английские тексты небольшими фрагментами, переводить их своими словами, сохранять новые слова и постепенно собирать личную библиотеку пройденных историй.
@@ -45,7 +47,7 @@ Friendglish помогает читать английские тексты не
 
 ## Библиотека
 
-В текущей версии в приложение включена коллекция из **7 коротких произведений** в общественном достоянии.  
+В текущей версии в приложение включена коллекция из **7 коротких произведений** в общественном достоянии.
 Всего доступно **69 глав** и около **12 000 английских слов** в учебных материалах.
 
 В библиотеке используются произведения разных уровней сложности — от простых сказок до более атмосферной классики.
@@ -72,9 +74,9 @@ Friendglish подойдёт тем, кто хочет:
 
 ## Платформа
 
-- **Windows**
-- **Offline-first**
-- **Portable build available**
+- **Windows x64** — portable-версия
+- **Android** — APK с поддержкой обновлений
+- **Offline-first** — основные учебные функции работают без интернета
 
 ## Автор
 

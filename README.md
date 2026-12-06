@@ -7,6 +7,8 @@
 
 [![Download for Windows](https://img.shields.io/badge/Download-Windows%20x64-8B6BB8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-win-x64.zip)
 
+[![Download Android](https://img.shields.io/badge/Download-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-android.apk)
+
 **Free · Portable · Offline-first**
 
 # Friendglish
@@ -108,6 +110,12 @@ Future updates can be installed directly from the application.
 - Local JSON storage
 - SHA-256 integrity verification
 - Ed25519-signed incremental updates
+
+## Platforms
+
+- **Windows x64** — portable application
+- **Android** — APK application with in-app updates
+- **Offline-first** — learning features work without internet
 
 Currently available for Windows x64.
 

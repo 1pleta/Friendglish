@@ -1,0 +1,589 @@
+{
+  "id": "jumping-frog-1865-original-v1",
+  "title": "The Celebrated Jumping Frog of Calaveras County",
+  "author": "Mark Twain",
+  "level": "B2",
+  "year": 1865,
+  "genre": "Юмористический рассказ",
+  "description": "В старом шахтёрском посёлке приезжему рассказывают о необыкновенном любителе пари.",
+  "source": "https://readerslibrary.org/wp-content/uploads/The-Celebrated-Jumping-Frog-of-Calaveras-County-1.pdf",
+  "rights": "Общественное достояние в США (текст указанного издания).",
+  "wordCount": 2565,
+  "chapterStarts": [
+    0,
+    5,
+    10,
+    14,
+    18,
+    19,
+    22,
+    23,
+    25,
+    30,
+    35,
+    43,
+    51,
+    55,
+    59
+  ],
+  "sentences": [
+    {
+      "id": 1,
+      "en": "In compliance with the request of a friend of mine, who wrote me from the East, I called on good-natured, garrulous old Simon Wheeler, and inquired after my friend's friend, Leonidas W. Smiley, as requested to do, and I hereunto append the result.",
+      "ru": "Исполняя просьбу приятеля, написавшего мне с Востока, я навестил добродушного болтуна старика Саймона Уилера, осведомился, как было велено, о приятеле моего приятеля Леонидасе У. Смайли и прилагаю здесь результат.",
+      "hints": {
+        "garrulous": "болтливый",
+        "inquired": "осведомился"
+      }
+    },
+    {
+      "id": 2,
+      "en": "I have a lurking suspicion that Leonidas W. Smiley is a myth; and that my friend never knew such a personage; and that he only conjectured that if I asked old Wheeler about him, it would remind him of his infamous Jim Smiley, and he would go to work and bore me to death with some exasperating reminiscence of him as long and as tedious as it should be useless to me.",
+      "ru": "В душе я подозреваю, что Леонидас У. Смайли — лицо мифическое, что мой приятель такого человека отродясь не знал, а лишь сообразил, что вопрос о нём напомнит Уилеру его пресловутого Джима Смайли, после чего старик примется изводить меня каким-нибудь нестерпимым воспоминанием, столь же долгим и нудным, сколь для меня бесполезным.",
+      "hints": {
+        "lurking": "затаённое",
+        "reminiscence": "воспоминание"
+      }
+    },
+    {
+      "id": 3,
+      "en": "If that was the design, it succeeded.",
+      "ru": "Если таков был замысел, он удался.",
+      "hints": {
+        "design": "замысел",
+        "succeeded": "удался"
+      }
+    },
+    {
+      "id": 4,
+      "en": "I found Simon Wheeler dozing comfortably by the barroom stove of the dilapidated tavern in the decayed mining camp of Angel's, and I noticed that he was fat and bald-headed, and had an expression of winning gentleness and simplicity upon his tranquil countenance.",
+      "ru": "Я застал Саймона Уилера мирно дремлющим у печки в питейной зале обветшалого трактира в захиревшем шахтёрском посёлке Энджелс и заметил, что он толст и лыс, а спокойное лицо его выражает подкупающую кротость и простодушие.",
+      "hints": {
+        "dilapidated": "обветшалый",
+        "countenance": "лицо"
+      }
+    },
+    {
+      "id": 5,
+      "en": "He roused up, and gave me good-day.",
+      "ru": "Он встрепенулся и пожелал мне доброго дня.",
+      "hints": {
+        "roused": "встрепенулся",
+        "good-day": "добрый день"
+      }
+    },
+    {
+      "id": 6,
+      "en": "I told him a friend had commissioned me to make some inquiries about a cherished companion of his boyhood named Leonidas W. Smiley—Rev. Leonidas W. Smiley, a young minister of the Gospel, who he had heard was at one time a resident of Angel's Camp.",
+      "ru": "Я объяснил, что приятель поручил мне навести справки о дорогом друге детства Леонидасе У. Смайли — преподобном Леонидасе У. Смайли, молодом проповеднике, который некогда, по слухам, жил в Энджелс-Кэмп.",
+      "hints": {
+        "commissioned": "поручил",
+        "boyhood": "детство"
+      }
+    },
+    {
+      "id": 7,
+      "en": "I added that if Mr. Wheeler could tell me anything about this Rev. Leonidas W. Smiley, I would feel under many obligations to him.",
+      "ru": "Я добавил, что буду весьма обязан мистеру Уилеру за любые сведения об этом преподобном Леонидасе У. Смайли.",
+      "hints": {
+        "added": "добавил",
+        "obligations": "обязательства"
+      }
+    },
+    {
+      "id": 8,
+      "en": "Simon Wheeler backed me into a corner and blockaded me there with his chair, and then sat down and reeled off the monotonous narrative which follows this paragraph.",
+      "ru": "Саймон Уилер попятил меня в угол, загородил выход стулом, уселся и без запинки выдал монотонное повествование, которое следует ниже.",
+      "hints": {
+        "blockaded": "загородил",
+        "narrative": "повествование"
+      }
+    },
+    {
+      "id": 9,
+      "en": "He never smiled, he never frowned, he never changed his voice from the gentle-flowing key to which he tuned his initial sentence, he never betrayed the slightest suspicion of enthusiasm; but all through the interminable narrative there ran a vein of impressive earnestness and sincerity, which showed me plainly that, so far from his imagining that there was anything ridiculous or funny about his story, he regarded it as a really important matter, and admired its two heroes as men of transcendent genius in finesse.",
+      "ru": "Он ни разу не улыбнулся, не нахмурился, не изменил плавной интонации, взятой с первой фразы, не выказал ни малейшего воодушевления; но сквозь весь нескончаемый рассказ проходила такая внушительная нота серьёзности и искренности, что мне стало ясно: он и не подозревает, будто в рассказе есть что-нибудь смешное или нелепое, считает его делом первейшей важности и восхищается обоими героями как людьми непревзойдённой изобретательности.",
+      "hints": {
+        "earnestness": "серьёзность",
+        "finesse": "тонкость уловок"
+      }
+    },
+    {
+      "id": 10,
+      "en": "I let him go on in his own way, and never interrupted him once.",
+      "ru": "Я дал ему говорить на свой лад и ни разу не перебил.",
+      "hints": {
+        "interrupted": "перебил",
+        "once": "единожды"
+      }
+    },
+    {
+      "id": 11,
+      "en": "\"Rev. Leonidas W. H'm, Reverend Le—well, there was a feller here once by the name of Jim Smiley, in the winter of '49—or may be it was the spring of '50—I don't recollect exactly, somehow, though what makes me think it was one or the other is because I remember the big flume warn't finished when he first came to the camp; but any way, he was the curiousest man about always betting on anything that turned up you ever see, if he could get anybody to bet on the other side; and if he couldn't he'd change sides.",
+      "ru": "«Преподобный Леонидас У… Гм, преподобный Ле… Жил у нас тут один, Джим Смайли, зимой сорок девятого, а может, и весной пятидесятого, вот точно не упомню; одно из двух, потому как помню, когда он объявился, большой водовод ещё не достроили. Такого чудного любителя биться об заклад вы не видывали: на что ни глянь, на всё ставил, лишь бы охотник сыскался поставить на другое; а не сыщется — он и сам сторону переменит.",
+      "hints": {
+        "flume": "водовод",
+        "betting": "держать пари"
+      }
+    },
+    {
+      "id": 12,
+      "en": "Any way that suited the other man would suit him—any way just so's he got a bet, he was satisfied.",
+      "ru": "Как другому сподручнее, так и ему хорошо; лишь бы поспорить, а уж он доволен.",
+      "hints": {
+        "suited": "устраивало",
+        "bet": "пари"
+      }
+    },
+    {
+      "id": 13,
+      "en": "But still he was lucky, uncommon lucky; he most always come out winner.",
+      "ru": "А везло ему необыкновенно: почти всегда оставался в выигрыше.",
+      "hints": {
+        "lucky": "везучий",
+        "winner": "победитель"
+      }
+    },
+    {
+      "id": 14,
+      "en": "He was always ready and laying for a chance; there couldn't be no solit'ry thing mentioned but that feller'd offer to bet on it, and take any side you please, as I was just telling you.",
+      "ru": "Всегда наготове, всё случая подкарауливал: что ни помяни, тут тебе и заклад, хоть за тех, хоть за этих, как я и говорил.",
+      "hints": {
+        "chance": "случай",
+        "side": "сторона спора"
+      }
+    },
+    {
+      "id": 15,
+      "en": "If there was a horse-race, you'd find him flush or you'd find him busted at the end of it; if there was a dog-fight, he'd bet on it; if there was a cat-fight, he'd bet on it; if there was a chicken-fight, he'd bet on it; why, if there was two birds setting on a fence, he would bet you which one would fly first; or if there was a camp-meeting, he would be there reg'lar to bet on Parson Walker, which he judged to be the best exhorter about here, and he was, too, and a good man.",
+      "ru": "Скачки ли — к концу у него либо карманы полны, либо ни гроша; собачья драка — ставит, кошачья — ставит, петушиная — ставит; сядут две птицы на забор — поспорит, какая раньше вспорхнёт; на молитвенном сходе непременно ставил на пастора Уокера: лучшего проповедника, по его мнению, у нас не было, да так оно и есть, и человек хороший.",
+      "hints": {
+        "busted": "без гроша",
+        "exhorter": "проповедник"
+      }
+    },
+    {
+      "id": 16,
+      "en": "If he even see a straddle-bug start to go anywheres, he would bet you how long it would take him to get to— to wherever he was going to, and if you took him up, he would foller that straddle-bug to Mexico but what he would find out where he was bound for and how long he was on the road.",
+      "ru": "Увидит, бывало, как жук пополз по своим делам, и давай спорить, сколько тому ползти туда… ну, куда он собрался; а примешь заклад — пойдёт за жуком хоть до Мексики, но дознается, куда тот держал путь и сколько времени пробыл в дороге.",
+      "hints": {
+        "bound": "направлялся",
+        "road": "дорога"
+      }
+    },
+    {
+      "id": 17,
+      "en": "Lots of the boys here has seen that Smiley and can tell you about him.",
+      "ru": "Многие здешние ребята видали этого Смайли и могут про него рассказать.",
+      "hints": {
+        "boys": "ребята",
+        "seen": "видели"
+      }
+    },
+    {
+      "id": 18,
+      "en": "Why, it never made no difference to him—he'd bet on any thing—the dangest feller.",
+      "ru": "Да ему ж всё равно было, спорил о чём угодно, отчаянная голова.",
+      "hints": {
+        "difference": "разница",
+        "bet": "держать пари"
+      }
+    },
+    {
+      "id": 19,
+      "en": "Parson Walker's wife laid very sick once, for a good while, and it seemed as if they warn't going to save her; but one morning he come in, and Smiley up and asked him how she was, and he said she was considerable better—thank the Lord for his inf'nit' mercy—and coming on so smart that with the blessing of Prov'dence she'd get well yet; and Smiley, before he thought, says, Well, I'll risk two-and-a-half she don't anyway.'\" Thish-yer Smiley had a mare—the boys called her the fifteen-minute nag, but that was only in fun, you know, because, of course, she was faster than that—and he used to win money on that horse, for all she was so slow and always had the asthma, or the distemper, or the consumption, or something of that kind.",
+      "ru": "Жена пастора Уокера раз захворала всерьёз и надолго, уж и не чаяли спасти; а как-то утром заходит пастор, Смайли спрашивает, как она, тот отвечает: «Приметно лучше, хвала Господу за безмерную милость; так быстро поправляется, что, Бог даст, ещё выздоровеет». А Смайли, не подумав: «Ставлю два с полтиной, что всё-таки нет». Была у этого Смайли кобыла, ребята звали её Пятнадцатиминуткой, это так, для смеху, она, конечно, бегала побыстрей; так он на ней выигрывал, хоть она была тихоходная и вечно у неё то астма, то лихорадка, то чахотка, то ещё какая хворь.",
+      "hints": {
+        "mercy": "милость",
+        "mare": "кобыла"
+      }
+    },
+    {
+      "id": 20,
+      "en": "They used to give her two or three hundred yards start, and then pass her under way; but always at the fag-end of the race she'd get excited and desperate-like, and come cavorting and straddling up, and scattering her legs around limber, sometimes in the air, and sometimes out to one side amongst the fences, and kicking up m-o-r-e dust and raising m-o-r-e racket with her coughing and sneezing and blowing her nose—and always fetch up at the stand just about a neck ahead, as near as you could cipher it down.",
+      "ru": "Давали ей двести-триста ярдов форы и всё равно обходили на бегу, да под самый конец скачки на неё находило отчаяние, и она неслась вприпрыжку, разбрасывая гибкие ноги то вверх, то вбок к самым оградам, поднимая т-а-акую пыль и т-а-акой тарарам кашлем, чиханьем и фырканьем, и у трибуны неизменно оказывалась на шею впереди — насколько можно было высчитать.",
+      "hints": {
+        "yards": "ярды",
+        "racket": "грохот"
+      }
+    },
+    {
+      "id": 21,
+      "en": "And he had a little small bull-pup, that to look at him you'd think he warn't worth a cent but to set around and look ornery and lay for a chance to steal something.",
+      "ru": "И был у него щеночек-бульдог: поглядишь — грош цена, разве что сидеть с вредной мордой да выжидать, что бы стащить.",
+      "hints": {
+        "bull-pup": "щенок бульдога",
+        "steal": "стащить"
+      }
+    },
+    {
+      "id": 22,
+      "en": "But as soon as money was up on him he was a different dog; his under-jaw'd begin to stick out like the fo'-castle of a steamboat, and his teeth would uncover and shine like the furnaces.",
+      "ru": "А поставят на него деньги — совсем другой пёс: нижняя челюсть выдастся вперёд, как бак у парохода, а зубы обнажатся и сверкают, как топки.",
+      "hints": {
+        "steamboat": "пароход",
+        "furnaces": "топки"
+      }
+    },
+    {
+      "id": 23,
+      "en": "And a dog might tackle him and bully-rag him, and bite him, and throw him over his shoulder two or three times, and Andrew Jackson—which was the name of the pup—Andrew Jackson would never let on but what he was satisfied, and hadn't expected nothing else—and the bets being doubled and doubled on the other side all the time, till the money was all up; and then all of a sudden he would grab that other dog jest by the j'int of his hind leg and freeze to it—not chaw, you understand, but only just grip and hang on till they throwed up the sponge, if it was a year.",
+      "ru": "Другая собака могла его трепать, терзать, кусать, раза два-три швырнуть через плечо — Эндрю Джексон, так щенка звали, и виду не подаст, будто всё по нём и ничего другого он не ждал; ставки на противника всё удваивались, пока не поставят последние деньги, и тут он как ухватит того пса за сустав задней ноги и примёрзнет — не грызёт, понимаете, а держится мёртвой хваткой, пока те не признают поражение, хоть целый год.",
+      "hints": {
+        "grip": "схватить",
+        "hind": "задний"
+      }
+    },
+    {
+      "id": 24,
+      "en": "Smiley always come out winner on that pup, till he harnessed a dog once that didn't have no hind legs, because they'd been sawed off in a circular saw, and when the thing had gone along far enough, and the money was all up, and he come to make a snatch for his pet holt, he see in a minute how he'd been imposed on, and how the other dog had him in the door, so to speak, and he 'peared surprised, and then he looked sorter discouraged-like, and didn't try no more to win the fight, and so he got shucked out bad.",
+      "ru": "Смайли на нём всегда выигрывал, пока однажды не выставил против него пса без задних ног — их отхватила циркулярная пила; вот бой в разгаре, все деньги на кону, хватает он своей излюбленной хваткой — и вмиг понял, как его обставили и как другой пёс его, можно сказать, припёр к стенке. Удивился, потом совсем пал духом, бороться перестал, тут его здорово и отделали.",
+      "hints": {
+        "sawed": "отпилены",
+        "fight": "схватка"
+      }
+    },
+    {
+      "id": 25,
+      "en": "He gave Smiley a look, as much as to say his heart was broke, and it was his fault, for putting up a dog that hadn't no hind legs for him to take holt of, which was his main dependence in a fight, and then he limped off a piece and laid down and died.",
+      "ru": "Он так взглянул на Смайли, словно хотел сказать, что сердце его разбито и виноват хозяин: выставил пса без задних ног, когда захват за ногу — единственное, на что он полагался в драке. Потом отошёл хромая, лёг и умер.",
+      "hints": {
+        "limped": "пошёл хромая",
+        "fault": "вина"
+      }
+    },
+    {
+      "id": 26,
+      "en": "It was a good pup, was that Andrew Jackson, and would have made a name for hisself if he'd lived, for the stuff was in him and he had genius—I know it, because he hadn't no opportunities to speak of, and it don't stand to reason that a dog could make such a fight as he could under them circumstances if he hadn't no talent.",
+      "ru": "Славный был щенок, этот Эндрю Джексон, остался бы жив — прославился бы: и задатки были, и гений, я-то знаю; случая проявить себя ему почти не выпадало, а немыслимо, чтоб пёс так дрался в таких обстоятельствах и не имел таланта.",
+      "hints": {
+        "opportunities": "возможности",
+        "genius": "гений"
+      }
+    },
+    {
+      "id": 27,
+      "en": "It always makes me feel sorry when I think of that last fight of his'n, and the way it turned out.",
+      "ru": "Мне всегда жалко его, как вспомню ту последнюю драку и чем она кончилась.",
+      "hints": {
+        "sorry": "жалко",
+        "last": "последний"
+      }
+    },
+    {
+      "id": 28,
+      "en": "Well, thish-yer Smiley had rat-tarriers, and chicken cocks, and tom-cats and all of them kind of things, till you couldn't rest, and you couldn't fetch nothing for him to bet on but he'd match you.",
+      "ru": "А у Смайли этого были и крысоловы, и бойцовые петухи, и коты, и всякая такая живность — никакого тебе покоя; на что ни предложи поставить, у него пара найдётся.",
+      "hints": {
+        "tom-cats": "коты",
+        "match": "подобрать соперника"
+      }
+    },
+    {
+      "id": 29,
+      "en": "He ketched a frog one day, and took him home, and said he cal'lated to educate him; and so he never done nothing for three months but set in his back yard and learn that frog to jump.",
+      "ru": "Раз поймал он лягушку, принёс домой и говорит, мол, намерен дать ей образование; и целых три месяца только и делал, что сидел на заднем дворе и учил лягушку прыгать.",
+      "hints": {
+        "educate": "дать образование",
+        "yard": "двор"
+      }
+    },
+    {
+      "id": 30,
+      "en": "And you bet you he did learn him, too.",
+      "ru": "И уж будьте покойны, выучил.",
+      "hints": {
+        "bet": "можете поручиться",
+        "learn": "научить (диалект)"
+      }
+    },
+    {
+      "id": 31,
+      "en": "He'd give him a little punch behind, and the next minute you'd see that frog whirling in the air like a doughnut—see him turn one summerset, or may be a couple, if he got a good start, and come down flat-footed and all right, like a cat.",
+      "ru": "Чуть ткнёт сзади — в следующий миг лягушка вертится в воздухе бубликом, кувырнётся разок, а то и два, если удачно оттолкнулась, и шлёп на лапы, целёхонька, как кошка.",
+      "hints": {
+        "whirling": "вертящаяся",
+        "doughnut": "пончик"
+      }
+    },
+    {
+      "id": 32,
+      "en": "He got him up so in the matter of ketching flies, and kep' him in practice so constant, that he'd nail a fly every time as fur as he could see him.",
+      "ru": "А уж до того он её натаскал мух ловить, да так постоянно упражнял, что ей только муху завидеть — непременно сцапает.",
+      "hints": {
+        "flies": "мухи",
+        "nail": "сцапать"
+      }
+    },
+    {
+      "id": 33,
+      "en": "Smiley said all a frog wanted was education, and he could do 'most anything—and I believe him.",
+      "ru": "Смайли говорил, лягушке только образования не хватает, а так она почти всё сможет, и я ему верю.",
+      "hints": {
+        "education": "образование",
+        "believe": "верю"
+      }
+    },
+    {
+      "id": 34,
+      "en": "Why, I've seen him set Dan'l Webster down here on this floor—Dan'l Webster was the name of the frog—and sing out, \"Flies, Dan'l, flies!\" and quicker'n you could wink he'd spring straight up and snake a fly off'n the counter there, and flop down on the floor ag'in as solid as a gob of mud, and fall to scratching the side of his head with his hind foot as indifferent as if he hadn't no idea he'd been doin' any more'n any frog might do.",
+      "ru": "Сам видел: посадит Дэниела Уэбстера вот сюда, на пол, — Дэниел Уэбстер, это он лягуша так прозвал, — крикнет: «Мухи, Дэниел, мухи!» — глазом моргнуть не успеешь, тот свечкой вверх, сцапает муху вон с прилавка, плюхнется на пол комком грязи и почёсывает задней лапкой голову с таким безразличием, точно всякая лягушка только этим и занимается.",
+      "hints": {
+        "counter": "прилавок",
+        "wink": "моргнуть"
+      }
+    },
+    {
+      "id": 35,
+      "en": "You never see a frog so modest and straightfor'ard as he was, for all he was so gifted.",
+      "ru": "Такого скромного и бесхитростного лягуша отродясь не видали, а ведь какой одарённый!",
+      "hints": {
+        "modest": "скромный",
+        "gifted": "одарённый"
+      }
+    },
+    {
+      "id": 36,
+      "en": "And when it come to fair and square jumping on a dead level, he could get over more ground at one straddle than any animal of his breed you ever see.",
+      "ru": "А если по-честному прыгать на ровном месте, он за один мах покрывал больше земли, чем любая виданная вами тварь его породы.",
+      "hints": {
+        "straddle": "прыжок",
+        "breed": "порода"
+      }
+    },
+    {
+      "id": 37,
+      "en": "Jumping on a dead level was his strong suit, you understand; and when it come to that, Smiley would ante up money on him as long as he had a red.",
+      "ru": "Прыгать по ровному — вот где был его конёк, и в этом деле Смайли ставил на него, пока у самого оставался хоть медяк.",
+      "hints": {
+        "suit": "сильная сторона",
+        "ante": "внести ставку"
+      }
+    },
+    {
+      "id": 38,
+      "en": "Smiley was monstrous proud of his frog, and well he might be, for fellers that had traveled and been everywheres, all said he laid over any frog that ever they see.",
+      "ru": "Смайли страшно гордился своим лягушом, да и было чем: бывалые люди, повидавшие всякие края, в один голос говорили, что подобной лягушки им не попадалось.",
+      "hints": {
+        "proud": "гордый",
+        "traveled": "путешествовали"
+      }
+    },
+    {
+      "id": 39,
+      "en": "Well, Smiley kep' the beast in a little lattice box, and he used to fetch him downtown sometimes and lay for a bet.",
+      "ru": "Держал он зверя в маленькой решётчатой коробке, иной раз прихватит её с собой в городок и высматривает любителя поспорить.",
+      "hints": {
+        "lattice": "решётчатый",
+        "fetch": "принести"
+      }
+    },
+    {
+      "id": 40,
+      "en": "One day a feller—a stranger in the camp, he was—come acrost him with his box, and says: \"What might be that you've got in the box?\"",
+      "ru": "Повстречал его раз с этой коробкой один человек, у нас в посёлке чужой, и спрашивает: «Что это у вас там может быть в коробке?»",
+      "hints": {
+        "stranger": "чужак",
+        "box": "коробка"
+      }
+    },
+    {
+      "id": 41,
+      "en": "And Smiley says, sorter indifferent-like, \"It might be a parrot, or it might be a canary, maybe, but it ain't—it's only just a frog.\"",
+      "ru": "А Смайли так, будто невзначай: «Может быть попугай, может, и канарейка, только там ни то ни другое, всего-навсего лягушка».",
+      "hints": {
+        "parrot": "попугай",
+        "canary": "канарейка"
+      }
+    },
+    {
+      "id": 42,
+      "en": "And the feller took it, and looked at it careful, and turned it round this way and that, and says, \"H'm—so 'tis.",
+      "ru": "Тот взял, внимательно оглядел, повернул так и этак и говорит: «Гм, и вправду.",
+      "hints": {
+        "careful": "внимательно",
+        "turned": "повернул"
+      }
+    },
+    {
+      "id": 43,
+      "en": "Well, what's he good for?\"",
+      "ru": "А на что он годен?»",
+      "hints": {
+        "what's": "на что",
+        "good": "годен"
+      }
+    },
+    {
+      "id": 44,
+      "en": "\"Well,\" Smiley says, easy and careless, \"he's good enough for one thing, I should judge—he can outjump any frog in Calaveras county.\"",
+      "ru": "«Ну, — говорит Смайли как бы между прочим, — на одно дело сгодится, я полагаю: перепрыгнет любую лягушку в округе Калаверас».",
+      "hints": {
+        "outjump": "перепрыгнуть",
+        "county": "округ"
+      }
+    },
+    {
+      "id": 45,
+      "en": "The feller took the box again, and took another long, particular look, and give it back to Smiley, and says, very deliberate, \"Well,\" he says, \"I don't see no p'ints about that frog that's any better'n any other frog.\"",
+      "ru": "Тот опять взял коробку, ещё долго и пристально рассматривал, вернул Смайли и говорит так, с расстановкой: «Что ж, не вижу, чем эта лягушка лучше любой другой».",
+      "hints": {
+        "deliberate": "с расстановкой",
+        "particular": "пристальный"
+      }
+    },
+    {
+      "id": 46,
+      "en": "\"Maybe you don't,\" Smiley says.",
+      "ru": "«Может, и не видите, — говорит Смайли.",
+      "hints": {
+        "maybe": "может быть",
+        "says": "говорит"
+      }
+    },
+    {
+      "id": 47,
+      "en": "\"Maybe you understand frogs and maybe you don't understand 'em; maybe you've had experience, and maybe you ain't only a amature, as it were.",
+      "ru": "— Может, вы в лягушках смыслите, а может, и нет; может, у вас и опыт есть, а может, вы, так сказать, один любитель.",
+      "hints": {
+        "experience": "опыт",
+        "amature": "любитель (диалект)"
+      }
+    },
+    {
+      "id": 48,
+      "en": "Anyways, I've got my opinion and I'll risk forty dollars that he can outjump any frog in Calaveras County.\"",
+      "ru": "Во всяком разе я при своём мнении и ставлю сорок долларов, что он перепрыгнет любую лягушку в округе Калаверас».",
+      "hints": {
+        "risk": "ставлю на кон",
+        "forty": "сорок"
+      }
+    },
+    {
+      "id": 49,
+      "en": "And the feller studied a minute, and then says, kinder sad like, \"Well, I'm only a stranger here, and I ain't got no frog; but if I had a frog, I'd bet you.\"",
+      "ru": "Тот подумал с минуту и вроде бы печально говорит: «Я-то здесь приезжий, своей лягушки нет; а то бы с вами поспорил».",
+      "hints": {
+        "studied": "поразмыслил",
+        "sad": "печальный"
+      }
+    },
+    {
+      "id": 50,
+      "en": "And then Smiley says, \"That's all right—that's all right—if you'll hold my box a minute, I'll go and get you a frog.\"",
+      "ru": "А Смайли: «Ничего, ничего, подержите-ка коробку минутку, и я вам добуду лягушку».",
+      "hints": {
+        "hold": "подержать",
+        "get": "добыть"
+      }
+    },
+    {
+      "id": 51,
+      "en": "And so the feller took the box, and put up his forty dollars along with Smiley's, and set down to wait.",
+      "ru": "Тот взял коробку, положил свои сорок долларов рядом со ставкой Смайли и сел ждать.",
+      "hints": {
+        "along": "вместе",
+        "wait": "ждать"
+      }
+    },
+    {
+      "id": 52,
+      "en": "So he set there a good while thinking and thinking to his-self, and then he got the frog out and prized his mouth open and took a teaspoon and filled him full of quail shot—filled! him pretty near up to his chin—and set him on the floor.",
+      "ru": "Посидел, подумал-подумал, вынул лягуша, разжал ему рот, взял чайную ложку и набил его мелкой перепелиной дробью — набил чуть ли не до подбородка! — и поставил на пол.",
+      "hints": {
+        "teaspoon": "чайная ложка",
+        "shot": "дробь"
+      }
+    },
+    {
+      "id": 53,
+      "en": "Smiley he went to the swamp and slopped around in the mud for a long time, and finally he ketched a frog, and fetched him in, and give him to this feller, and says: \"Now, if you're ready, set him alongside of Dan'l, with his forepaws just even with Dan'l's, and I'll give the word.\"",
+      "ru": "А Смайли пошёл на болото, долго хлюпал по грязи, наконец поймал лягушку, принёс, отдал тому и говорит: «Ну, раз готовы, посадите её рядом с Дэниелом, передние лапки ровно против его лапок, а я скомандую».",
+      "hints": {
+        "swamp": "болото",
+        "forepaws": "передние лапы"
+      }
+    },
+    {
+      "id": 54,
+      "en": "Then he says, \"One—two—three—git!\" and him and the feller touched up the frogs from behind, and the new frog hopped off lively, but Dan'l give a heave, and hysted up his shoulders—so—like a Frenchman, but it warn't no use—he couldn't budge; he was planted as solid as a church, and he couldn't no more stir than if he was anchored out.",
+      "ru": "И говорит: «Раз-два-три — пошёл!» Они с тем человеком подтолкнули лягушек сзади. Новая живо скакнула, а Дэниел поднатужился, дёрнул плечами — вот этак, словно француз, — и всё попусту: ни с места. Врос в землю, будто церковь, и шевельнуться не мог, словно на якоре стоял.",
+      "hints": {
+        "budge": "сдвинуться",
+        "anchored": "на якоре"
+      }
+    },
+    {
+      "id": 55,
+      "en": "Smiley was a good deal surprised, and he was disgusted too, but he didn't have no idea what the matter was, of course.",
+      "ru": "Смайли порядком опешил и раздосадовался, а в чём дело, разумеется, понятия не имел.",
+      "hints": {
+        "surprised": "удивлённый",
+        "disgusted": "раздосадованный"
+      }
+    },
+    {
+      "id": 56,
+      "en": "The feller took the money and started away; and when he was going out at the door, he sorter jerked his thumb over his shoulder—so—at Dan'l, and says again, very deliberate, \"Well,\" he says, \" I don't see no p'ints about that frog that's any better'n any other frog.\"",
+      "ru": "Тот забрал деньги и пошёл; в дверях этак дёрнул большим пальцем через плечо в сторону Дэниела и опять с расстановкой: «Что ж, не вижу, чем эта лягушка лучше любой другой».",
+      "hints": {
+        "thumb": "большой палец",
+        "shoulder": "плечо"
+      }
+    },
+    {
+      "id": 57,
+      "en": "Smiley he stood scratching his head and looking down at Dan'l a long time, and at last says, \"I do wonder what in the nation that frog throwed off for—I wonder if there ain't something the matter with him—he 'pears to look mighty baggy, somehow.\"",
+      "ru": "Смайли долго стоял, чесал голову и глядел на Дэниела, а напоследок говорит: «Вот бы знать, с чего это, чёрт подери, лягуш сдал. Уж не приключилось ли чего? Что-то раздуло его больно».",
+      "hints": {
+        "wonder": "хотеть знать",
+        "baggy": "раздутый"
+      }
+    },
+    {
+      "id": 58,
+      "en": "And he ketched Dan'l up by the nap of the neck, and hefted him, and says, \"Why blame my cats if he don't weigh five pounds!\" and turned him upside down and he belched out a double handful of shot.",
+      "ru": "Подхватил Дэниела за загривок, прикинул на вес и говорит: «Раздери моих кошек, да в нём все пять фунтов!» Перевернул вниз головой, а тот и отрыгнул две полные горсти дроби.",
+      "hints": {
+        "hefted": "взвесил на руке",
+        "handful": "горсть"
+      }
+    },
+    {
+      "id": 59,
+      "en": "And then he see how it was, and he was the maddest man—he set the frog down and took out after that feller, but he never ketched him.",
+      "ru": "Тут он понял в чём дело и разъярился страшно, посадил лягуша и за тем человеком вдогонку — да где там, не поймал.",
+      "hints": {
+        "maddest": "взбешённый",
+        "ketched": "поймал (диалект)"
+      }
+    },
+    {
+      "id": 60,
+      "en": "And— (Here Simon Wheeler heard his name called from the front yard, and got up to see what was wanted.) And turning to me as he moved away, he said: \"Just set where you are, stranger, and rest easy—I ain't going to be gone a second.\"",
+      "ru": "И… (Тут Саймон Уилер услышал, что его окликают с переднего двора, и встал узнать, в чём дело.) Уходя, он обернулся ко мне: «Вы тут посидите, приезжий, отдыхайте, я мигом».",
+      "hints": {
+        "yard": "двор",
+        "stranger": "приезжий"
+      }
+    },
+    {
+      "id": 61,
+      "en": "But, by your leave, I did not think that a continuation of the history of the enterprising vagabond Jim Smiley would be likely to afford me much information concerning the Rev. Leonidas W. Smiley, and so I started away.",
+      "ru": "С вашего позволения, я счёл, что продолжение истории предприимчивого шалопая Джима Смайли едва ли много сообщит мне о преподобном Леонидасе У. Смайли, и направился к выходу.",
+      "hints": {
+        "enterprising": "предприимчивый",
+        "vagabond": "шалопай"
+      }
+    },
+    {
+      "id": 62,
+      "en": "At the door I met the sociable Wheeler returning, and he buttonholed me and recommenced: \"Well, thish-yer Smiley had a yaller, one-eyed cow that didn't have no tail, only jest a short stump like a bannanner, and——\" However, lacking both time and inclination, I did not wait to hear about the afflicted cow, but took my leave.",
+      "ru": "В дверях мне встретился общительный Уилер. Ухватив меня за пуговицу, он начал снова: «Была у этого Смайли жёлтая одноглазая корова, хвоста никакого, только обрубочек, вроде банана, и…» Однако у меня не было ни времени, ни охоты слушать о пострадавшей корове, и я распрощался.",
+      "hints": {
+        "buttonholed": "задержал для разговора",
+        "inclination": "охота"
+      }
+    }
+  ]
+}

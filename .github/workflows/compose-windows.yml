@@ -1,0 +1,23 @@
+name: Build Compose Desktop
+on:
+  push:
+    branches: [feat/compose-edition]
+    paths: ['compose/**', 'content/**', 'assets/**', 'build-compose.ps1', '.github/workflows/compose-windows.yml']
+permissions:
+  contents: read
+jobs:
+  portable:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: ./build-compose.ps1
+        shell: pwsh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Friendglish-v0.3.0-win-x64
+          path: dist/Friendglish-v0.3.0-win-x64.zip
+

@@ -34,3 +34,5 @@ Extract the entire Windows x64 portable archive and launch Friendglish.exe.
 ---
 
 Made by Pleta ♡
+## Compose Edition candidate
+Windows validation pending. Build locally with build-compose.ps1. No public release yet.

@@ -1,0 +1,581 @@
+{
+  "id": "open-window-1914-original-v1",
+  "title": "The Open Window",
+  "author": "Saki",
+  "level": "B1",
+  "year": 1914,
+  "genre": "Иронический рассказ",
+  "description": "Во время визита в сельский дом гость узнаёт, почему хозяйка держит окно открытым.",
+  "source": "https://en.wikisource.org/wiki/Beasts_and_Super-Beasts/The_Open_Window",
+  "rights": "Общественное достояние в США (текст указанного издания).",
+  "wordCount": 1209,
+  "chapterStarts": [
+    0,
+    7,
+    17,
+    26,
+    34,
+    42,
+    52
+  ],
+  "sentences": [
+    {
+      "id": 1,
+      "en": "“My aunt will be down presently, Mr. Nuttel,” said a very self-possessed young lady of fifteen; “in the meantime you must try and put up with me.”",
+      "ru": "Тётя сейчас спустится, мистер Наттел, — сказала на редкость уверенная в себе пятнадцатилетняя барышня. — А пока вам придётся потерпеть моё общество.",
+      "hints": {
+        "presently": "скоро",
+        "self-possessed": "невозмутимая"
+      }
+    },
+    {
+      "id": 2,
+      "en": "Framton Nuttel endeavoured to say the correct something which should duly flatter the niece of the moment without unduly discounting the aunt that was to come.",
+      "ru": "Фрэмтон Наттел пытался подобрать подобающую случаю фразу, которая польстила бы присутствующей племяннице и не слишком умалила достоинства тётушки, ещё только ожидаемой.",
+      "hints": {
+        "endeavoured": "старался",
+        "niece": "племянница"
+      }
+    },
+    {
+      "id": 3,
+      "en": "Privately he doubted more than ever whether these formal visits on a succession of total strangers would do much towards helping the nerve cure which he was supposed to be undergoing.",
+      "ru": "Про себя он всё сильнее сомневался, пойдут ли эти церемонные визиты к совершенно чужим людям на пользу его нервам, которые ему полагалось лечить.",
+      "hints": {
+        "undergoing": "проходить курс",
+        "strangers": "незнакомцы"
+      }
+    },
+    {
+      "id": 4,
+      "en": "“I know how it will be,” his sister had said when he was preparing to migrate to this rural retreat; “you will bury yourself down there and not speak to a living soul, and your nerves will be worse than ever from moping.",
+      "ru": "«Я знаю, чем это кончится, — сказала сестра, когда он собирался уехать в эту сельскую глушь. — Ты там зароешься, ни с одной живой душой не заговоришь, и от хандры нервы расстроятся ещё сильнее.",
+      "hints": {
+        "retreat": "уединённое место",
+        "moping": "хандра"
+      }
+    },
+    {
+      "id": 5,
+      "en": "I shall just give you letters of introduction to all the people I know there.",
+      "ru": "Дам-ка я тебе рекомендательные письма ко всем моим тамошним знакомым.",
+      "hints": {
+        "letters": "письма",
+        "introduction": "представление при знакомстве"
+      }
+    },
+    {
+      "id": 6,
+      "en": "Some of them, as far as I can remember, were quite nice.”",
+      "ru": "Некоторые, насколько я помню, были вполне приятны».",
+      "hints": {
+        "remember": "помнить",
+        "nice": "приятные"
+      }
+    },
+    {
+      "id": 7,
+      "en": "Framton wondered whether Mrs. Sappleton, the lady to whom he was presenting one of the letters of introduction, came into the nice division.",
+      "ru": "Фрэмтон гадал, числится ли среди приятных миссис Сэплтон, которой он и доставил одно из писем.",
+      "hints": {
+        "wondered": "задавался вопросом",
+        "division": "разряд"
+      }
+    },
+    {
+      "id": 8,
+      "en": "“Do you know many of the people round here?” asked the niece, when she judged that they had had sufficient silent communion.",
+      "ru": "— Вы со многими здесь знакомы? — спросила племянница, решив, что они уже достаточно пообщались молча.",
+      "hints": {
+        "judged": "рассудила",
+        "communion": "общение"
+      }
+    },
+    {
+      "id": 9,
+      "en": "“Hardly a soul,” said Framton.",
+      "ru": "— Почти ни с кем, — ответил Фрэмтон.",
+      "hints": {
+        "hardly": "едва ли",
+        "soul": "человек"
+      }
+    },
+    {
+      "id": 10,
+      "en": "“My sister was staying here, at the rectory, you know, some four years ago, and she gave me letters of introduction to some of the people here.”",
+      "ru": "— Сестра гостила здесь, в доме священника, знаете ли, года четыре назад и дала мне письма к кое-кому из здешних жителей.",
+      "hints": {
+        "rectory": "дом священника",
+        "staying": "гостила"
+      }
+    },
+    {
+      "id": 11,
+      "en": "He made the last statement in a tone of distinct regret.",
+      "ru": "Последнее он произнёс с явным сожалением.",
+      "hints": {
+        "distinct": "явный",
+        "regret": "сожаление"
+      }
+    },
+    {
+      "id": 12,
+      "en": "“Then you know practically nothing about my aunt?” pursued the self-possessed young lady.",
+      "ru": "— Стало быть, о моей тётушке вы почти ничего не знаете? — продолжала невозмутимая барышня.",
+      "hints": {
+        "practically": "практически",
+        "pursued": "продолжала расспросы"
+      }
+    },
+    {
+      "id": 13,
+      "en": "“Only her name and address,” admitted the caller.",
+      "ru": "— Только имя и адрес, — признался гость.",
+      "hints": {
+        "caller": "посетитель",
+        "admitted": "признался"
+      }
+    },
+    {
+      "id": 14,
+      "en": "He was wondering whether Mrs. Sappleton was in the married or widowed state.",
+      "ru": "Он пытался угадать, замужем миссис Сэплтон или она вдова.",
+      "hints": {
+        "married": "замужняя",
+        "widowed": "овдовевшая"
+      }
+    },
+    {
+      "id": 15,
+      "en": "An undefinable something about the room seemed to suggest masculine habitation.",
+      "ru": "Что-то трудноуловимое в комнате наводило на мысль, что здесь живёт мужчина.",
+      "hints": {
+        "undefinable": "трудноопределимое",
+        "habitation": "проживание"
+      }
+    },
+    {
+      "id": 16,
+      "en": "“Her great tragedy happened just three years ago,” said the child; “that would be since your sister’s time.”",
+      "ru": "— Страшное несчастье постигло её ровно три года назад, — сказала девочка. — Это уже после отъезда вашей сестры.",
+      "hints": {
+        "tragedy": "трагедия",
+        "since": "после"
+      }
+    },
+    {
+      "id": 17,
+      "en": "“Her tragedy?” asked Framton; somehow in this restful country spot tragedies seemed out of place.",
+      "ru": "— Несчастье? — переспросил Фрэмтон. Здесь, в этом безмятежном сельском уголке, трагедии казались как-то неуместны.",
+      "hints": {
+        "restful": "безмятежный",
+        "spot": "местечко"
+      }
+    },
+    {
+      "id": 18,
+      "en": "“You may wonder why we keep that window wide open on an October afternoon,” said the niece, indicating a large French window that opened on to a lawn.",
+      "ru": "— Вы, наверное, удивляетесь, зачем мы держим окно настежь в октябрьский день, — сказала племянница, указывая на высокое французское окно, выходившее на лужайку.",
+      "hints": {
+        "wide": "настежь",
+        "lawn": "лужайка"
+      }
+    },
+    {
+      "id": 19,
+      "en": "“It is quite warm for the time of the year,” said Framton; “but has that window got anything to do with the tragedy?”",
+      "ru": "— Для этого времени года довольно тепло, — сказал Фрэмтон. — А разве окно как-то связано с несчастьем?",
+      "hints": {
+        "warm": "тепло",
+        "tragedy": "несчастье"
+      }
+    },
+    {
+      "id": 20,
+      "en": "“Out through that window, three years ago to a day, her husband and her two young brothers went off for their day’s shooting.",
+      "ru": "— Ровно три года назад через это окно её муж и два её младших брата отправились на охоту.",
+      "hints": {
+        "husband": "муж",
+        "shooting": "охота"
+      }
+    },
+    {
+      "id": 21,
+      "en": "They never came back.",
+      "ru": "Они так и не вернулись.",
+      "hints": {
+        "never": "так и не",
+        "back": "обратно"
+      }
+    },
+    {
+      "id": 22,
+      "en": "In crossing the moor to their favourite snipe-shooting ground they were all three engulfed in a treacherous piece of bog.",
+      "ru": "По пути через пустошь к излюбленному месту охоты на бекасов все трое угодили в предательскую трясину, и она их поглотила.",
+      "hints": {
+        "moor": "пустошь",
+        "bog": "трясина"
+      }
+    },
+    {
+      "id": 23,
+      "en": "It had been that dreadful wet summer, you know, and places that were safe in other years gave way suddenly without warning.",
+      "ru": "Лето тогда, знаете, выдалось ужасно сырое, и земля в тех местах, где в другие годы можно было ходить без опаски, вдруг уходила из-под ног без всякого предупреждения.",
+      "hints": {
+        "wet": "сырой",
+        "warning": "предупреждение"
+      }
+    },
+    {
+      "id": 24,
+      "en": "Their bodies were never recovered.",
+      "ru": "Тел так и не нашли.",
+      "hints": {
+        "bodies": "тела",
+        "recovered": "найдены"
+      }
+    },
+    {
+      "id": 25,
+      "en": "That was the dreadful part of it.”",
+      "ru": "Вот что было особенно ужасно.",
+      "hints": {
+        "dreadful": "ужасный",
+        "part": "сторона дела"
+      }
+    },
+    {
+      "id": 26,
+      "en": "Here the child’s voice lost its self-possessed note and became falteringly human.",
+      "ru": "Тут уверенность покинула девочку, и голос её дрогнул совсем по-человечески.",
+      "hints": {
+        "voice": "голос",
+        "falteringly": "с дрожью"
+      }
+    },
+    {
+      "id": 27,
+      "en": "“Poor aunt always thinks that they will come back some day, they and the little brown spaniel that was lost with them, and walk in at that window just as they used to do.",
+      "ru": "— Бедная тётя всё ждёт, что однажды они вернутся вместе с маленьким коричневым спаниелем, который тоже пропал, и, как бывало, войдут в это окно.",
+      "hints": {
+        "spaniel": "спаниель",
+        "lost": "пропавший"
+      }
+    },
+    {
+      "id": 28,
+      "en": "That is why the window is kept open every evening till it is quite dusk.",
+      "ru": "Поэтому каждый вечер окно держат открытым до самых сумерек.",
+      "hints": {
+        "evening": "вечер",
+        "dusk": "сумерки"
+      }
+    },
+    {
+      "id": 29,
+      "en": "Poor dear aunt, she has often told me how they went out, her husband with his white waterproof coat over his arm, and Ronnie, her youngest brother, singing ‘Bertie, why do you bound?’ as he always did to tease her, because she said it got on her nerves.",
+      "ru": "Бедная милая тётя! Сколько раз она мне рассказывала, как они уходили: у мужа на руке белый непромокаемый плащ, а Ронни, младший брат, напевал: «Берти, ну что ты скачешь?» — он всегда так дразнил её, потому что она говорила, будто песенка действует ей на нервы.",
+      "hints": {
+        "waterproof": "непромокаемый",
+        "tease": "дразнить"
+      }
+    },
+    {
+      "id": 30,
+      "en": "Do you know, sometimes on still, quiet evenings like this, I almost get a creepy feeling that they will all walk in through that window – ” She broke off with a little shudder.",
+      "ru": "Знаете, в такие вот тихие-тихие вечера меня иногда берёт жуть: кажется, сейчас они все войдут в это окно… — Она умолкла и слегка передёрнула плечами.",
+      "hints": {
+        "creepy": "жуткий",
+        "shudder": "дрожь"
+      }
+    },
+    {
+      "id": 31,
+      "en": "It was a relief to Framton when the aunt bustled into the room with a whirl of apologies for being late in making her appearance.",
+      "ru": "Фрэмтон вздохнул с облегчением, когда тётушка влетела в комнату и засыпала его извинениями за опоздание.",
+      "hints": {
+        "relief": "облегчение",
+        "apologies": "извинения"
+      }
+    },
+    {
+      "id": 32,
+      "en": "“I hope Vera has been amusing you?” she said.",
+      "ru": "— Надеюсь, Вера вас развлекала? — спросила она.",
+      "hints": {
+        "hope": "надеюсь",
+        "amusing": "развлекала"
+      }
+    },
+    {
+      "id": 33,
+      "en": "“She has been very interesting,” said Framton.",
+      "ru": "— С ней было очень интересно, — ответил Фрэмтон.",
+      "hints": {
+        "very": "очень",
+        "interesting": "интересно"
+      }
+    },
+    {
+      "id": 34,
+      "en": "“I hope you don’t mind the open window,” said Mrs. Sappleton briskly; “my husband and brothers will be home directly from shooting, and they always come in this way.",
+      "ru": "— Надеюсь, вам не мешает открытое окно, — бойко сказала миссис Сэплтон. — Муж с братьями сейчас вернутся с охоты, а входят они всегда здесь.",
+      "hints": {
+        "briskly": "бойко",
+        "directly": "вот-вот"
+      }
+    },
+    {
+      "id": 35,
+      "en": "They’ve been out for snipe in the marshes to-day, so they’ll make a fine mess over my poor carpets.",
+      "ru": "Сегодня они пошли за бекасами на болота, так что моим бедным коврам достанется.",
+      "hints": {
+        "marshes": "болота",
+        "carpets": "ковры"
+      }
+    },
+    {
+      "id": 36,
+      "en": "So like you men-folk, isn’t it?”",
+      "ru": "Все вы, мужчины, такие, правда?",
+      "hints": {
+        "men-folk": "мужчины",
+        "like": "свойственно"
+      }
+    },
+    {
+      "id": 37,
+      "en": "She rattled on cheerfully about the shooting and the scarcity of birds, and the prospects for duck in the winter.",
+      "ru": "Она весело тараторила об охоте, о том, как мало птицы нынче, и о видах на зимнюю утиную охоту.",
+      "hints": {
+        "scarcity": "нехватка",
+        "prospects": "перспективы"
+      }
+    },
+    {
+      "id": 38,
+      "en": "To Framton it was all purely horrible.",
+      "ru": "Фрэмтону всё это казалось сплошным кошмаром.",
+      "hints": {
+        "purely": "совершенно",
+        "horrible": "ужасно"
+      }
+    },
+    {
+      "id": 39,
+      "en": "He made a desperate but only partially successful effort to turn the talk on to a less ghastly topic; he was conscious that his hostess was giving him only a fragment of her attention, and her eyes were constantly straying past him to the open window and the lawn beyond.",
+      "ru": "Он отчаянно пытался перевести разговор на менее жуткую тему, но преуспел лишь отчасти: он видел, что хозяйка слушает его вполуха, а взгляд её всё блуждает мимо него, к открытому окну и лужайке за ним.",
+      "hints": {
+        "hostess": "хозяйка",
+        "straying": "блуждающий"
+      }
+    },
+    {
+      "id": 40,
+      "en": "It was certainly an unfortunate coincidence that he should have paid his visit on this tragic anniversary.",
+      "ru": "Каким же досадным совпадением было явиться с визитом именно в эту печальную годовщину.",
+      "hints": {
+        "coincidence": "совпадение",
+        "anniversary": "годовщина"
+      }
+    },
+    {
+      "id": 41,
+      "en": "“The doctors agree in ordering me complete rest, an absence of mental excitement, and avoidance of anything in the nature of violent physical exercise,” announced Framton, who laboured under the tolerably widespread delusion that total strangers and chance acquaintances are hungry for the least detail of one’s ailments and infirmities, their cause and cure.",
+      "ru": "— Все врачи предписывают мне полный покой, никаких душевных волнений и решительно никаких физических нагрузок, — заявил Фрэмтон, разделявший весьма распространённое заблуждение, что совершенно посторонние люди и случайные знакомые жадно ловят мельчайшие подробности чужих недугов и немощей, их причин и способов лечения.",
+      "hints": {
+        "delusion": "заблуждение",
+        "ailments": "недуги"
+      }
+    },
+    {
+      "id": 42,
+      "en": "“On the matter of diet they are not so much in agreement,” he continued.",
+      "ru": "— Относительно диеты они расходятся во мнениях, — продолжал он.",
+      "hints": {
+        "diet": "режим питания",
+        "agreement": "согласие"
+      }
+    },
+    {
+      "id": 43,
+      "en": "“No?” said Mrs. Sappleton, in a voice which only replaced a yawn at the last moment.",
+      "ru": "— Да? — спросила миссис Сэплтон, лишь в последний миг заменив этим возгласом зевок.",
+      "hints": {
+        "yawn": "зевок",
+        "replaced": "заменил"
+      }
+    },
+    {
+      "id": 44,
+      "en": "Then she suddenly brightened into alert attention – but not to what Framton was saying.",
+      "ru": "Вдруг она оживилась и вся обратилась во внимание — только вовсе не к словам Фрэмтона.",
+      "hints": {
+        "brightened": "оживилась",
+        "alert": "настороженный"
+      }
+    },
+    {
+      "id": 45,
+      "en": "“Here they are at last!” she cried.",
+      "ru": "— А вот наконец и они! — воскликнула она.",
+      "hints": {
+        "last": "наконец",
+        "cried": "воскликнула"
+      }
+    },
+    {
+      "id": 46,
+      "en": "“Just in time for tea, and don’t they look as if they were muddy up to the eyes!”",
+      "ru": "— Как раз к чаю! И, кажется, все по уши в грязи!",
+      "hints": {
+        "muddy": "в грязи",
+        "tea": "чай"
+      }
+    },
+    {
+      "id": 47,
+      "en": "Framton shivered slightly and turned towards the niece with a look intended to convey sympathetic comprehension.",
+      "ru": "Фрэмтон слегка вздрогнул и взглянул на племянницу, стараясь выразить взглядом сочувствие и понимание.",
+      "hints": {
+        "shivered": "вздрогнул",
+        "comprehension": "понимание"
+      }
+    },
+    {
+      "id": 48,
+      "en": "The child was staring out through the open window with dazed horror in her eyes.",
+      "ru": "Девочка смотрела в раскрытое окно, и в глазах её застыл ошеломлённый ужас.",
+      "hints": {
+        "dazed": "ошеломлённый",
+        "horror": "ужас"
+      }
+    },
+    {
+      "id": 49,
+      "en": "In a chill shock of nameless fear Framton swung round in his seat and looked in the same direction.",
+      "ru": "Внезапный холод безымянного страха заставил Фрэмтона обернуться в кресле и посмотреть туда же.",
+      "hints": {
+        "fear": "страх",
+        "direction": "направление"
+      }
+    },
+    {
+      "id": 50,
+      "en": "In the deepening twilight three figures were walking across the lawn towards the window; they all carried guns under their arms, and one of them was additionally burdened with a white coat hung over his shoulders.",
+      "ru": "В сгущавшихся сумерках к окну через лужайку шли три фигуры; все трое несли под мышкой по ружью, а на плечах у одного вдобавок висел белый плащ.",
+      "hints": {
+        "twilight": "сумерки",
+        "shoulders": "плечи"
+      }
+    },
+    {
+      "id": 51,
+      "en": "A tired brown spaniel kept close at their heels.",
+      "ru": "За ними по пятам плёлся усталый коричневый спаниель.",
+      "hints": {
+        "tired": "усталый",
+        "heels": "пятки"
+      }
+    },
+    {
+      "id": 52,
+      "en": "Noiselessly they neared the house, and then a hoarse young voice chanted out of the dusk: “I said, Bertie, why do you bound?”",
+      "ru": "Они бесшумно приближались к дому, а потом из сумрака донёсся хрипловатый молодой голос, нараспев выводивший: «Да говорю же, Берти, ну что ты скачешь?»",
+      "hints": {
+        "noiselessly": "бесшумно",
+        "hoarse": "хрипловатый"
+      }
+    },
+    {
+      "id": 53,
+      "en": "Framton grabbed wildly at his stick and hat; the hall-door, the gravel-drive, and the front gate were dimly-noted stages in his headlong retreat.",
+      "ru": "Фрэмтон судорожно схватил трость и шляпу; входная дверь, гравийная дорожка, калитка — всё это лишь смутно мелькнуло в его стремительном бегстве.",
+      "hints": {
+        "stick": "трость",
+        "retreat": "бегство"
+      }
+    },
+    {
+      "id": 54,
+      "en": "A cyclist coming along the road had to run into the hedge to avoid an imminent collision.",
+      "ru": "Чтобы избежать неминуемого столкновения, ехавшему по дороге велосипедисту пришлось врезаться в живую изгородь.",
+      "hints": {
+        "hedge": "живая изгородь",
+        "collision": "столкновение"
+      }
+    },
+    {
+      "id": 55,
+      "en": "“Here we are, my dear,” said the bearer of the white mackintosh, coming in through the window; “fairly muddy, but most of it’s dry.",
+      "ru": "— А вот и мы, дорогая, — сказал обладатель белого макинтоша, входя через окно. — Изрядно испачкались, но грязь почти вся высохла.",
+      "hints": {
+        "bearer": "обладатель",
+        "dry": "сухая"
+      }
+    },
+    {
+      "id": 56,
+      "en": "Who was that who bolted out as we came up?”",
+      "ru": "А кто это так припустил, когда мы подходили?",
+      "hints": {
+        "bolted": "бросился бежать",
+        "who": "кто"
+      }
+    },
+    {
+      "id": 57,
+      "en": "“A most extraordinary man, a Mr. Nuttel,” said Mrs. Sappleton; “could only talk about his illnesses, and dashed off without a word of good-bye or apology when you arrived.",
+      "ru": "— В высшей степени странный человек, некий мистер Наттел, — ответила миссис Сэплтон. — Говорил только о своих болезнях, а как вы появились, вылетел прочь, не простившись и не извинившись.",
+      "hints": {
+        "extraordinary": "необыкновенный",
+        "illnesses": "болезни"
+      }
+    },
+    {
+      "id": 58,
+      "en": "One would think he had seen a ghost.”",
+      "ru": "Можно подумать, он увидел привидение.",
+      "hints": {
+        "seen": "увидел",
+        "ghost": "привидение"
+      }
+    },
+    {
+      "id": 59,
+      "en": "“I expect it was the spaniel,” said the niece calmly; “he told me he had a horror of dogs.",
+      "ru": "— Думаю, дело в спаниеле, — спокойно заметила племянница. — Он говорил мне, что до смерти боится собак.",
+      "hints": {
+        "calmly": "спокойно",
+        "horror": "сильный страх"
+      }
+    },
+    {
+      "id": 60,
+      "en": "He was once hunted into a cemetery somewhere on the banks of the Ganges by a pack of pariah dogs, and had to spend the night in a newly dug grave with the creatures snarling and grinning and foaming just above him.",
+      "ru": "На берегах Ганга стая бродячих собак однажды загнала его на кладбище, и ему пришлось провести ночь в свежевырытой могиле, а прямо над ним эти твари рычали, скалили зубы и исходили пеной.",
+      "hints": {
+        "cemetery": "кладбище",
+        "snarling": "рычащие"
+      }
+    },
+    {
+      "id": 61,
+      "en": "Enough to make anyone lose their nerve.”",
+      "ru": "Тут у любого нервы сдадут.",
+      "hints": {
+        "enough": "достаточно",
+        "nerve": "самообладание"
+      }
+    },
+    {
+      "id": 62,
+      "en": "Romance at short notice was her speciality.",
+      "ru": "Сочинять истории с ходу было её специальностью.",
+      "hints": {
+        "romance": "вымысел",
+        "speciality": "особый талант"
+      }
+    }
+  ]
+}
