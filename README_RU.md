@@ -6,7 +6,11 @@
 
 # Friendglish
 
-**Your little English friend.** Офлайн-приложение для Windows от **Pleta**, изначально созданное для небольшой компании друзей.
+[![Скачать Windows](https://img.shields.io/badge/Скачать-Windows-0078D4?style=for-the-badge&logo=windows)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-win-x64.zip)
+[![Скачать Android](https://img.shields.io/badge/Скачать-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-android.apk)
+
+
+**Your little English friend.** Офлайн-приложение для Windows и Android от **Pleta**, изначально созданное для небольшой компании друзей.
 
 <!-- Banner slot: ![Friendglish](docs/media/banner.png) -->
 
@@ -29,7 +33,7 @@
 
 ## Запуск на Windows x64
 
-1. Скачай **Friendglish-v0.2.2-win-x64.zip** из [Releases](https://github.com/1pleta/Friendglish/releases).
+1. Скачай **Friendglish-win-x64.zip** из [Releases](https://github.com/1pleta/Friendglish/releases).
 2. Распакуй **весь архив** в постоянную папку. Среда выполнения уже внутри.
 3. Запусти **Friendglish.exe** и открой **Learn**. Кнопка **Показать перевод** сохраняет урок и раскрывает эталон под твоим ответом и рисунком.
 
