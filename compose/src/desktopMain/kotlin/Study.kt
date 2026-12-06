@@ -9,6 +9,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.toComposeImageBitmap
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.window.DialogProperties
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.text.TextLayoutResult
@@ -23,6 +25,7 @@ import java.time.LocalDate
 
 @Composable fun Learn(s:Session){
     val book=s.book
+    LaunchedEffect(book.id) { if (s.p.book != book.id) s.update(s.p.copy(book = book.id)) }
     val line=book.sentences.getOrNull(s.position)
     if(line==null){Heading("Книга прочитана");Btn("В библиотеку"){s.page="Notebook"};return}
     val key=book.id+"/"+line.id
@@ -94,17 +97,54 @@ import java.time.LocalDate
 }
 private fun Int?.orZero()=this ?: 0
 private val inks=listOf(Color.Black,Color(0xFF935CB7),Color.Red,Color.Blue,Color(0xFF337A49))
+// The standard desktop dialog is 580 dp wide, with 16 dp padding on either side.
+private const val inkWidth = 548f
+private const val inkHeight = 210f
+private const val inkRatio = inkWidth / inkHeight
+
+private fun DrawScope.paintStrokes(strokes: List<Stroke>) {
+    val scale = size.width / inkWidth
+    fun point(mark: Mark) = Offset(mark.x * size.width, mark.y * size.height)
+    for (stroke in strokes) {
+        val color = inks.getOrElse(stroke.color) { Color.Black }
+        val width = stroke.width * scale
+        val first = stroke.points.firstOrNull() ?: continue
+        drawCircle(color, width / 2, point(first))
+        for (index in 1 until stroke.points.size) {
+            drawLine(color, point(stroke.points[index - 1]), point(stroke.points[index]), width, StrokeCap.Round)
+        }
+    }
+}
+
+@Composable internal fun WordPicture(word: Word, modifier: Modifier) {
+    Canvas(modifier.aspectRatio(inkRatio).background(Color.White)) { paintStrokes(word.strokes) }
+}
+
+@Composable private fun PictureViewer(word: Word, close: () -> Unit) {
+    Dialog(onDismissRequest = close, properties = DialogProperties(usePlatformDefaultWidth = false)) {
+        Surface(modifier = Modifier.padding(16.dp).widthIn(max = 960.dp), shape = panelShape) {
+            Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Heading(word.en)
+                WordPicture(word, Modifier.fillMaxWidth().semantics { contentDescription = "Увеличенный рисунок слова ${word.en}" })
+                TextButton(onClick = close) { Text("Закрыть") }
+            }
+        }
+    }
+}
+
 @Composable fun Drawing(w:Word,close:()->Unit,save:(Word)->Unit){
     var strokes by remember(w){mutableStateOf(w.strokes)}
     var color by remember {mutableStateOf(0)}
     var width by remember {mutableStateOf(4f)}
     var erase by remember {mutableStateOf(false)}
-    val undo=remember {mutableStateListOf<List<Stroke>>()}
-    Dialog(onDismissRequest=close){Surface {Column(Modifier.padding(16.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
+    val undo=remember(w) {mutableStateListOf<List<Stroke>>()}
+    var confirmClear by remember(w) { mutableStateOf(false) }
+    Dialog(onDismissRequest=close){Surface {Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
         Heading(w.en);Text(w.ru)
         Row {inks.forEachIndexed {i,c->Box(Modifier.padding(3.dp).size(if(i==color && !erase) 30.dp else 24.dp).background(c).clickable {color=i;erase=false})}}
         Row {listOf(2f,5f,9f).forEach {TextButton(onClick={width=it;erase=false}){Text(it.toInt().toString())}};TextButton(onClick={erase=!erase}){Text(if(erase)"✓ Ластик" else "Ластик")}}
-        Canvas(Modifier.fillMaxWidth().height(210.dp).background(Color.White).border(1.dp,Color.LightGray).pointerInput(color,width,erase){
+        Canvas(Modifier.widthIn(max = inkWidth.dp).fillMaxWidth().aspectRatio(inkRatio).background(Color.White).border(1.dp,Color.LightGray).pointerInput(color,width,erase){
             awaitEachGesture {
                 val down=awaitFirstDown();undo.add(strokes)
                 fun mark(p:Offset)=Mark((p.x/size.width).coerceIn(0f,1f),(p.y/size.height).coerceIn(0f,1f))
@@ -119,13 +159,27 @@ private val inks=listOf(Color.Black,Color(0xFF935CB7),Color.Red,Color.Blue,Color
                     change.consume()
                 }while(change.pressed)
             }
-        }){strokes.forEach {stroke->
-            val c=inks.getOrElse(stroke.color){Color.Black}
-            fun px(p:Mark)=Offset(p.x*size.width,p.y*size.height)
-            stroke.points.firstOrNull()?.let {drawCircle(c,stroke.width/2,px(it))}
-            stroke.points.zipWithNext().forEach {(a,b)->drawLine(c,px(a),px(b),stroke.width,StrokeCap.Round)}
-        }}
-        Row {TextButton(enabled=undo.isNotEmpty(),onClick={strokes=undo.removeAt(undo.lastIndex)}){Text("Отмена штриха")};TextButton(onClick={undo.add(strokes);strokes=emptyList()}){Text("Очистить")}}
+        }) { paintStrokes(strokes) }
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+            TextButton(enabled = undo.isNotEmpty(), onClick = { strokes = undo.removeAt(undo.lastIndex) }) {
+                Text("Отменить штрих")
+            }
+            OutlinedButton(enabled = strokes.isNotEmpty(), onClick = { confirmClear = true },
+                colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colors.error)) {
+                Text("Стереть всё")
+            }
+        }
+        if (confirmClear) AlertDialog(
+            onDismissRequest = { confirmClear = false },
+            title = { Text("Стереть весь рисунок?") },
+            text = { Text("Будут удалены все штрихи рисунка «${w.en}».") },
+            dismissButton = { TextButton(onClick = { confirmClear = false }) { Text("Оставить рисунок") } },
+            confirmButton = { TextButton(onClick = {
+                undo.add(strokes)
+                strokes = emptyList()
+                confirmClear = false
+            }) { Text("Стереть всё", color = MaterialTheme.colors.error) } }
+        )
         Row {Btn("Сохранить"){save(w.copy(strokes=strokes))};TextButton(onClick=close){Text("Закрыть")}}
     }}}
 }
@@ -133,6 +187,7 @@ private val inks=listOf(Color.Black,Color(0xFF935CB7),Color.Red,Color.Blue,Color
 @Composable fun Words(s:Session){
     var query by remember {mutableStateOf("")};var filter by remember {mutableStateOf("Все")}
     var editing by remember {mutableStateOf<Word?>(null)};var drawing by remember {mutableStateOf<Word?>(null)}
+    var viewing by remember { mutableStateOf<Word?>(null) }
     var deleting by remember {mutableStateOf<Word?>(null)};var cards by remember {mutableStateOf(false)}
     var byDate by remember {mutableStateOf(false)}
     Heading(s.label("Мои слова"))
@@ -142,19 +197,24 @@ private val inks=listOf(Color.Black,Color(0xFF935CB7),Color.Red,Color.Blue,Color
     val sorted=if(byDate)s.p.words.values.sortedByDescending {it.added} else s.p.words.values.sortedBy {it.en}
     if(sorted.isEmpty())Text("Добавьте первое слово из лупы или вручную.")
     sorted.filter {(filter=="Все"||it.status==filter)&&(it.en.contains(query,true)||it.ru.contains(query,true))}.forEach {w->Tile {
-        Heading(w.en);Text(w.ru.ifBlank {"Введите свой перевод"});if(w.strokes.isNotEmpty()) Canvas(Modifier.size(110.dp,65.dp).background(Color.White,panelShape)){w.strokes.forEach {stroke->val c=inks.getOrElse(stroke.color){Color.Black};val points=stroke.points.map {Offset(it.x*size.width,it.y*size.height)};points.firstOrNull()?.let {drawCircle(c,1.4f,it)};points.zipWithNext().forEach {(a,b)->drawLine(c,a,b,2f,StrokeCap.Round)}}};if(w.example.isNotBlank())Text(w.example,fontFamily=androidx.compose.ui.text.font.FontFamily.Serif,fontSize=17.sp);Text(listOf(w.source,w.status).filter {it.isNotBlank()}.joinToString("   ·   "),color=accent,fontSize=13.sp)
+        Heading(w.en);Text(w.ru.ifBlank {"Введите свой перевод"})
+        if (w.strokes.isNotEmpty()) WordPicture(w,
+            Modifier.widthIn(max = 480.dp).fillMaxWidth().clickable(onClickLabel = "Увеличить рисунок") { viewing = w }
+                .semantics { contentDescription = "Рисунок слова ${w.en}" })
+        if(w.example.isNotBlank())Text(w.example,fontFamily=androidx.compose.ui.text.font.FontFamily.Serif,fontSize=17.sp);Text(listOf(w.source,w.status).filter {it.isNotBlank()}.joinToString("   ·   "),color=accent,fontSize=13.sp)
         Row {TextButton(onClick={s.speak(w.en)}){Text("Звук")};TextButton(onClick={drawing=w}){Text("Рисунок")};TextButton(onClick={editing=w}){Text("Изменить")};TextButton(onClick={deleting=w}){Text("Удалить")}}
     }}
     editing?.let {w->var en by remember(w){mutableStateOf(w.en)};var ru by remember(w){mutableStateOf(w.ru)}
         AlertDialog(onDismissRequest={editing=null},title={Text("Слово")},text={Column{OutlinedTextField(en,{en=it},enabled=w.en.isBlank(),label={Text("English")});OutlinedTextField(ru,{ru=it},label={Text("Перевод")})}},confirmButton={TextButton(enabled=en.isNotBlank()&&ru.isNotBlank(),onClick={val existing=s.p.words[en.trim().lowercase()] ?: w;s.word(existing.copy(en=en.trim(),ru=ru.trim()));editing=null}){Text("Сохранить")}},dismissButton={TextButton(onClick={editing=null}){Text("Отмена")}})
     }
     drawing?.let {Drawing(it,{drawing=null}){w->s.word(w);drawing=null}}
+    viewing?.let { PictureViewer(it) { viewing = null } }
     deleting?.let {AlertDialog(onDismissRequest={deleting=null},text={Text("Удалить слово «"+it.en+"» вместе с рисунком?")},confirmButton={Btn("Удалить"){s.update(s.p.copy(words=s.p.words-it.en.lowercase()));deleting=null}},dismissButton={TextButton(onClick={deleting=null}){Text("Отмена")}})}
     if(cards){
         val w=s.p.words.values.filter {it.due<=today()}.minByOrNull {it.due}
         var flipped by remember(w){mutableStateOf(false)}
         AlertDialog(onDismissRequest={cards=false},title={Text(w?.en ?: "На сегодня всё")},text={Column{
-            if(w!=null){TextButton(onClick={s.speak(w.en)}){Text(s.label("Прослушать"))};if(flipped){Text(w.ru);Text(w.example);if(w.strokes.isNotEmpty())TextButton(onClick={drawing=w;cards=false}){Text("Показать рисунок")};listOf("Забыл","Трудно","Помню","Легко").forEachIndexed {i,t->TextButton(onClick={s.word(w.review(today(),i))}){Text(t)}}}else Btn("Открыть ответ"){flipped=true}}
+            if(w!=null){TextButton(onClick={s.speak(w.en)}){Text(s.label("Прослушать"))};if(flipped){Text(w.ru);Text(w.example);if(w.strokes.isNotEmpty())TextButton(onClick={viewing=w;cards=false}){Text("Показать рисунок")};listOf("Забыл","Трудно","Помню","Легко").forEachIndexed {i,t->TextButton(onClick={s.word(w.review(today(),i))}){Text(t)}}}else Btn("Открыть ответ"){flipped=true}}
         }},confirmButton={TextButton(onClick={cards=false}){Text("Закрыть")}})
     }
 }

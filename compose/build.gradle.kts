@@ -32,6 +32,6 @@ compose.desktop.application {
 tasks.matching { it.name == "createDistributable" }.configureEach {
     doLast {
         layout.buildDirectory.file("compose/binaries/main/app/Friendglish/version.txt")
-            .get().asFile.writeText("0.3.0.9")
+            .get().asFile.writeText("0.3.0.12")
     }
 }

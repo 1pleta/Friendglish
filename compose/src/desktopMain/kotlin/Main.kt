@@ -23,7 +23,7 @@ class Session(val disk:Disk, initial:Profile) {
     var quit:()->Unit={}
     var p by mutableStateOf(initial); private set
     var remainingSeconds by mutableIntStateOf(initial.reminderMinutes*60)
-    var page by mutableStateOf("Home")
+    var page by mutableStateOf(if (books.any { it.id == initial.book }) "Learn" else "Notebook")
     var notice by mutableStateOf("")
     var voices by mutableStateOf(emptyList<String>())
     val book get()=books.find { it.id==p.book } ?: originalBook
@@ -66,21 +66,13 @@ fun main() {
         }
         LaunchedEffect(s,s?.p?.reminderMinutes) {
             if(s==null)return@LaunchedEffect
-            val period=s.p.reminderMinutes.coerceIn(1,120)*60000L
-            fun now()=System.nanoTime()/1_000_000L
-            var deadline=now()+period
-            while(true){
-                val time=now()
-                if(time>=deadline){
-                    deadline=time+period
-                    if(hasTray)tray.sendNotification(Notification("Friendglish",s.label("Следующее задание")))
-                }
-                s.remainingSeconds=((deadline-time+999)/1000).toInt()
-                delay(1000)
+            runReminders(reminderPeriod(s.p.reminderMinutes), { s.remainingSeconds=it }) {
+                val message=s.label("Следующее задание")
+                withContext(Dispatchers.IO) { WindowsReminders.deliver(message) }
             }
         }
         DisposableEffect(Unit){onDispose {Speech.stop();disk.getOrNull()?.close()}}
-        Window(onCloseRequest={if(hasTray && s!=null){visible=false;Speech.stop()} else exitApplication()},visible=visible,title="Friendglish v0.3.0.9",state=rememberWindowState(width=1060.dp,height=710.dp)) {
+        Window(onCloseRequest={if(hasTray && s!=null){visible=false;Speech.stop()} else exitApplication()},visible=visible,title="Friendglish v0.3.0.12",state=rememberWindowState(width=1060.dp,height=710.dp)) {
             if(s==null) {
                 val storage=disk.getOrNull()
                 val legacy=session.exceptionOrNull() is ImportUnavailable
@@ -137,7 +129,7 @@ fun main() {
                         }
                         if(s.p.theme=="Garage") TooltipArea(tooltip={Surface(shape=panelShape,elevation=3.dp){Text(page,Modifier.padding(8.dp))}}){navLabel()} else navLabel()
                     }
-                    Spacer(Modifier.weight(1f)); Text("v0.3.0.9  ·  Офлайн",fontSize=12.sp)
+                    Spacer(Modifier.weight(1f)); Text("v0.3.0.12  ·  Офлайн",fontSize=12.sp)
                 }
                 Column(Modifier.weight(1f).fillMaxHeight().padding(18.dp)) {
                     Crossfade(targetState=s.page,animationSpec=tween(if(s.p.motion) 220 else 0)) {page->
@@ -169,7 +161,7 @@ fun main() {
     Tile {    Text("Голос: "+s.p.voice.ifBlank {s.voices.firstOrNull() ?: "Добавьте английский голос в параметрах речи Windows"})
         s.voices.forEach { TextButton(onClick={s.update(s.p.copy(voice=it))}){Text(it)} }
         Text("Скорость речи: "+s.p.speed); Slider(s.p.speed.toFloat(),{s.update(s.p.copy(speed=it.toInt()))},valueRange=-5f..5f,steps=9)
-        Text("Friendglish 0.3.0.9 · Pleta · MIT");Text("github.com/1pleta/Friendglish")
+        Text("Friendglish 0.3.0.12 · Pleta · MIT");Text("github.com/1pleta/Friendglish")
     }
 }
 
