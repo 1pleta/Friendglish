@@ -63,10 +63,14 @@ internal class Progress(private val prefs: android.content.SharedPreferences) {
 class ReaderActivity : ComponentActivity() {
     private var speech: TextToSpeech? = null
     private var ready by mutableStateOf(false)
+    private var openReading by mutableIntStateOf(0)
     override fun onCreate(state:Bundle?) {
         super.onCreate(state)
         enableEdgeToEdge()
         val progress=Progress(this)
+        openReading = state?.getInt("pendingReminder") ?: 0
+        if (intent.action == StudyReminders.OPEN) { openReading++; intent.action = null }
+        StudyReminders.schedule(this, progress)
         val updates = androidx.lifecycle.ViewModelProvider(this)[AndroidUpdates::class.java]
         updates.checkAtStartup()
         speech=TextToSpeech(applicationContext) { status ->
@@ -84,13 +88,22 @@ class ReaderActivity : ComponentActivity() {
             LaunchedEffect(Unit) { result=withContext(Dispatchers.IO) { runCatching { Collection(applicationContext) } } }
             val library=result?.getOrNull()
             if(library==null) Loading(result?.exceptionOrNull()!=null)
-            else ReaderApp(library,progress,updates,::speak) { speech?.stop() }
+            else ReaderApp(library,progress,updates,openReading,{ openReading = 0 },::speak) { speech?.stop() }
         }
     }
     private fun speak(text:String) {
         if(!ready || speech?.speak(text,TextToSpeech.QUEUE_FLUSH,null,"reading")!=TextToSpeech.SUCCESS)
             Toast.makeText(this,"Выберите в настройках синтеза речи Android установленный английский голос для офлайн-чтения.",Toast.LENGTH_LONG).show()
     }
-    override fun onStop() { speech?.stop(); super.onStop() }
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putInt("pendingReminder", openReading)
+    }
+    override fun onNewIntent(intent: android.content.Intent) {
+        super.onNewIntent(intent)
+        if (intent.action == StudyReminders.OPEN) openReading++
+    }
+    override fun onStart() { super.onStart(); StudyReminders.readingAppVisible = true }
+    override fun onStop() { StudyReminders.readingAppVisible = false; speech?.stop(); super.onStop() }
     override fun onDestroy() { speech?.shutdown(); speech=null;super.onDestroy() }
 }

@@ -33,7 +33,7 @@ private val cozy = lightColorScheme(primary=Color(0xff73502c), background=Color(
 private val garage = darkColorScheme(primary=Color(0xffffac61),background=Color(0xff141619),surface=Color(0xff222428),surfaceVariant=Color(0xff35302b))
 private val terminal = darkColorScheme(primary=Color(0xff86dda3),background=Color(0xff0c120e),surface=Color(0xff152119),surfaceVariant=Color(0xff203527))
 
-@Composable internal fun ReaderApp(library:Collection, progress:Progress, updates: AndroidUpdates, speak:(String)->Unit, stop:()->Unit) {
+@Composable internal fun ReaderApp(library:Collection, progress:Progress, updates: AndroidUpdates, openReading: Int, consumeOpen: ()->Unit, speak:(String)->Unit, stop:()->Unit) {
     val theme=progress.text("theme","Cozy")
     val palette=when(theme) {"Garage"->garage;"Terminal"->terminal;else->cozy}
     var settings by rememberSaveable { mutableStateOf(false) }
@@ -41,19 +41,27 @@ private val terminal = darkColorScheme(primary=Color(0xff86dda3),background=Colo
     val book=remember(library,selectedId) { progress.lastBook(library.books) }
     var page by rememberSaveable { mutableStateOf(if (book != null) "reader" else "library") }
     fun libraryPage(){stop();page="library"}
+    LaunchedEffect(openReading) {
+        if (openReading != 0) { settings=false; page=if (book != null) "reader" else "library"; consumeOpen() }
+    }
+    BackHandler(settings) { settings = false }
     BackHandler(!settings && page!="library"){libraryPage()}
     MaterialTheme(colorScheme=palette) {
         Surface(Modifier.fillMaxSize(),color=palette.background) {
             Column(Modifier.fillMaxSize().safeDrawingPadding().imePadding()) {
                 Row(Modifier.fillMaxWidth().padding(horizontal=12.dp),verticalAlignment=Alignment.CenterVertically) {
-                    if(page!="library") TextButton(onClick={libraryPage()}) {Text("‹ Книги")}
-                    Text(if(theme=="Terminal") "Friendglish_" else "Friendglish",Modifier.weight(1f),
+                    if(settings) TextButton(onClick={settings=false}) { Text("‹ Назад") }
+                    else if(page!="library") TextButton(onClick={libraryPage()}) {Text("‹ Книги")}
+                    Text(if(settings) "Настройки" else if(theme=="Terminal") "Friendglish_" else "Friendglish",Modifier.weight(1f),
                         fontFamily=if(theme=="Terminal") FontFamily.Monospace else FontFamily.Serif,
                         fontSize=22.sp,fontWeight=FontWeight.Bold)
-                    TextButton(onClick={settings=true}){Text(theme)}
+                    if (!settings) IconButton(onClick={stop();settings=true}) {
+                        Icon(androidx.compose.ui.res.painterResource(R.drawable.settings_gear), "Настройки")
+                    }
                 }
                 HorizontalDivider()
                 when {
+                    settings -> SettingsScreen(progress,updates)
                     page=="words" -> Vocabulary(progress,speak)
                     page=="reader" && book!=null -> key(book.id,progress.position(book)) {
                         Lesson(book,library,progress,speak,stop,::libraryPage)
@@ -64,12 +72,6 @@ private val terminal = darkColorScheme(primary=Color(0xff86dda3),background=Colo
                 }
             }
         }
-        if(settings) AlertDialog(onDismissRequest={settings=false},title={Text("Настройки")},
-            text={Column {listOf("Cozy","Garage","Terminal").forEach { option ->
-                TextButton(onClick={progress.put("theme",option);settings=false}) {Text(option)}
-            }
-                TextButton(onClick={settings=false; updates.check(true)}) { Text("Проверить обновления") }
-            }},confirmButton={TextButton(onClick={settings=false}){Text("Закрыть")}})
         AndroidUpdateDialog(updates)
     }
 }

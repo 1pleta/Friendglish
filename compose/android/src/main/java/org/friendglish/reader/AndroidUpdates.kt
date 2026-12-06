@@ -94,6 +94,13 @@ internal class AndroidUpdates(app: Application) : AndroidViewModel(app) {
     @Suppress("DEPRECATION")
     private val flags = if (Build.VERSION.SDK_INT >= 28) PackageManager.GET_SIGNING_CERTIFICATES else PackageManager.GET_SIGNATURES
     private val installed = pm.getPackageInfo(context.packageName, flags)
+    val currentVersion: String get() = installed.versionName.orEmpty()
+    private val history = context.getSharedPreferences("update-status", Context.MODE_PRIVATE)
+    var lastResult by mutableStateOf(history.getString("last", "").orEmpty()); private set
+    private fun record(result: String) {
+        lastResult = result
+        history.edit().putString("last", result).apply()
+    }
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private var started = false
     private var busy by mutableStateOf(false)
@@ -120,9 +127,11 @@ internal class AndroidUpdates(app: Application) : AndroidViewModel(app) {
                 val next = withContext(Dispatchers.IO) { AndroidRelease.latest() }
                 if (next.code > installed.code()) { release = next; visible = true; status = "" }
                 else status = "Установлена актуальная версия."
+                record(if (release != null) "Доступна версия " + next.version else status)
             } catch (e: Exception) {
                 if (e is CancellationException) throw e
                 status = "Не удалось проверить обновления. Чтение доступно без интернета."
+                record("Последняя проверка не удалась.")
                 visible = manual
             } finally { busy = false; manual = false }
         }
