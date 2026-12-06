@@ -4,52 +4,137 @@
 
 **English** · [Русский](README_RU.md)
 
-# Friendglish
 
-[![Download Windows](https://img.shields.io/badge/Download-Windows-0078D4?style=for-the-badge&logo=windows)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-win-x64.zip)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20x64-8B6BB8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-win-x64.zip)
+
 [![Download Android](https://img.shields.io/badge/Download-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-android.apk)
 
+**Free · Portable · Offline-first**
 
-**Your little English friend.** An offline Windows and Android app by **Pleta**, originally made for a small group of friends.
+# Friendglish
 
-<!-- Banner slot: ![Friendglish](docs/media/banner.png) -->
+**Your little English friend.**
 
-Read a story a few sentences at a time. Write what you think the passage means in Russian, sketch the scene if you like, then reveal the reference translation below your work. Your illustrated notebook grows in story order.
+Friendglish is a free, open-source, offline-first application for Windows, created by **Pleta** and originally designed for a small group of friends.
 
-## A lesson at your own pace
+Learn English through classic literature, discover new words, create your own illustrations, and build a personal reading journal — one sentence at a time.
 
-- **Read and translate.** The first story unfolds across 102 sentences. Turn on the magnifier and click a word for its local dictionary entry. Each passage allows two distinct word hints. Reopening either hint is free.
-- **Draw and remember.** Use seven pen colours, three brush sizes and an eraser. Friendglish saves your draft and keeps completed translations, sketches and saved words in Notebook.
-- **See your progress.** Home shows reading activity, notebook counts and short messages based on your progress.
-- **Choose your setting.** Cozy brings a cloud and soft colours, Garage has a car and pit stops, and Terminal uses a green console palette. Your place in the story carries across themes.
-- **Practise in the background.** Reminders count active PC time. Start a lesson, postpone it or skip it. Full-screen quiet mode is available.
+No subscriptions. No accounts. No pressure. Just you and your little English friend.
 
-Everything runs locally, without AI, accounts or subscriptions. The interface and reference translations are primarily in Russian.
+## Features
 
-<!-- Screenshot slots: add the images, then uncomment these lines.
-![Learn](docs/media/learn.png)
-![Notebook](docs/media/notebook.png)
--->
+- **Learn through literature** — read complete classic stories at your own pace.
+- **Personal translations** — write your own translation before revealing the reference version.
+- **Magnifier** — discover the meaning of any two different words per sentence.
+- **Offline pronunciation** — listen to English words, sentences, and completed chapters.
+- **My Words** — build your personal vocabulary collection.
+- **Draw and remember** — create illustrations to help you memorize new words.
+- **Notebook** — revisit your reading progress and personal translations.
+- **Progress tracking** — track your learning time, completed chapters, vocabulary, and weekly activity.
+- **Gentle reminders** — practice regularly without unnecessary pressure.
+- **Incremental updates** — receive new content and improvements without downloading the entire application again.
 
-## Run on Windows x64
+## Three themes. Three personalities.
 
-1. Download **Friendglish-win-x64.zip** from [Releases](https://github.com/1pleta/Friendglish/releases).
-2. Extract the **entire archive** into a folder you intend to keep. The Windows Desktop runtime is included.
-3. Open **Friendglish.exe** and choose **Learn**. **Показать перевод** saves the passage and reveals the reference translation.
+| Cozy | Garage | Terminal |
+|---|---|---|
+| A warm and peaceful companion. | Your personal driving adventure. | A retro computer-inspired experience. |
+| Soft lavender colors and a friendly little cloud. | Dark graphite panels, amber accents, mileage and pit stops. | Green text, monochrome aesthetics and a terminal-inspired interface. |
 
-Closing the window leaves Friendglish in the system tray. To quit, right-click its icon and select **Полностью выйти**. For an update, quit the previous version, unpack the new release into its own folder and launch it. Your profile stays in `%LOCALAPPDATA%\Friendglish\`.
+Switch between themes anytime without losing your progress.
 
-## Build from source
+## Literary Collection
 
-On Windows x64, install **PowerShell 7** and the **.NET 10 SDK** with the Windows Desktop and win-x64 runtime packs. From the repository root run:
+Explore seven complete literary works, from traditional fairy tales to American humor and atmospheric fiction.
 
-```powershell
-pwsh -NoProfile -File .\build.ps1
-```
+| Level | Title | Author |
+|---|---|---|
+| A1 | The Little Red Hen | Traditional / Florence White Williams |
+| A2 | The Tale of Peter Rabbit | Beatrix Potter |
+| B1 | The Open Window | Saki |
+| B2 | The Celebrated Jumping Frog of Calaveras County | Mark Twain |
+| C1 | The Tell-Tale Heart | Edgar Allan Poe |
+| C2 | The Quest of Iranon | H. P. Lovecraft |
+| C2 | The Prophets' Paradise | Robert W. Chambers |
 
-The executable and its runtime are in `dist/Friendglish-v0.2.2-win-x64/`. The script also creates the portable ZIP alongside that folder.
+**7 literary works · 69 learning chapters · 11,999 English words**
 
-[Release notes](RELEASE_NOTES.md) · [Changelog](CHANGELOG.md) · [MIT license for the application code](LICENSE) · [Content and runtime credits](THIRD_PARTY_NOTICES.md)
+Complete texts without abridgment, Russian translations, and an expanded offline dictionary.
 
-## Compose Edition development
-Windows x64 sources are in compose/. Build with JDK 17 and build-compose.ps1. The first build downloads Gradle dependencies. See ROADMAP.md for pending verification.
+Language levels are recommendations, not restrictions. Choose any story that interests you.
+
+## How it works
+
+1. Choose a story from the literary collection.
+2. Read a sentence in English.
+3. Listen to its pronunciation if needed.
+4. Use the magnifier to reveal up to two unfamiliar words.
+5. Write your own translation.
+6. Reveal the reference translation and compare it with your own.
+7. Save interesting words, create illustrations, and continue reading.
+
+Small steps become meaningful progress.
+
+## Privacy and offline learning
+
+Friendglish respects your privacy.
+
+- No registration.
+- No advertisements.
+- No analytics or telemetry.
+- No external AI services.
+- No cloud storage.
+- Your translations, vocabulary, drawings, and learning progress remain on your computer.
+
+An internet connection is only required for checking and downloading application updates.
+
+## Download
+
+Download the latest Windows portable release from the [Releases page](https://github.com/1pleta/Friendglish/releases/latest).
+
+1. Download `Friendglish-win-x64.zip`.
+2. Extract the archive to a folder of your choice.
+3. Launch `Friendglish.exe`.
+4. Choose your favorite theme and start reading.
+
+No installation or separate Java download is required.
+
+Future updates can be installed directly from the application.
+
+## Technology
+
+- Kotlin
+- Compose Multiplatform
+- Java Runtime
+- Windows offline text-to-speech
+- Local JSON storage
+- SHA-256 integrity verification
+- Ed25519-signed incremental updates
+
+## Platforms
+
+- **Windows x64** — portable application
+- **Android** — APK application with in-app updates
+- **Offline-first** — learning features work without internet
+
+Currently available for Windows x64.
+
+## Project philosophy
+
+Friendglish is not another competitive language-learning platform.
+
+It is a small companion that encourages curiosity, creativity, and consistent learning through literature.
+
+Learn at your own pace. Read something meaningful. Make English a little part of your everyday life.
+
+## License
+
+This project is distributed under the MIT License.
+
+See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for additional information about third-party materials.
+
+## Author
+
+Created with care by **[Pleta](https://github.com/1pleta)**.
+
+**Friendglish — Your little English friend.**
