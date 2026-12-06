@@ -6,7 +6,11 @@
 
 # Friendglish
 
-**Your little English friend.** An offline Windows app by **Pleta**, originally made for a small group of friends.
+[![Download Windows](https://img.shields.io/badge/Download-Windows-0078D4?style=for-the-badge&logo=windows)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-win-x64.zip)
+[![Download Android](https://img.shields.io/badge/Download-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-android.apk)
+
+
+**Your little English friend.** An offline Windows and Android app by **Pleta**, originally made for a small group of friends.
 
 <!-- Banner slot: ![Friendglish](docs/media/banner.png) -->
 
@@ -29,7 +33,7 @@ Everything runs locally, without AI, accounts or subscriptions. The interface an
 
 ## Run on Windows x64
 
-1. Download **Friendglish-v0.2.2-win-x64.zip** from [Releases](https://github.com/1pleta/Friendglish/releases).
+1. Download **Friendglish-win-x64.zip** from [Releases](https://github.com/1pleta/Friendglish/releases).
 2. Extract the **entire archive** into a folder you intend to keep. The Windows Desktop runtime is included.
 3. Open **Friendglish.exe** and choose **Learn**. **Показать перевод** saves the passage and reveals the reference translation.
 
