@@ -5,7 +5,7 @@
 [English](README.md) · **Русский**
 
 
-[![Скачать для Windows](https://img.shields.io/badge/Скачать-Windows%20x64-8B6BB8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-win-x64.zip)
+[![Скачать для Windows](https://img.shields.io/badge/Скачать-Windows%20x64-8B6BB8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/1pleta/Friendglish/releases/download/v0.3.0.12/Friendglish-win-x64.zip)
 
 [![Скачать Android](https://img.shields.io/badge/Скачать-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/1pleta/Friendglish/releases/latest/download/Friendglish-android.apk)
 
